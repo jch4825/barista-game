@@ -229,6 +229,8 @@ export function freeDay(n = 1, { album = {}, regs: metRegs = null, seasons = nul
     standards: ['[12진로03-01]', '[12진로04-05]'],
     costume: { customer: COSTUMES[day % COSTUMES.length] },
     diary: `${sName}의 자유 영업 ${day}번째 날. 오늘도 손님마다 주문을 확인하고, 한 잔씩 천천히 만들었다.`,
+    // 일기를 읽는 소리는 날 번호 없이(번호는 끝없이 늘어 음성 파일을 만들 수 없어 브라우저 음성으로 읽혔음, 2026-12-01). 화면 글은 diary 그대로
+    diarySay: `${sName}의 자유 영업. 오늘도 손님마다 주문을 확인하고, 한 잔씩 천천히 만들었다.`,
     free: day,
     // 엔딩 전에 연 날(만난 단골 · 마친 계절만): 저장에 남겨, 그 뒤 단골 · 계절이 늘어도 불러올 때 같은 하루를 다시 만듦(비트 번호가 어긋나지 않게)
     ...(metRegs || seasons ? { early: { regs: metRegs || null, seasons: seasons || null } } : {}),

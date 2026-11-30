@@ -1,6 +1,6 @@
 /**
  * 읽어 주기
- *  1순위: 미리 만든 음성 파일 (Supertonic 3 로컬 TTS → assets/voice/, npm run voices)
+ *  1순위: 미리 만든 음성 파일 (Qwen3 TTS → assets/voice/, npm run voices:qwen. 2026-11-05까지는 Supertonic 3)
  *  2순위: 브라우저 음성 합성 (Web Speech API, ko-KR)
  *  음성이 없거나 막혀 있어도 게임은 그대로 진행됩니다.
  */

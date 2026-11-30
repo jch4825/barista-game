@@ -190,7 +190,8 @@ const TAB = {
     return [
       ...blocks(TOOLS_TEXT(d)),
       h('h3', { class: 'tp-h', text: '인물별 목소리' }),
-      table(['인물', '목소리', '빠르기'], (d?.voices?.cast || []).map((v) => [v.who, `Supertonic ${v.voice}`, `${v.speed}배`]), 'small'),
+      // 사람마다 목소리 설명(Qwen3-TTS VoiceDesign 에 준 글, tools/voice/qwen_cast.json). 같은 목소리를 쓰는 것(지은 = 서술 · 속마음)은 이름 옆에
+      table(['인물', '목소리 설명'], (d?.voices?.cast || []).map((v) => [v.covers?.length ? `${v.who} (${v.covers.join(' · ')}도)` : v.who, v.desc ?? v.voice ?? '']), 'small'),
     ];
   },
 

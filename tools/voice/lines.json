@@ -21060,6 +21060,18 @@
   "ep": "free"
  },
  {
+  "key": "5309e791",
+  "voice": "jieun",
+  "text": "봄의 자유 영업.",
+  "ep": "free"
+ },
+ {
+  "key": "005f0b78",
+  "voice": "jieun",
+  "text": "오늘도 손님마다 주문을 확인하고, 한 잔씩 천천히 만들었다.",
+  "ep": "free"
+ },
+ {
   "key": "9d85e554",
   "voice": "narr",
   "text": "지안의 그림이 벽에 하나 더 걸렸다.",
@@ -22182,6 +22194,12 @@
   "ep": "free"
  },
  {
+  "key": "f791500a",
+  "voice": "jieun",
+  "text": "여름의 자유 영업.",
+  "ep": "free"
+ },
+ {
   "key": "fe2abb7f",
   "voice": "sys",
   "text": "오늘의 칠판. 아이와 함께 오는 손님이 많을 거예요. 아이 잔은 너무 뜨겁지 않게 해요.",
@@ -22686,6 +22704,12 @@
   "ep": "free"
  },
  {
+  "key": "20f74fdb",
+  "voice": "jieun",
+  "text": "가을의 자유 영업.",
+  "ep": "free"
+ },
+ {
   "key": "05983f61",
   "voice": "customer-olive",
   "text": "따뜻한 라테 하나요. 가져갈게요.",
@@ -22983,6 +23007,12 @@
   "key": "ef66a86f",
   "voice": "customer-coffee",
   "text": "달게 한 잔이요.",
+  "ep": "free"
+ },
+ {
+  "key": "605cc6fe",
+  "voice": "jieun",
+  "text": "겨울의 자유 영업.",
   "ep": "free"
  },
  {

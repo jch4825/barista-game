@@ -431,6 +431,9 @@ body.contrast .mg.mg-brew .bw-panel[data-kind="hand"] { background: #000; border
 .mg.mg-brew .bw-close .bw-needle::before { top: 50%; left: -16px; margin: -12px 0 0; border: 12px solid transparent; border-left: 16px solid #2A1D12; border-right: 0; }
 body.contrast .mg.mg-brew .bw-close { background: #000; border: 3px solid #FFE14D; }
 body.contrast .mg.mg-brew .bw-close-head { background: #000; border: 2px solid #FFE14D; }
+/* 고대비의 검정 확대 창: 아래 '지금: 적어요 · 알맞아요' 글이 종이에 맞춘 검정 · 짙은 초록이라 보이지 않았음(2026-12-01) */
+body.contrast .mg.mg-brew .bw-close-foot .bw-status { color: #fff; }
+body.contrast .mg.mg-brew .bw-close.is-in-zone .bw-status { color: #FFE14D; }
 
 /* ---------- 드리기: 쟁반을 두 배 넘게(2026-10-31 사용자) · 잔은 쟁반 가운데에 ---------- */
 .mg.mg-brew .bw-scene[data-mode="serve"] .bw-spot.s-center { left: 5%; width: 47%; top: 30%; bottom: 5%; }
@@ -759,7 +762,7 @@ body.theme-calm .mg.mg-brew .bw-move-from { transition-duration: .9s; }
 /* 화면을 눌러도 된다는 설명(2026-11-18 사용자): 손 기술 [시작!] 카드의 한 줄 */
 .mg.mg-brew .bw-tap-note { display: flex; align-items: center; gap: 8px; margin: 4px 0 0; font-size: 21px; font-weight: 700; color: #5E5446; }
 .mg.mg-brew .bw-tap-note i svg { width: 24px; height: 24px; color: var(--main); }
-body.contrast .mg.mg-brew .bw-tap-note { color: #fff; }
+body.contrast .mg.mg-brew .bw-tap-note { color: #000; } /* 시작 창(밝은 종이: 고대비에서 흰 종이)의 글. 흰 글자라 흰 종이 위에서 보이지 않았음(2026-12-01) */
 
 /* 벽 선반의 이름표: 긴 이름(디카페인 원두 · 보리차 티백 · 코코아 가루)은 두 줄로, 옆 칸과 겹치지 않게(2026-11-18) */
 .mg.mg-brew .bw-hot.is-shelf .bw-hot-name { width: max-content; max-width: 5.2em; white-space: normal; word-break: keep-all; text-align: center; line-height: 1.15; padding: 3px 10px; font-size: 18px; border-radius: 12px; }

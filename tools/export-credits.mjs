@@ -365,12 +365,14 @@ const sounds = AUDIO_MAP.filter((e) => e.kind !== 'bgm').map((e) => ({
 /* ---------------- 5. 음성 ---------------- */
 // 목소리 ID → 보일 이름: 인물은 js/data/characters.js 의 이름, 인물이 아닌 목소리만 여기에
 const VOICE_LABEL = { think: '속마음', narr: '서술', sys: '안내 목소리', customer: '손님(회색 머리 남자)', customer_f: '손님(여자)', granddaughter: '손녀', 'customer-olive': '손님(올리브 블라우스)', 'customer-coffee': '손님(커피를 든 여자)', 'customer-sporty': '손님(운동복 여자)', 'customer-arms': '손님(팔짱 낀 여자)', 'customer-stripe': '손님(줄무늬 셔츠 청년)' };
-const cast = JSON.parse(read('tools/voice/voice_cast.json'));
+// 2026-11-06부터 음성은 모두 Qwen3 TTS(사용자 결정 '새 ②', 검수 13.52 ~ 13.59): 사람마다 목소리 설명(qwen_cast.json 의 ko)으로 만든 본보기 목소리.
+// 예전 Supertonic 배정표(voice_cast.json)를 읽어 '제작 정보'가 Supertonic 목소리로 적혀 있었음(2026-12-01 고침)
+const qcast = JSON.parse(read('tools/voice/qwen_cast.json'));
 const voiceManifest = JSON.parse(read('assets/voice/manifest.json'));
 const voices = {
-  model: cast._model || 'supertonic-3',
+  model: 'qwen3-tts',
   lines: Object.keys(voiceManifest.lines || {}).length,
-  cast: Object.entries(cast).filter(([k]) => !k.startsWith('_')).map(([k, v]) => ({ who: VOICE_LABEL[k] || CHARS[k]?.name || k, voice: v.voice, speed: v.speed })),
+  cast: Object.entries(qcast.people || {}).map(([k, v]) => ({ who: v.name || VOICE_LABEL[k] || CHARS[k]?.name || k, covers: (v.covers || []).map((c) => VOICE_LABEL[c] || c), desc: v.ko || '' })),
 };
 
 /* ---------------- 쓰기 ---------------- */

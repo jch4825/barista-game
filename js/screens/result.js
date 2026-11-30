@@ -180,7 +180,7 @@ export async function showResult(ep, result, { ending = false, again = '' } = {}
   audio.bgm('warm');
   const diary = h('p', { class: 'rs-diary', text: fill(ep.diary || '') });
   scr.body.replaceChildren(h('h2', { class: 'rs-ep', text: '지은의 일기' }), h('div', { class: 'rs-paper' }, diary));
-  tts.speak(ep.diary || '', 'jieun'); // 지은의 일기는 지은 목소리(tools/export-lines.mjs 와 같게)
+  tts.speak(ep.diarySay || ep.diary || '', 'jieun'); // 지은의 일기는 지은 목소리(tools/export-lines.mjs 와 같게). 자유 영업은 날 번호 없이 읽음(diarySay)
   const fp1 = feelingPicker('지은은 오늘 어떤 기분이었을까요?');
   scr.body.append(fp1.wrap);
   setTimeout(() => fp1.wrap.querySelector('button')?.focus({ preventScroll: true }), 80);

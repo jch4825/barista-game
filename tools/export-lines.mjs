@@ -175,6 +175,7 @@ for (let n = 1; n <= FREE_DAYS; n++) {
     const d = freeDay(n, { album });
     epCostume = d.costume || null;
     walk(d.script, 'free'); // 큰 제목은 날 번호 없이 읽음(b.say: '자유 영업. 봄의 하루.')
+    if (d.diarySay) add('jieun', d.diarySay, 'free', 'jieun'); // 하루 끝 일기도 날 번호 없이(result.js, 2026-12-01: 전에는 일기가 빠져 브라우저 음성이었음)
     epCostume = null;
   }
 }

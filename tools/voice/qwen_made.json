@@ -51219,5 +51219,70 @@
   "emo": false,
   "flag": "느림",
   "at": "2026-11-20 04:16"
+ },
+ "5309e791": {
+  "who": "jieun",
+  "sig": "fa7e7e0d8ef7",
+  "sim": 0.9824,
+  "rate": 6.82,
+  "fall": 20,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-01 01:45"
+ },
+ "f791500a": {
+  "who": "jieun",
+  "sig": "6576e9daafaf",
+  "sim": 0.9865,
+  "rate": 7.29,
+  "fall": 30,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-01 01:45"
+ },
+ "20f74fdb": {
+  "who": "jieun",
+  "sig": "1c50ca79b7df",
+  "sim": 0.9836,
+  "rate": 6.86,
+  "fall": 30,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-01 01:45"
+ },
+ "605cc6fe": {
+  "who": "jieun",
+  "sig": "dc7f6b12f85b",
+  "sim": 0.9867,
+  "rate": 6.73,
+  "fall": 20,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-01 01:45"
+ },
+ "005f0b78": {
+  "who": "jieun",
+  "sig": "a86aae1a9e70",
+  "sim": 0.9921,
+  "rate": 6.12,
+  "fall": 70,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-01 01:45"
  }
 }

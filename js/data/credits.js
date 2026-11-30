@@ -25,7 +25,7 @@ export const AI_TOOLS = [
   ['Claude Code (Claude Opus 5.5)', 'Anthropic', '프로그램 코드, 이야기 대본과 대사, 문서, 그림 요청서(프롬프트), 소리 자르기·음성 만들기 도구. 모두 선생님의 요청과 검수에 따라 만듦'],
   ['Google Flow', 'Google', '인물·배경·효과 그림(직업 마1스톤에서 가져온 그림). 선생님이 직접 만들고 골라서 넣음'],
   ['Antigravity (호출명 agy)', 'Google', '직업 마1스톤의 첫 기획 의도를 보충한 문서, 저장·불러오기 기초틀(이 게임의 엔진에 남아 있음)'],
-  ['Supertonic 3', 'Supertone', '대사 음성 파일. 이 컴퓨터에서 만든 음성 합성(TTS)'],
+  ['Qwen3-TTS (1.7B VoiceDesign · Base)', 'Qwen 팀(Alibaba Cloud)', '대사 음성 파일. 이 컴퓨터에서 만든 음성 합성(TTS). 인물마다 글로 적은 목소리 설명으로 만든 목소리'],
 ];
 
 export const OVERVIEW = (d) => [
@@ -90,10 +90,11 @@ export const MUSIC_INTRO = [
 ];
 
 export const TOOLS_TEXT = (d) => [
-  ['h', '음성 (Supertonic 3)'],
-  ['p', `대사 ${d?.voices?.lines ?? '-'}줄을 Supertone의 Supertonic 3 모델로 이 컴퓨터에서 미리 만들어 넣었습니다. 실제 사람의 목소리를 흉내 내지 않고, 모델에 들어 있는 기본 목소리(여성 F1~F5, 남성 M1~M5)만 씁니다.`],
+  ['h', '음성 (Qwen3-TTS)'],
+  ['p', `대사 ${d?.voices?.lines ?? '-'}줄을 Qwen 팀(Alibaba Cloud)의 Qwen3-TTS 모델(1.7B VoiceDesign · Base)로 이 컴퓨터에서 미리 만들어 넣었습니다. 인물마다 나이 · 목소리 · 말투를 글로 적은 목소리 설명을 VoiceDesign 모델에 주어 본보기 목소리를 만들고, 제작자가 들어 보고 고른 본보기 목소리로 Base 모델이 줄마다 읽었습니다.`],
+  ['p', '실제 사람의 목소리를 녹음하거나 흉내 내지 않습니다. 본보기 목소리도 모델이 목소리 설명만 보고 만든 것입니다.'],
   ['p', '미리 만든 음성 파일이 없는 문장은 브라우저 음성이 읽습니다(\'데이터\' 탭 참고). 학생 이름은 화면에만 보이고 소리로 읽지 않습니다.'],
-  ['note', 'Supertonic 실행 코드는 MIT 라이선스, 모델 가중치는 OpenRAIL-M 계열 라이선스입니다. 사칭, 동의 없는 음성 복제, 속이는 용도로는 쓸 수 없습니다.'],
+  ['note', 'Qwen3-TTS 모델은 Apache License 2.0 으로 공개되어 있습니다. 2026-11-05까지는 Supertone의 Supertonic 3 모델로 만든 음성을 썼고, 2026-11-06에 모든 줄을 Qwen3-TTS 로 다시 만들었습니다.'],
   ['h', '글꼴'],
   ['table', ['글꼴', '만든 곳', '라이선스'], [
     ['Pretendard (본문)', 'Kil Hyung-jin (github.com/orioncactus/pretendard)', 'SIL Open Font License 1.1'],
@@ -149,7 +150,7 @@ export const COPYRIGHT_TEXT = [
   ['table', ['도구', '결과물의 권리', '지킬 것'], [
     ['Google Flow', 'Google은 사용자가 만든 결과물의 소유권을 주장하지 않는다고 안내합니다(Flow 도움말).', '결과물에는 보이지 않는 워터마크(SynthID)가 들어 있습니다. 한국 거주자에게는 보이는 표시가 자동으로 붙습니다. Google 이용 약관과 생성형 AI 금지 용도 정책을 따릅니다.'],
     ['Claude (Anthropic)', '약관을 지키는 조건으로, 결과물에 대한 Anthropic의 권리(있다면)를 이용자에게 넘깁니다.', 'Anthropic 이용 약관과 사용 정책'],
-    ['Supertonic 3', '모델 라이선스(OpenRAIL-M 계열)를 따릅니다.', '사칭, 동의 없는 음성 복제, 속이는 용도 금지'],
+    ['Qwen3-TTS', '모델 라이선스(Apache License 2.0)를 따릅니다.', '라이선스 고지를 지킵니다. 실제 사람의 목소리를 복제하지 않습니다(본보기 목소리도 모델이 만든 것).'],
   ]],
   ['h', '음악·효과음'],
   ['ul', [

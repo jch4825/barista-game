@@ -684,6 +684,10 @@ body.skin-sea.contrast {
   --focus: 0 0 0 6px #FFFFFF, 0 0 0 11px #000000;
 }
 body.skin-sea.contrast .scr { background: #000; }
+/* 선생님 화면 · 번호 · 제작 정보는 밝은 종이에 어두운 글자(위의 .scr:is(.scr-teacher …)): 차분 모드 · 고대비의 어두운 판이 종이를 덮어
+   제목 · 설정 이름 · 번호 안내가 검정 위의 검정 글자로 보이지 않았음(2026-12-01). 고대비는 흰 종이 · 검정 글자(base.css 의 --cream · --ink) */
+body.skin-sea.theme-calm .scr:is(.scr-teacher, .scr-pin, .scr-credits),
+body.skin-sea.contrast .scr:is(.scr-teacher, .scr-pin, .scr-credits) { background: var(--cream); }
 body.skin-sea.contrast .scr-head { background: #000; box-shadow: inset 0 -4px 0 #FFE14D; }
 body.skin-sea.contrast .scr-head::after, body.skin-sea.contrast .hud::after { display: none; }
 body.skin-sea.contrast .hud { background: #000; border: 2px solid #FFE14D; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -906,6 +910,9 @@ body.contrast :is(.nb-menu-card small, .nb-menu-desc) { color: #fff; }
 .nb-menu-card.is-gold { box-shadow: 0 0 0 3px #E2B84A, 0 0 18px rgba(226, 184, 74, .5); }
 .nb-menu-star svg { width: 26px; height: 26px; color: #E2B84A; }
 body.contrast .gr-item, body.contrast .gr-odd-card.got { background: #000; color: #fff; border: 2px solid #FFE14D; }
+/* 고대비의 검정 칸: 종이 색에 맞춘 갈색 설명 · 짙은 초록 '드렸어요 · 가게에 있어요'가 흐렸음(2026-12-01) */
+body.contrast .gr-item small { color: #fff; }
+body.contrast .gr-owned { color: #FFE14D; }
 
 /* ---------- 선물 · 꾸미기(수첩 '나의 성장' → js/ui/gift.js, 검수 13.91 · Q-54) ---------- */
 .gr-shop-group + .gr-shop-group { margin-top: 18px; padding-top: 14px; border-top: 1px dashed rgba(240, 217, 162, .3); }
