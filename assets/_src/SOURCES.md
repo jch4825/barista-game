@@ -293,3 +293,40 @@ Flow 파일 이름에 시각이 없어 받은 시각(파일 시각)을 비고에
 | :--- | :--- |
 | `stand/yeonwoo_normal.jpg` | `yeonwoo_normal.webp_6b32b25b.jpg` (2026-11-12 21:58 · 사용자가 옷을 바꿔 만든 그림: 빨간 앞치마가 작업복 같아 쉬는 날의 분홍 원피스로. 앞치마 그림 여섯 장은 `_src/stand_old/`) |
 | `cg/cg_ending_last_cup.jpg` | `Two_mugs_on_wooden_windowsill_464cc0f3_2K.jpg` (2026-11-12 21:57 · 다시 만든 그림: 대본의 "두 잔의 따뜻한 우유"에 맞춰 사람 없이 두 잔. 한 잔 그림은 `_src/cg_unused/cg_ending_last_cup_v2.jpg`) |
+
+## 2026-12-24 이벤트 장면 그림 30장(Google Flow, `assets/flow/`로 받은 것: 검수 13.126)
+
+사용자의 Flow 계정에서 Claude가 참조 그림을 붙여 만들고(프롬프트는 `tools/credits/cg_prompts_events.json`), 1376×768 PNG로 받아 JPG(품질 92)로 바꿔 넣음. 시각은 받은 때.
+
+| 게임 파일 | Flow 원래 이름 (받은 시각) |
+| :--- | :--- |
+| `cg/cg_spring_bus_window.jpg` | `Young_woman_looking_out_bus_495342e8.png` (2026-12-24 01:48) |
+| `cg/cg_spring_haesun_first.jpg` | `Elderly_woman_walking_in_cafe_1f4f100e.png` (2026-12-24 02:04) |
+| `cg/cg_spring_kang_harbor.jpg` | `Old_fisherman_walking_on_pier_670d79d3.png` (2026-12-24 02:04) |
+| `cg/cg_do_candy.jpg` | `Mail_carrier_giving_candy_children_f6fe6e22.png` (2026-12-24 02:04) |
+| `cg/cg_spring_gull_bread.jpg` | `Woman_and_seagull_at_cafe_3b549fcc.png` (2026-12-24 02:04) |
+| `cg/cg_haesun_jar.jpg` | `Elderly_woman_opening_strawberry…_959020f5.png` (2026-12-24 01:48) |
+| `cg/cg_summer_rumor.jpg` | `Tourists_comparing_photos_at_cafe_7553bbf8.png` (2026-12-24 02:04) |
+| `cg/cg_summer_cameo.jpg` | `Two_friends_entering_cafe_14c6ca80.png` (2026-12-24 02:04) |
+| `cg/cg_summer_machine_puff.jpg` | `Old_man_and_woman_laughing_2fba3964.png` (2026-12-24 02:04) |
+| `cg/cg_summer_stroller_step.jpg` | `Mother_pushing_stroller_at_cafe_f9f3f58c.png` (2026-12-24 02:04) |
+| `cg/cg_summer_jian_blank.jpg` | `Woman_sitting_in_cafe_9c30d928.png` (2026-12-24 02:04) |
+| `cg/cg_summer_tourist_window.jpg` | `Man_and_woman_looking_outside_69f6352c.png` (2026-12-24 02:04) |
+| `cg/cg_summer_village_time.jpg` | `Three_people_in_cafe_together_a70d0af5.png` (2026-12-24 02:04) |
+| `cg/cg_pass_summer.jpg` | `Old_man_pouring_coffee_209f0fed.png` (2026-12-24 02:04) |
+| `cg/cg_autumn_first_drip.jpg` | `Young_woman_pouring_coffee_ac76b09f.png` (2026-12-24 02:04) |
+| `cg/cg_autumn_kang_suit_back.jpg` | `Fisherman_walking_along_seaside_…_c4030d4f.png` (2026-12-24 02:04) |
+| `cg/cg_autumn_alone_hall.jpg` | `Woman_standing_in_empty_cafe_cd6622c8.png` (2026-12-24 02:04) |
+| `cg/cg_festival_rush.jpg` | `Villagers_waiting_at_cafe_festival_31cf8fc6.png` (2026-12-24 02:04) |
+| `cg/cg_machine_stop.jpg` | `Woman_reacting_to_power_cut_615441e7.png` (2026-12-24 02:11) |
+| `cg/cg_haesun_alley_greet.jpg` | `Two_women_greeting_in_alley_abc0fb41.png` (2026-12-24 02:04) |
+| `cg/cg_autumn_dawn_open.jpg` | `Woman_unlocking_cafe_door_d14e9d7e.png` (2026-12-24 02:11) |
+| `cg/cg_do_first_sit.jpg` | `Mail_carrier_drinking_coffee_6903dc78.png` (2026-12-24 02:04) |
+| `cg/cg_sumin_gull.jpg` | `Seagull_looking_at_two_women_aa4fe4f5.png` (2026-12-24 02:11) |
+| `cg/cg_jieun_spill.jpg` | `Woman_dropping_tray_in_cafe_f4ec11a1.png` (2026-12-24 02:04) |
+| `cg/cg_noh_same.jpg` | `Old_man_holding_paper_cup_eec7004c.png` (2026-12-24 02:04) |
+| `cg/cg_pass_autumn.jpg` | `Woman_turning_on_cafe_lights_3d540925.png` (2026-12-24 02:04) |
+| `cg/cg_winter_storm.jpg` | `Snowy_alley_leading_to_sea_1fee26df.png` (2026-12-24 02:04) |
+| `cg/cg_kang_peekaboo.jpg` | `Fisherman_playing_peekaboo_with_…_94d9ebfa.png` (2026-12-24 02:04) |
+| `cg/cg_winter_dawn_power.jpg` | `Woman_holding_kettle_in_cafe_2ae632f9.png` (2026-12-24 02:04) |
+| `cg/cg_winter_wipe_cups.jpg` | `Woman_wiping_mug_behind_counter_a1eb9eff.png` (2026-12-24 02:04) |

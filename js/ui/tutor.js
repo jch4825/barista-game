@@ -143,7 +143,8 @@ function choose() {
     const els = targets(k);
     if (els.length) return { k, els };
   }
-  if (introMode && introCool <= 0 && isSeen('next') && quiet()) {
+  // 장면 그림(CG)이 떠 있는 동안은 소개하지 않음: 쪽지가 그림 속 얼굴을 가림. 그림이 걷힌 뒤 조용한 대사에서(검수 13.126)
+  if (introMode && introCool <= 0 && isSeen('next') && quiet() && !document.querySelector('#layer-cg .cg-pic.is-on')) {
     for (const k of TUT) {
       if (!k.guide || isSeen(k.key)) continue;
       const els = targets(k);

@@ -3,7 +3,7 @@
  * → 여는 때 둘러보기(숨은 장면 2: 컵이 지은의 손 높이로 내려와 있음) → 우체부 도 씨, 서서 마시는 사람(대응 D1)
  */
 
-import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, fx, mini, respond, motion, end, info } from '../../core/dsl.js';
+import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, fx, cg, mini, respond, motion, end, info } from '../../core/dsl.js';
 
 export default {
   id: 'spring_3',
@@ -53,9 +53,11 @@ export default {
     say('owner', 'normal', '원두를 갈고, 물이 끓기를 기다리고, 뜸을 들이고. 하나도 건너뛰면 안 돼요.'),
     say('owner', 'normal', '기다리는 시간도 커피예요. 서두르면 맛이 먼저 알아요.'),
     narr('강 씨는 뒤쪽 테이블에 앉아, 잔을 두 손으로 감싸고 한참 동안 창 너머 바다를 본다.'),
-    narr('배가 나갈 시간이 되자, 강 씨는 빈 잔을 카운터에 두고 말없이 항구로 내려간다.'),
-    leave('kang'),
     sfx('door'),
+    cg('spring_kang_harbor'),
+    narr('배가 나갈 시간이 되자, 강 씨는 빈 잔을 카운터에 두고 말없이 항구로 내려간다.'),
+    cg(null),
+    leave('kang'),
 
     // 여는 때 둘러보기: 숨은 장면 2(알림 없음)
     show({ left: 'jieun:normal', right: 'owner:normal' }),

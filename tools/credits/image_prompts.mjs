@@ -31,6 +31,7 @@ const MANAGER = 'Korean man age 42, short slate grey-green hair, short stubble b
 import fs from 'node:fs';
 import { PEOPLE_EN, FACE_EN, CG_EN } from '../requests/prompts_en.mjs';
 import { OBJ_SHEETS, sheetItems, objPrompt, playPrompt } from '../requests/obj_sheets.mjs';
+import { CGS } from '../../js/data/cg.js';
 
 /* ---------- 새 게임(바닷가 카페) 공통 블록 (docs/image_requests.md 0.3 · 5.2 · 6.2) ---------- */
 const SEA_STYLE = 'clean modern anime cel-shading, bold clean black outlines, medium saturation, soft warm lighting, warm seaside-cafe palette (forest green and warm wood accents, cream, sand beige, a little soft sea blue), consistent character design, sharp lineart, high resolution';
@@ -380,6 +381,11 @@ const APRON_KO = { navy: '남색', brown: '갈색', coral: '산호색', stripe: 
 const FACE_KO = { normal: '보통', smile: '웃음', nervous: '긴장', determined: '다짐', surprised: '놀람', sad: '슬픔' };
 for (const [c, ck] of Object.entries(APRON_KO)) for (const [f, fk] of Object.entries(FACE_KO)) {
   IMAGE_PROMPTS[`jieun-${c}_${f}`] ||= { title: `지은 · ${ck} 앞치마 · ${fk}`, from: 'derived', prompt: '', neg: '', note: `jieun_${f} 에서 초록 앞치마만 ${ck}으로 다시 칠함(tools/recolor-stand-apron.py, 새 AI 그림 아님)` };
+}
+
+// 이벤트 장면 그림 30장(2026-12-24, 검수 13.126): Claude 가 Flow 에 넣은 프롬프트 그대로, 제목은 js/data/cg.js
+for (const { id, refs, prompt } of JSON.parse(fs.readFileSync(new URL('./cg_prompts_events.json', import.meta.url), 'utf8'))) {
+  IMAGE_PROMPTS[`cg_${id}`] ||= { title: `장면 · ${CGS[id].title}`, from: 'chat', prompt, neg: '', note: `참조 이미지: ${refs.join(' · ')} · 1376×768` };
 }
 
 /** 원래 파일 이름이 SOURCES.md 에 없는 그림 */

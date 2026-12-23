@@ -33,7 +33,9 @@ export default {
     sfx('door'),
     // 칠판이 일을 바꿈(2026-11-05 사용자 "칠판 빈 곳부터": 칠판 글만 있고 일은 그대로였음): 사장님이 안 계신 동안의 손님(엉뚱한 잔 맛보기 없음, 작업대 칠판에 '사장님 외출')
     today({ owner: false }),
+    cg('autumn_alone_hall'),
     think('사장님이 안 계신 가게는 조금 넓어 보인다. 맛을 봐 주실 분도 없으니, 수첩을 보며 하나씩 정확하게 하자.'),
+    cg(null),
     show({ left: 'jieun:determined', right: 'customer:normal' }),
     sfx('bell'),
     narr('출근길 손님이 들어온다. 뒤이어 산책을 마친 손님도 들어와 창가에 앉는다.'),

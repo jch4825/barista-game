@@ -99,6 +99,7 @@ export default {
     }),
 
     // 끝 장면: 조용한 방
+    cg('summer_village_time'),
     narr('창가에는 해순 할머니, 카운터 옆에는 도 씨, 구석에는 노 씨가 앉아 있다.'),
     narr('조금 전까지는 강 씨와 한 씨도 있었다. 단골 다섯 사람이 한 가게에 모인 것은 처음이다.'),
     narr('아무도 크게 말하지 않는다. 컵 내려놓는 소리와 파도 소리만 들린다.'),
@@ -106,12 +107,12 @@ export default {
       queue: [say('haesun', 'smile', '어제는 못 들어왔는데. 오늘은 앉을 자리가 있네요.')],
       regulars: [say('haesun', 'smile', '어제 뒷문 계단에서 마신 우유도 참 따뜻했어요.')],
     }),
+    cg(null),
     // 지은과 사장님(배지 장면): 무대에 세운 뒤에 표정 · 몸짓(세우지 않으면 face · motion 이 아무것도 하지 않았음)
     show({ left: 'jieun:normal', right: 'owner:normal' }),
     narr('사장님이 오랜만에 의자에 앉아, 창밖을 본다.'),
     face('jieun', 'smile'),
     think('어제의 시끄러운 줄과는 전혀 다르다. 이 조용함이 이 가게의 진짜 모습인 것 같다.'),
-    cg(null),
     say('owner', 'normal', '여름은 이제 시작이에요. 낮에는 줄이 길어도, 아침마다 이렇게 동네 시간을 지켜 가요.'),
     // 계절 끝 배지: 여름을 마치면 바리스타
     sfx('stamp'),

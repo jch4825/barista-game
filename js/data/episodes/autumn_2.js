@@ -2,7 +2,7 @@
  * 가을 2일 · 양복: 새벽, 양복을 입고 온 강 씨(대응 K4) → 6시 10분 한 씨, 딸 사진과 펜(대응 Han3) → 낮의 손님들(가을에도 아아)
  */
 
-import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, mini, respond, motion, end, info, today } from '../../core/dsl.js';
+import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, cg, mini, respond, motion, end, info, today } from '../../core/dsl.js';
 
 const AUTUMN_BOOK = ['americano', 'latte', 'warm_milk', 'hand_drip', 'strawberry_milk', 'yuja_tea', 'greentea_latte', 'vanilla_latte', 'decaf_latte', 'barley_tea', 'cocoa'];
 
@@ -33,8 +33,10 @@ export default {
       id: 'autumn_2_kang', title: '늘 그 잔', level: 'normal', book: AUTUMN_BOOK,
       orders: [{ who: 'kang', say: '블랙.', menu: 'hand_drip', togo: false, thanks: '…좋네.' }],
     }),
+    cg('autumn_kang_suit_back'),
     narr('강 씨는 블랙을 다 마시고 넥타이를 고쳐 맨다. 그리고 항구가 아니라, 버스 정류장 쪽으로 걸어간다.'),
     think('어디에 가시는 걸까. 늘 항구로 가시던 분인데.'),
+    cg(null),
     leave('kang'),
 
     // 6시 10분: 한 씨

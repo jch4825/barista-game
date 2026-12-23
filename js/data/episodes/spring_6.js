@@ -3,7 +3,7 @@
  * → 마감 둘러보기(숨은 장면 5: 칠판 오른쪽 아래의 빈칸을 사장님은 지우지 않음)
  */
 
-import { bg, bgm, amb, sfx, big, place, show, enter, leave, say, narr, think, mini, respond, branch, motion, end, info } from '../../core/dsl.js';
+import { bg, bgm, amb, sfx, big, place, show, enter, leave, say, narr, think, cg, mini, respond, branch, motion, end, info } from '../../core/dsl.js';
 
 export default {
   id: 'spring_6',
@@ -43,9 +43,11 @@ export default {
     // 그 갈매기(웃음 줄기 1/4: 봄 — 빵 도둑, 재미 개편 3.2)
     bg('cafe_front', 'morning'),
     show({ center: 'jieun:surprised' }),
+    cg('spring_gull_bread'),
     narr('문 앞 테라스에 내놓은 빵 바구니로, 통통한 갈매기 한 마리가 슬금슬금 다가온다.'),
     sfx('squawk'),
     say('jieun', 'surprised', '앗, 그건 손님 빵이야!'),
+    cg(null),
     mini('rush', { id: 'spring_6_gull', theme: 'gull', title: '그 갈매기를 쫓아라' }),
     show({ left: 'jieun:normal', right: 'owner:normal' }),
     say('owner', 'normal', '…또 왔네. 저 녀석은 해마다 봄이면 와요.'),

@@ -3,7 +3,7 @@
  * → 두꺼운 컵의 은주, "요즘은 아기랑만 이야기해요"(대응 E2)
  */
 
-import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, mini, respond, onlyIf, motion, end, info } from '../../core/dsl.js';
+import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, cg, mini, respond, onlyIf, motion, end, info } from '../../core/dsl.js';
 
 const SUMMER_BOOK = ['americano', 'latte', 'warm_milk', 'hand_drip', 'strawberry_milk', 'yuja_tea', 'greentea_latte', 'vanilla_latte', 'decaf_latte', 'barley_tea'];
 
@@ -70,8 +70,10 @@ export default {
     show({ left: 'jieun:normal', right: 'owner:normal' }),
     say('owner', 'normal', '은주 씨, 처음 왔을 때보다 오래 앉아 있다 가네요.'),
     think('누군가에게는 이 카페가, 하루에 한 번 어른과 이야기하는 곳이다.'),
+    cg('summer_tourist_window'),
     narr('창밖 골목에 관광객이 점점 늘어난다. 내일은 주말이라, 여름에서 가장 바쁜 날이 될 거라고 한다.'),
     say('owner', 'normal', '내일은 각오해요. 그래도 서두르지는 말고요.'),
+    cg(null),
     narr('마감 시간이다. 오늘 쓴 잔을 하나씩 씻는다.'),
     mini('wash', { id: 'summer_5_wash' }),
     motion('jieun', 'nod'),

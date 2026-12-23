@@ -97,42 +97,42 @@
 
 ## 7. 음성 (Supertonic, 내 PC)
 
-- 읽어 줄 문장 4238줄(`npm run lines` → `tools/voice/lines.json`). `npm run voices`가 바뀐 줄만 만듭니다.
+- 읽어 줄 문장 4304줄(`npm run lines` → `tools/voice/lines.json`). `npm run voices`가 바뀐 줄만 만듭니다.
 - 새 인물의 목소리 배정은 `tools/voice/voice_cast.json`에 있습니다(Supertonic 목소리가 10개뿐이라 빠르기로 구별, 들어 보고 정함).
 - 사람별 대본(주인공 · 사장님 · 단골 · 조연 · 손님 옷차림별 · 안내, 줄 수 · 글자 수)은 `docs/voice_lines.md`(`npm run lines`가 함께 만듦).
 
 | 목소리 | 줄 수 |
 | :--- | ---: |
-| `sys` | 1048 |
-| `narr` | 1016 |
+| `sys` | 1084 |
+| `narr` | 1020 |
 | `think` | 496 |
-| `owner` | 236 |
-| `jieun` | 235 |
-| `customer-sporty` | 100 |
-| `customer-coffee` | 86 |
-| `customer-arms` | 84 |
-| `customer-stripe` | 82 |
+| `owner` | 240 |
+| `jieun` | 240 |
+| `customer-sporty` | 101 |
+| `customer-coffee` | 87 |
+| `customer-arms` | 85 |
+| `customer-stripe` | 83 |
 | `jian` | 80 |
-| `customer-olive` | 78 |
+| `customer-olive` | 79 |
 | `do` | 70 |
 | `haesun` | 65 |
-| `eunju` | 59 |
+| `eunju` | 61 |
 | `han` | 51 |
 | `sumin` | 51 |
 | `kang` | 50 |
 | `noh` | 44 |
 | `geum` | 34 |
-| `customer` | 30 |
-| `agent` | 23 |
+| `customer` | 33 |
+| `agent` | 24 |
 | `dohyun` | 22 |
+| `yeonwoo` | 19 |
 | `granddaughter` | 19 |
-| `yeonwoo` | 18 |
 | `han_daughter` | 18 |
+| `mom2` | 18 |
+| `teacher` | 18 |
 | `sora` | 17 |
-| `mom2` | 16 |
 | `grandma` | 16 |
 | `student` | 15 |
-| `teacher` | 15 |
 | `minjae` | 15 |
 | `daeri` | 15 |
 | `jiho` | 15 |

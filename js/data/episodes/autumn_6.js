@@ -81,6 +81,7 @@ export default {
     narr('나도 모르게 손이 빨라진다. 그러다 라테 두 잔을 한 번에 들었다.'),
     sfx('spill'),
     fx('shake'),
+    cg('jieun_spill'),
     narr('라테가 쟁반 위로 쏟아졌다.'),
     emote('jieun', 'sweat'),
     think('봄에도 서두르다 컵을 깼다. 그때는 사장님이 옆에 계셨는데.'),

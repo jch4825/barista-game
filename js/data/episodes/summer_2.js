@@ -3,7 +3,7 @@
  * → 오전, 해순 할머니의 늘 먹던 거 → 관광객이 빈 의자에 앉음(대응 H2)
  */
 
-import { bg, bgm, amb, sfx, big, place, show, enter, leave, say, narr, think, mini, respond, motion, end, info } from '../../core/dsl.js';
+import { bg, bgm, amb, sfx, big, place, show, enter, leave, say, narr, think, cg, mini, respond, motion, end, info } from '../../core/dsl.js';
 
 const SUMMER_BOOK = ['americano', 'latte', 'warm_milk', 'hand_drip', 'strawberry_milk', 'yuja_tea', 'greentea_latte', 'vanilla_latte', 'decaf_latte', 'barley_tea'];
 
@@ -57,9 +57,11 @@ export default {
     show({ left: 'jieun:normal', right: 'owner:normal' }),
     narr('손님이 오기 전, 머신에 원두를 꾹 눌러 담았다. 너무 세게 눌렀나 보다.'),
     sfx('poof'),
+    cg('summer_machine_puff'),
     narr('머신이 "푸슉!" 하고 커피 가루를 뿜는다. 옆에 있던 사장님 얼굴이 새까매졌다.'),
     say('owner', 'normal', '…날씨 좋네.'),
     think('사장님은 얼굴을 닦지도 않고 신문을 넘긴다. 웃으면 안 되는데, 입술을 꾹 깨물었다.'),
+    cg(null),
     show({ left: 'jieun:normal', right: 'haesun:normal' }),
     sfx('bell'),
     say('haesun', 'smile', '지은 씨, 늘 먹던 거요.'),

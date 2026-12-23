@@ -65,7 +65,9 @@ export default {
         orders: [{ who: 'jian', say: '아무거나 주세요. 시원한 걸로요.', menu: 'americano', temp: 'iced', togo: false, ticket: '시원한 거 아무거나', thanks: '…고마워요.' }],
       }),
     ),
+    cg('summer_jian_blank'),
     narr('지안은 오늘도 구석에서 빈 스케치북을 펴 놓고, 한참 동안 연필만 쥐고 있다 간다.'),
+    cg(null),
     leave('jian'),
 
     // 마감: 숨은 장면 7(대사 없는 연출)
