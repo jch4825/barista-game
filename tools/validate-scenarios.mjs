@@ -87,6 +87,7 @@ function checkCastValue(ep, v) {
 const TICS = [
   { name: '"오래 · 한참 (바라)본다"', re: /(오래|한참)( 동안)?[^.!?]{0,14}?(바라|본다|봤|보았|보신|보셨)/, max: 3, found: new Map() },
   { name: '"~한 날들 덕분일까 · 쌓여서일까"', re: /날들?이?[^.!?]{0,12}(덕분|쌓여)/, max: 1, found: new Map() },
+  { name: '"○○의 눈이 …로 간다"', re: /(눈|눈길|시선)[이은] [^.!?]{0,34}(로|에게|에|에서|사이를) ?(한 번 더 |잠깐 |몇 번 )?(간다|갔|온다|왔|오간|머문|머물|멈춘|멈췄)/, max: 2, found: new Map() },
 ];
 
 function checkText(ep, text) {
@@ -363,7 +364,7 @@ for (const ep of [...EPISODES, ENDING].filter(Boolean)) {
       if (hints.length !== 2) err(where, `힌트는 두 개: ${hints.length}개`);
       const spoken = hints.filter((h) => h?.t === 'say' && h.who === who).length;
       if (t.nth <= 2 && spoken !== 1) err(where, `${t.nth}번째 기회의 힌트는 ${who} 의 대사 한 번 + 행동 한 번(지금 대사 ${spoken}개)`);
-      if (t.nth >= 3 && spoken) err(where, `${t.nth}번째 기회부터는 힌트에 ${who} 의 대사를 넣지 않아요(행동·시선만)`);
+      if (t.nth >= 3 && spoken) err(where, `${t.nth}번째 기회부터는 힌트에 ${who} 의 대사를 넣지 않아요(말없이 하는 행동·시선만)`);
       walk(where, hints, { nested: true });
       const cs = t.choices || [];
       if (cs.length < 2 || cs.length > 4) err(where, `선택지는 2~4개: ${cs.length}개`);

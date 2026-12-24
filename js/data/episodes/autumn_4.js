@@ -58,7 +58,7 @@ export default {
     sfx('glass_break'),
     fx('shake'),
     narr('쨍그랑. 컵이 사장님 손에서 미끄러져 바닥에서 깨졌다.'),
-    narr('가게 안이 갑자기 조용해진다. 손님들의 눈이 모두 사장님 손으로 간다.'),
+    narr('가게 안이 갑자기 조용해진다. 줄을 선 사람들이 모두 사장님 쪽을 돌아본다.'),
     narr('사장님이 떨리는 손을 얼른 앞치마 뒤로 숨긴다.'),
     cg(null),
     show({ left: 'jieun:normal', right: 'owner:think' }),

@@ -97,14 +97,14 @@
 
 ## 7. 음성 (Supertonic, 내 PC)
 
-- 읽어 줄 문장 4308줄(`npm run lines` → `tools/voice/lines.json`). `npm run voices`가 바뀐 줄만 만듭니다.
+- 읽어 줄 문장 4313줄(`npm run lines` → `tools/voice/lines.json`). `npm run voices`가 바뀐 줄만 만듭니다.
 - 새 인물의 목소리 배정은 `tools/voice/voice_cast.json`에 있습니다(Supertonic 목소리가 10개뿐이라 빠르기로 구별, 들어 보고 정함).
 - 사람별 대본(주인공 · 사장님 · 단골 · 조연 · 손님 옷차림별 · 안내, 줄 수 · 글자 수)은 `docs/voice_lines.md`(`npm run lines`가 함께 만듦).
 
 | 목소리 | 줄 수 |
 | :--- | ---: |
 | `sys` | 1084 |
-| `narr` | 1024 |
+| `narr` | 1029 |
 | `think` | 496 |
 | `owner` | 240 |
 | `jieun` | 240 |

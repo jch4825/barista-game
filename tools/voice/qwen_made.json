@@ -107,31 +107,6 @@
   "flag": "",
   "at": "2026-11-07 21:11"
  },
- "17145268": {
-  "who": "jieun",
-  "sig": "4650cdf0cd06",
-  "sim": 0.9896,
-  "rate": 6.67,
-  "fall": 80,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-07 08:24"
- },
- "19562407": {
-  "who": "jieun",
-  "sig": "dfbfd42dd92f",
-  "sim": 0.9921,
-  "rate": 5.47,
-  "fall": 50,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-07 08:28",
-  "long": 150
- },
  "24610438": {
   "who": "jian",
   "sig": "713e286ac3c0",
@@ -2408,18 +2383,6 @@
   "flag": "",
   "at": "2026-11-07 16:19"
  },
- "0fc79aa8": {
-  "who": "jieun",
-  "sig": "2e1115630eb3",
-  "sim": 0.9893,
-  "rate": 6.54,
-  "fall": 80,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-07 08:14"
- },
  "780700cf": {
   "who": "jieun",
   "sig": "3e6906108d48",
@@ -3160,17 +3123,6 @@
   "at": "2026-11-05 22:55",
   "heard": "2026-11-07 사용자가 듣고 고름(13.69 전 파일, 검수 13.71)"
  },
- "6b06ee90": {
-  "who": "jieun",
-  "sig": "cc8b9c7e4722",
-  "sim": 0.9926,
-  "rate": 6.09,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-06 20:07"
- },
  "c8759559": {
   "who": "jieun",
   "sig": "64b509ac8259",
@@ -3367,18 +3319,6 @@
   "at": "2026-11-05 22:56",
   "long": 120
  },
- "6efb25a6": {
-  "who": "jieun",
-  "sig": "24e66e52a7e2",
-  "sim": 0.9923,
-  "rate": 5.41,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-05 22:56",
-  "long": 110
- },
  "d7304cc2": {
   "who": "jieun",
   "sig": "aecdbcd9f424",
@@ -3448,18 +3388,6 @@
   "try": 3,
   "style": "plain",
   "emo": false,
-  "flag": "",
-  "at": "2026-11-07 08:24"
- },
- "fbbf3c29": {
-  "who": "jieun",
-  "sig": "cb8ce76e35be",
-  "sim": 0.9902,
-  "rate": 5.99,
-  "fall": 40,
-  "try": 1,
-  "style": "desc",
-  "emo": true,
   "flag": "",
   "at": "2026-11-07 08:24"
  },
@@ -3694,18 +3622,6 @@
   "at": "2026-11-07 08:26",
   "long": 100
  },
- "5ab3c699": {
-  "who": "jieun",
-  "sig": "6ad90dc08757",
-  "sim": 0.9907,
-  "rate": 6.21,
-  "fall": 80,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-07 08:26"
- },
  "376d24e2": {
   "who": "jieun",
   "sig": "3c8b764fbcf0",
@@ -3776,17 +3692,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-07 08:28"
- },
- "07552c00": {
-  "who": "jieun",
-  "sig": "98c38314b21f",
-  "sim": 0.9932,
-  "rate": 4.91,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-06 20:08"
  },
  "04fab658": {
   "who": "jieun",
@@ -4149,18 +4054,6 @@
   "emo": true,
   "flag": "",
   "at": "2026-11-07 08:34"
- },
- "feaddd52": {
-  "who": "jieun",
-  "sig": "d2f25d40f328",
-  "sim": 0.9851,
-  "rate": 7.97,
-  "fall": 70,
-  "try": 3,
-  "style": "plain",
-  "emo": true,
-  "flag": "",
-  "at": "2026-11-07 11:00"
  },
  "22c69917": {
   "who": "jieun",
@@ -4643,18 +4536,6 @@
   "flag": "",
   "at": "2026-11-07 08:40"
  },
- "482523de": {
-  "who": "jieun",
-  "sig": "6d88afe84b93",
-  "sim": 0.9924,
-  "rate": 5.08,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-05 23:08",
-  "long": 100
- },
  "835d2afb": {
   "who": "jieun",
   "sig": "d5c7e733be88",
@@ -4976,17 +4857,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-07 08:45"
- },
- "12ba6a2e": {
-  "who": "jieun",
-  "sig": "b8c6b806d4c4",
-  "sim": 0.9932,
-  "rate": 5.68,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-05 23:14"
  },
  "b3bcbcfd": {
   "who": "jieun",
@@ -5442,18 +5312,6 @@
   "at": "2026-11-05 23:25",
   "long": 30
  },
- "a3e0463b": {
-  "who": "jieun",
-  "sig": "c9e22edb512b",
-  "sim": 0.9909,
-  "rate": 6.25,
-  "fall": 90,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-07 08:53"
- },
  "4cd86cd7": {
   "who": "jieun",
   "sig": "0282b44ca655",
@@ -5624,17 +5482,6 @@
   "try": 1,
   "style": "plain",
   "emo": true,
-  "flag": "",
-  "at": "2026-11-05 23:29"
- },
- "246cb0c5": {
-  "who": "jieun",
-  "sig": "84733ee99f73",
-  "sim": 0.9935,
-  "rate": 6.11,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
   "flag": "",
   "at": "2026-11-05 23:29"
  },
@@ -5833,18 +5680,6 @@
   "fall": 70,
   "try": 1,
   "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-07 09:06"
- },
- "3ca26d7b": {
-  "who": "jieun",
-  "sig": "ab7db5dd1603",
-  "sim": 0.9923,
-  "rate": 5.84,
-  "fall": 70,
-  "try": 3,
-  "style": "plain",
   "emo": false,
   "flag": "",
   "at": "2026-11-07 09:06"
@@ -36476,30 +36311,6 @@
   "flag": "",
   "at": "2026-11-10 00:57"
  },
- "129517fc": {
-  "who": "jieun",
-  "sig": "e8148cf5fa96",
-  "sim": 0.993,
-  "rate": 5.15,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:02"
- },
- "8dc8fc56": {
-  "who": "jieun",
-  "sig": "28515d666883",
-  "sim": 0.9924,
-  "rate": 5.0,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": true,
-  "flag": "",
-  "at": "2026-11-10 01:06"
- },
  "d9b165e5": {
   "who": "jieun",
   "sig": "d4d2cd9278fe",
@@ -39252,18 +39063,6 @@
   "flag": "",
   "at": "2026-11-10 01:27"
  },
- "1448ba11": {
-  "who": "jieun",
-  "sig": "f86eea4e0ba4",
-  "sim": 0.989,
-  "rate": 6.62,
-  "fall": 60,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:13"
- },
  "fe699e55": {
   "who": "jieun",
   "sig": "422238d377e8",
@@ -41947,18 +41746,6 @@
   "flag": "",
   "at": "2026-11-10 01:55"
  },
- "479c73d8": {
-  "who": "jieun",
-  "sig": "e0aa56282029",
-  "sim": 0.9887,
-  "rate": 6.9,
-  "fall": 60,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:40"
- },
  "843d2ed9": {
   "who": "jieun",
   "sig": "657c3f924315",
@@ -42006,19 +41793,6 @@
   "emo": true,
   "flag": "",
   "at": "2026-11-10 01:39"
- },
- "6b021642": {
-  "who": "jieun",
-  "sig": "c779f60501f6",
-  "sim": 0.9916,
-  "rate": 6.84,
-  "fall": 30,
-  "long": 80,
-  "try": 3,
-  "style": "plain",
-  "emo": true,
-  "flag": "",
-  "at": "2026-11-10 01:42"
  },
  "aca9a970": {
   "who": "jieun",
@@ -42891,19 +42665,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-10 01:41"
- },
- "91eba35f": {
-  "who": "jieun",
-  "sig": "3c52c1367e25",
-  "sim": 0.9813,
-  "rate": 6.25,
-  "fall": 40,
-  "long": 150,
-  "try": 3,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:49"
  },
  "73a2c927": {
   "who": "jieun",
@@ -44104,18 +43865,6 @@
   "flag": "",
   "at": "2026-11-10 01:42"
  },
- "51e6d522": {
-  "who": "jieun",
-  "sig": "e9b55e7d7cec",
-  "sim": 0.9868,
-  "rate": 7.14,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:48"
- },
  "4475799e": {
   "who": "jieun",
   "sig": "4c81d85379d1",
@@ -44127,18 +43876,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-10 01:40"
- },
- "d714a514": {
-  "who": "jieun",
-  "sig": "d46b9174314c",
-  "sim": 0.9894,
-  "rate": 6.44,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:51"
  },
  "5c969d06": {
   "who": "jieun",
@@ -44248,18 +43985,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-10 01:57"
- },
- "b58e2203": {
-  "who": "jieun",
-  "sig": "a5200dcb1cac",
-  "sim": 0.989,
-  "rate": 6.88,
-  "fall": 70,
-  "try": 3,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:40"
  },
  "f0ad5c8a": {
   "who": "jieun",
@@ -45051,55 +44776,6 @@
   "flag": "",
   "at": "2026-11-10 02:01"
  },
- "a394dcd1": {
-  "who": "jieun",
-  "sig": "e18c3a631b5d",
-  "sim": 0.9851,
-  "rate": 6.57,
-  "fall": 50,
-  "long": 120,
-  "try": 3,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:09"
- },
- "78d2efe1": {
-  "who": "jieun",
-  "sig": "15b4cd7a51d0",
-  "sim": 0.9918,
-  "rate": 6.82,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:14"
- },
- "f863da16": {
-  "who": "jieun",
-  "sig": "55b95654b84f",
-  "sim": 0.9897,
-  "rate": 5.36,
-  "fall": 60,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:14"
- },
- "e7bbc142": {
-  "who": "jieun",
-  "sig": "67a136a0164f",
-  "sim": 0.9893,
-  "rate": 5.85,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:05"
- },
  "1f53cfa9": {
   "who": "jieun",
   "sig": "10fceea70611",
@@ -45268,30 +44944,6 @@
   "style": "desc",
   "emo": false,
   "flag": "느림",
-  "at": "2026-11-10 02:09"
- },
- "32a15095": {
-  "who": "jieun",
-  "sig": "6e28f3513887",
-  "sim": 0.9926,
-  "rate": 5.75,
-  "fall": 90,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:25"
- },
- "4faf228d": {
-  "who": "jieun",
-  "sig": "25b39aea5cd2",
-  "sim": 0.9868,
-  "rate": 7.22,
-  "fall": 80,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
   "at": "2026-11-10 02:09"
  },
  "ddf601a7": {
@@ -45756,54 +45408,6 @@
   "flag": "",
   "at": "2026-11-10 02:05"
  },
- "ec922ba5": {
-  "who": "jieun",
-  "sig": "8ad6ade22a15",
-  "sim": 0.9895,
-  "rate": 5.56,
-  "fall": 60,
-  "try": 3,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:16"
- },
- "77257716": {
-  "who": "jieun",
-  "sig": "a851ce3529ed",
-  "sim": 0.9887,
-  "rate": 6.98,
-  "fall": 60,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:07"
- },
- "cf27f41b": {
-  "who": "jieun",
-  "sig": "fac9cd0def4c",
-  "sim": 0.9874,
-  "rate": 6.03,
-  "fall": 70,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:20"
- },
- "4342930f": {
-  "who": "jieun",
-  "sig": "8b4de3116ef5",
-  "sim": 0.9916,
-  "rate": 7.14,
-  "fall": 60,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:05"
- },
  "aa4d994e": {
   "who": "jieun",
   "sig": "7cd41822c10a",
@@ -45976,18 +45580,6 @@
   "flag": "",
   "at": "2026-11-10 02:23"
  },
- "9f97f3fd": {
-  "who": "jieun",
-  "sig": "af284ee5174c",
-  "sim": 0.9904,
-  "rate": 6.78,
-  "fall": 70,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:18"
- },
  "59be8f8b": {
   "who": "jieun",
   "sig": "324ff08e741a",
@@ -45999,18 +45591,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-10 02:13"
- },
- "c26482d9": {
-  "who": "jieun",
-  "sig": "51405e86c21b",
-  "sim": 0.9899,
-  "rate": 6.13,
-  "fall": 80,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "끝",
-  "at": "2026-11-10 02:25"
  },
  "883d84fb": {
   "who": "jieun",
@@ -46572,30 +46152,6 @@
   "flag": "",
   "at": "2026-11-10 02:10"
  },
- "b03c038d": {
-  "who": "jieun",
-  "sig": "f58dbca55126",
-  "sim": 0.9932,
-  "rate": 5.38,
-  "fall": 80,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:27"
- },
- "125ba251": {
-  "who": "jieun",
-  "sig": "6c84d709be50",
-  "sim": 0.9919,
-  "rate": 6.19,
-  "fall": 70,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:10"
- },
  "c2aa08e7": {
   "who": "jieun",
   "sig": "b60efb3c095f",
@@ -46909,18 +46465,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-10 02:07"
- },
- "ca84391c": {
-  "who": "jieun",
-  "sig": "777b96316e2e",
-  "sim": 0.9936,
-  "rate": 5.65,
-  "fall": 60,
-  "try": 2,
-  "style": "plain",
-  "emo": true,
-  "flag": "",
-  "at": "2026-11-10 02:25"
  },
  "82a35d7a": {
   "who": "jieun",
@@ -47704,55 +47248,6 @@
   "emo": false,
   "flag": "",
   "at": "2026-11-10 02:28"
- },
- "8ff3d2c7": {
-  "who": "jieun",
-  "sig": "f0971baa4997",
-  "sim": 0.9902,
-  "rate": 5.78,
-  "fall": 90,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:25"
- },
- "fdd14908": {
-  "who": "jieun",
-  "sig": "aae0e2b849d9",
-  "sim": 0.9851,
-  "rate": 7.27,
-  "fall": 30,
-  "long": 70,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:01"
- },
- "bef2657b": {
-  "who": "jieun",
-  "sig": "6396393489e0",
-  "sim": 0.9895,
-  "rate": 6.21,
-  "fall": 60,
-  "try": 1,
-  "style": "desc",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:23"
- },
- "0d0ef3e4": {
-  "who": "jieun",
-  "sig": "d03058215efe",
-  "sim": 0.9919,
-  "rate": 7.07,
-  "fall": 60,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 02:10"
  },
  "a8295f35": {
   "who": "jieun",
@@ -50427,20 +49922,6 @@
   "flag": "",
   "at": "2026-12-24 18:47"
  },
- "00f7b721": {
-  "who": "jieun",
-  "sig": "d0fe658a699c",
-  "sim": 0.988,
-  "rate": 7.08,
-  "fall": 10,
-  "long": 40,
-  "phon": true,
-  "try": 2,
-  "style": "plain",
-  "emo": true,
-  "flag": "",
-  "at": "2026-12-24 18:47"
- },
  "bd99b9d0": {
   "who": "jieun",
   "sig": "ed946b5acd73",
@@ -50902,19 +50383,6 @@
   "flag": "",
   "at": "2026-12-24 18:53"
  },
- "e0b1f78b": {
-  "who": "jieun",
-  "sig": "17d2372077b8",
-  "sim": 0.9914,
-  "rate": 6.29,
-  "fall": 70,
-  "phon": true,
-  "try": 1,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-12-24 19:02"
- },
  "297a44d6": {
   "who": "jieun",
   "sig": "c8efca0c7885",
@@ -51287,19 +50755,6 @@
   "flag": "",
   "at": "2026-12-24 18:56"
  },
- "94d64f86": {
-  "who": "jieun",
-  "sig": "42c8f5dbb40f",
-  "sim": 0.9917,
-  "rate": 6.05,
-  "fall": 70,
-  "phon": true,
-  "try": 1,
-  "style": "desc",
-  "emo": true,
-  "flag": "",
-  "at": "2026-12-24 18:56"
- },
  "7929e6c2": {
   "who": "jieun",
   "sig": "265e432ad752",
@@ -51463,5 +50918,663 @@
   "emo": false,
   "flag": "",
   "at": "2026-12-24 18:57"
+ },
+ "aa643c72": {
+  "who": "jieun",
+  "sig": "939d42fae5bc",
+  "sim": 0.9877,
+  "rate": 6.25,
+  "fall": 80,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "bb21f71d": {
+  "who": "jieun",
+  "sig": "d0bbfa7e3d3e",
+  "sim": 0.9912,
+  "rate": 6.72,
+  "fall": 60,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "b8962096": {
+  "who": "jieun",
+  "sig": "e258b1c2e251",
+  "sim": 0.9912,
+  "rate": 6.49,
+  "fall": 60,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "166701d9": {
+  "who": "jieun",
+  "sig": "2d5d04ec49fe",
+  "sim": 0.9873,
+  "rate": 7.14,
+  "fall": 100,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "b392d320": {
+  "who": "jieun",
+  "sig": "518a401e4041",
+  "sim": 0.9897,
+  "rate": 6.57,
+  "fall": 80,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "359686ca": {
+  "who": "jieun",
+  "sig": "1660975a5119",
+  "sim": 0.9897,
+  "rate": 7.56,
+  "fall": 60,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "308dadac": {
+  "who": "jieun",
+  "sig": "0144636824e4",
+  "sim": 0.9931,
+  "rate": 6.54,
+  "fall": 70,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "30bd1150": {
+  "who": "jieun",
+  "sig": "2a1d43e4bfb5",
+  "sim": 0.9899,
+  "rate": 6.42,
+  "fall": 80,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "080cc005": {
+  "who": "jieun",
+  "sig": "d85a9961b0ff",
+  "sim": 0.9904,
+  "rate": 5.69,
+  "fall": 80,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "d6f6a4f3": {
+  "who": "jieun",
+  "sig": "c97cb5577fa1",
+  "sim": 0.9871,
+  "rate": 5.43,
+  "fall": 50,
+  "long": 140,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "54b69f2c": {
+  "who": "jieun",
+  "sig": "a85b2ec9aa70",
+  "sim": 0.9902,
+  "rate": 6.31,
+  "fall": 70,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "172d7581": {
+  "who": "jieun",
+  "sig": "9da62ecbb5e1",
+  "sim": 0.9904,
+  "rate": 6.41,
+  "fall": 80,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "cfa9affc": {
+  "who": "jieun",
+  "sig": "ab9b42d6813d",
+  "sim": 0.9892,
+  "rate": 6.58,
+  "fall": 70,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "f069d3ff": {
+  "who": "jieun",
+  "sig": "91cd6305259e",
+  "sim": 0.9871,
+  "rate": 6.2,
+  "fall": 70,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "cec56170": {
+  "who": "jieun",
+  "sig": "65016052115c",
+  "sim": 0.9924,
+  "rate": 6.82,
+  "fall": 90,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "abcf3377": {
+  "who": "jieun",
+  "sig": "e21041508a6a",
+  "sim": 0.9855,
+  "rate": 6.3,
+  "fall": 30,
+  "long": 80,
+  "phon": true,
+  "try": 2,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:22"
+ },
+ "7af27489": {
+  "who": "jieun",
+  "sig": "102adab623bd",
+  "sim": 0.9934,
+  "rate": 4.65,
+  "fall": 80,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "느림",
+  "at": "2026-12-24 19:24"
+ },
+ "c94c2aa3": {
+  "who": "jieun",
+  "sig": "265d47d43a17",
+  "sim": 0.9907,
+  "rate": 6.72,
+  "fall": 90,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "5316485e": {
+  "who": "jieun",
+  "sig": "6c0aef3af313",
+  "sim": 0.9925,
+  "rate": 6.02,
+  "fall": 70,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "8bc68596": {
+  "who": "jieun",
+  "sig": "f7c58401c7ef",
+  "sim": 0.9883,
+  "rate": 6.56,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "d9df312d": {
+  "who": "jieun",
+  "sig": "6cd0ede7083c",
+  "sim": 0.9904,
+  "rate": 6.2,
+  "fall": 70,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "3086b516": {
+  "who": "jieun",
+  "sig": "011166408dd3",
+  "sim": 0.9926,
+  "rate": 6.16,
+  "fall": 70,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "b12b144e": {
+  "who": "jieun",
+  "sig": "c91ae619d212",
+  "sim": 0.9873,
+  "rate": 6.39,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:30"
+ },
+ "92d23900": {
+  "who": "jieun",
+  "sig": "67eeeffb294c",
+  "sim": 0.9943,
+  "rate": 6.04,
+  "fall": 90,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "349f8a32": {
+  "who": "jieun",
+  "sig": "b6ad7c347ffa",
+  "sim": 0.9867,
+  "rate": 6.67,
+  "fall": 70,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "53f7f9ac": {
+  "who": "jieun",
+  "sig": "6145f23dd845",
+  "sim": 0.9904,
+  "rate": 5.46,
+  "fall": 60,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "fe2d3f82": {
+  "who": "jieun",
+  "sig": "82cc86902b0e",
+  "sim": 0.9922,
+  "rate": 5.62,
+  "fall": 90,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "89abe8ec": {
+  "who": "jieun",
+  "sig": "dc6f99848336",
+  "sim": 0.9923,
+  "rate": 5.81,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "7949f810": {
+  "who": "jieun",
+  "sig": "53d119888f9a",
+  "sim": 0.9901,
+  "rate": 5.71,
+  "fall": 30,
+  "long": 60,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "52bd3a31": {
+  "who": "jieun",
+  "sig": "5c0aa4a3ca63",
+  "sim": 0.9909,
+  "rate": 5.71,
+  "fall": 20,
+  "long": 40,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:24"
+ },
+ "3965aa5b": {
+  "who": "jieun",
+  "sig": "f719764e95e7",
+  "sim": 0.9929,
+  "rate": 5.8,
+  "fall": 50,
+  "long": 120,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:30"
+ },
+ "ced3734b": {
+  "who": "jieun",
+  "sig": "548b328c4cc5",
+  "sim": 0.991,
+  "rate": 5.5,
+  "fall": 70,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:33"
+ },
+ "407e1c43": {
+  "who": "jieun",
+  "sig": "cc75c8dbcd0a",
+  "sim": 0.9927,
+  "rate": 5.64,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "3b7a5d91": {
+  "who": "jieun",
+  "sig": "527925d293a8",
+  "sim": 0.9926,
+  "rate": 5.58,
+  "fall": 80,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "407d44f3": {
+  "who": "jieun",
+  "sig": "5f40f091eccf",
+  "sim": 0.9916,
+  "rate": 5.81,
+  "fall": 20,
+  "long": 40,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "4642dfef": {
+  "who": "jieun",
+  "sig": "96bf451d32a3",
+  "sim": 0.9938,
+  "rate": 5.67,
+  "fall": 90,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "8a2f949d": {
+  "who": "jieun",
+  "sig": "a02c6fbf6d6d",
+  "sim": 0.9934,
+  "rate": 5.4,
+  "fall": 90,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "7d3b4e10": {
+  "who": "jieun",
+  "sig": "2d9657088cc6",
+  "sim": 0.9931,
+  "rate": 5.78,
+  "fall": 20,
+  "long": 40,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "a584a5b5": {
+  "who": "jieun",
+  "sig": "02029a0a5e6c",
+  "sim": 0.9919,
+  "rate": 5.81,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "368e53ac": {
+  "who": "jieun",
+  "sig": "1a87fe9bfe8b",
+  "sim": 0.9947,
+  "rate": 5.53,
+  "fall": 90,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "477935d9": {
+  "who": "jieun",
+  "sig": "3003801fd0cd",
+  "sim": 0.9925,
+  "rate": 5.73,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "708034c0": {
+  "who": "jieun",
+  "sig": "ba306b2810aa",
+  "sim": 0.9932,
+  "rate": 5.87,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:32"
+ },
+ "3d92253a": {
+  "who": "jieun",
+  "sig": "ec597a05daf0",
+  "sim": 0.9913,
+  "rate": 5.63,
+  "fall": 80,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "0504acf8": {
+  "who": "jieun",
+  "sig": "467c1a8a40f2",
+  "sim": 0.9915,
+  "rate": 5.86,
+  "fall": 80,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "4c55f509": {
+  "who": "jieun",
+  "sig": "998353de7363",
+  "sim": 0.9924,
+  "rate": 5.99,
+  "fall": 30,
+  "long": 70,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:25"
+ },
+ "d95b0249": {
+  "who": "jieun",
+  "sig": "e72dc826134a",
+  "sim": 0.9926,
+  "rate": 6.28,
+  "fall": 80,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:26"
+ },
+ "bb0d19e8": {
+  "who": "jieun",
+  "sig": "79bec9774242",
+  "sim": 0.9918,
+  "rate": 6.48,
+  "fall": 70,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": true,
+  "flag": "",
+  "at": "2026-12-24 19:26"
+ },
+ "ed6b7329": {
+  "who": "jieun",
+  "sig": "a0f3c13d0f9a",
+  "sim": 0.9936,
+  "rate": 5.87,
+  "fall": 90,
+  "phon": true,
+  "try": 2,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:26"
+ },
+ "c2c43064": {
+  "who": "jieun",
+  "sig": "eab3df8fba17",
+  "sim": 0.9918,
+  "rate": 5.88,
+  "fall": 60,
+  "phon": true,
+  "try": 1,
+  "style": "desc",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:26"
+ },
+ "e6374c27": {
+  "who": "jieun",
+  "sig": "a5c9d9a3fae7",
+  "sim": 0.9927,
+  "rate": 5.76,
+  "fall": 100,
+  "phon": true,
+  "try": 3,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 19:26"
  }
 }
