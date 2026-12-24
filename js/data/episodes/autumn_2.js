@@ -16,7 +16,7 @@ export default {
   schedule: [],
   skills: [],
   standards: ['[12진로04-05]', '[12진로03-02]'],
-  costume: { customer: 'coffee' },
+  costume: { customer: 'coffee', kang: 'suit' }, // 강 씨는 이 날만 양복(kang-suit_*, 2026-12-24 사용자, 검수 13.129)
   diary: '강 씨가 양복을 입고 왔다. 한 씨는 딸 사진을 보다가 펜을 꺼냈다. 사람마다 말하지 않는 사정이 있다.',
   script: [
     big('가을 · 2일', '양복'),

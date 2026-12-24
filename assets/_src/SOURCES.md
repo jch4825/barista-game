@@ -174,6 +174,8 @@ Flow 파일 이름에 시각이 없어 받은 시각(파일 시각)을 비고에
 | `stand/kang_angry.jpg` | `Fisherman_standing_with_angry_ex…_1940ba6d.jpg` (2026-11-01 16:13 · 요청서에 없던 표정, 대본에는 아직 안 씀) |
 | `stand/kang_sad.jpg` | `Fisherman_standing_with_disappoi…_e24bb284.jpg` (2026-11-01 16:13 · 요청서에 없던 표정, 대본에는 아직 안 씀) |
 | `stand/kang_smile.jpg` | `Fisherman_standing_with_gentle_s…_7c18aa45.jpg` (2026-11-01 16:11) |
+| `ref/kang_suit_flow.png` · `stand/kang-suit_normal.png` | `Man_wearing_worn_suit_10aca1a5.png` (2026-12-24 19:38 · 강 씨의 양복 차림, 가을 2일. 참조: `kang_normal`. 같이 나온 `_24220f88`은 소매 · 주머니가 뜯겨 보여 쓰지 않음) |
+| `stand/kang-suit_smile.png` | 위 양복 그림에 `kang_smile` 의 머리를 옮긴 것(`tools/make-kang-suit-smile.py`) |
 | `stand/han_normal.jpg` | `Man_standing_in_uniform_6d4e7e76.jpg` (2026-11-01 16:19) |
 | `stand/han_smile.jpg` | `Bus_driver_standing_and_smiling_ec557ab1.jpg` (2026-11-01 16:22) |
 | `stand/han_surprised.jpg` | `Man_in_uniform_looking_surprised_7b50d9bc.jpg` (2026-11-01 16:22) |

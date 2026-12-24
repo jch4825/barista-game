@@ -92,6 +92,8 @@ POCKETS: dict[str, list[tuple[int, int]]] = {
     'mom2_nervous': [(401, 1156)],
     'mom2_normal': [(429, 716), (572, 1064), (635, 1070), (467, 1180)],
     'mom2_smile': [(392, 701), (561, 1105), (638, 1113), (434, 1239)],
+    'kang-suit_normal': [(242, 810), (215, 808), (532, 578), (536, 607)],   # 2026-12-24 양복 차림(손과 바지 사이 · 손가락 틈 · 팔과 몸 사이)
+    'kang-suit_smile': [(242, 810), (215, 808), (532, 578), (536, 607)],
     'noh_normal': [(237, 712), (522, 795)],
     'noh_smile': [(237, 712)],
     'noh_surprised': [(237, 712)],
@@ -117,7 +119,7 @@ COORD_W: dict[str, int] = {k: 1376 for k in (
     'customer-olive_normal', 'customer-coffee_normal', 'teacher_normal', 'customer-stripe_normal', 'customer-stripe2_normal', 'jiho_normal')}
 # 2026-11-04 새 인물 38장은 768px 원본으로 적음(2K 업스케일로 바꾸면 좌표가 저절로 늘어남)
 COORD_W.update({f'{cid}_{face}': 768 for cid, faces in {
-    'do': ('normal', 'smile', 'surprised', 'worried'), 'kang': ('normal', 'smile', 'angry', 'sad'),
+    'do': ('normal', 'smile', 'surprised', 'worried'), 'kang': ('normal', 'smile', 'angry', 'sad'), 'kang-suit': ('normal', 'smile'),
     'han': ('normal', 'smile', 'surprised', 'worried'), 'eunju': ('normal', 'sad', 'smile', 'surprised', 'worried', 'nervous'),
     'sumin': ('normal', 'surprised', 'nervous', 'smile'), 'noh': ('normal', 'smile', 'surprised', 'nervous'),
     'geum': ('normal', 'angry', 'surprised', 'smile'), 'actor': ('normal', 'smile', 'surprised'), 'agent': ('normal', 'angry'),

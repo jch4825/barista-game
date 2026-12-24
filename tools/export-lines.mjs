@@ -47,7 +47,7 @@ const met = new Set(); // meet() 로 만나는 인물(인물 카드는 그때만
 let epCostume = null; // 지금 모으는 에피소드의 costume(의상별 목소리)
 const voiceOf = (who) => costumeVoice(who, epCostume) || CHARS[who]?.voice || 'narr';
 /** 말하는 사람: 인물 id. 의상이 있는 인물(이름 없는 손님)은 옷차림까지 → 'customer-olive' */
-const spk = (who) => (epCostume?.[who] ? `${who}-${epCostume[who]}` : who);
+const spk = (who) => (epCostume?.[who] && (who === 'customer' || costumeVoice(who, epCostume)) ? `${who}-${epCostume[who]}` : who); // 이름 있는 사람은 옷만 갈아입은 것이라 같은 사람(강 씨의 양복, 검수 13.129)
 const by = new Map(); // key → Map(말하는 사람 → Set(나오는 곳))
 // 말한 차례(감정 메모를 쓸 때 앞뒤 대사를 보려고, --context 파일): 모든 줄을 나온 순서대로 · 줄마다 처음 나온 자리
 const stream = [];

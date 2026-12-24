@@ -423,6 +423,16 @@ export const FACE_BOX = {
   50.2,
   8.6
  ],
+ "kang-suit_normal": [
+  266,
+  50.7,
+  8.0
+ ],
+ "kang-suit_smile": [
+  266,
+  50.7,
+  8.0
+ ],
  "kang_angry": [
   268,
   50.9,
@@ -1030,6 +1040,16 @@ export const PORTRAIT_BOX = {
   129,
   50.5,
   3.1
+ ],
+ "kang-suit_normal": [
+  147,
+  51.4,
+  3.6
+ ],
+ "kang-suit_smile": [
+  147,
+  51.4,
+  3.6
  ],
  "kang_angry": [
   148,

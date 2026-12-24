@@ -86,7 +86,7 @@ js/data/              episodes/(봄~겨울 28일 · ending · free 자유 영업
 js/screens/           title · profile · hub(달력: 계절 × 7일 + 엔딩 · 자유 영업 · 새 해) · result(하루 끝: 오늘 만난 사람 · 오늘 만든 잔 · 일기) · notebook(수첩: 단골 · 메뉴 도감 · 장면 앨범 · 말 사전 · 일기) · settings · teacher · credits · menus · saves · records · screen
 js/av/                audio(파일 우선) · tts(음성 파일 우선 + Web Speech)
 tools/                serve · validate-scenarios · export-script · export-lines · run-voices · voice/ · scan-assets · autoplay · import-images.py · import-objects.py(물건 시트) · blender/(scene_bench.py 장면·렌더 · sprites_post.py 물건 그림 · shots_post.py 한 컷) · import-audio · import-movies · crop-portraits.py · face-boxes.py · export-credits · build-web
-assets/               music/(배경음악 12, 공개) · stand/(99, 지은 6·사장님 4·해순 3·지안 3 · 새 인물 11명 38(2026-11-04) + 이전 인물·손님) · bg/(24: 새 21 + 옛 3) · cg/(60, 이벤트 장면: 쓰지 않는 그림은 _src/cg_unused) · vfx/(16) · portraits/(13) · objects/(작업대 물건 22) · shots/(손 기술의 한 컷, 블렌더) · audio/{sfx,amb}/ · fonts/ · voice/ · _src/(원본·블렌더 장면 _src/blender, 배포에서 빠짐)
+assets/               music/(배경음악 12, 공개) · stand/(지은 6·사장님 4·해순 3·지안 3 · 새 인물 11명 38(2026-11-04) · 강 씨 양복 2(가을 2일만, 대본의 `costume: { kang: 'suit' }`, 검수 13.129) + 이전 인물·손님) · bg/(24: 새 21 + 옛 3) · cg/(60, 이벤트 장면: 쓰지 않는 그림은 _src/cg_unused) · vfx/(16) · portraits/(13) · objects/(작업대 물건 22) · shots/(손 기술의 한 컷, 블렌더) · audio/{sfx,amb}/ · fonts/ · voice/ · _src/(원본·블렌더 장면 _src/blender, 배포에서 빠짐)
 ```
 
 ## 5. 시나리오 DSL (`js/core/dsl.js`)
