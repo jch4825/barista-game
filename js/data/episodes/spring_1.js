@@ -93,7 +93,7 @@ export default {
         { who: 'owner', say: '따뜻한 우유 한 잔이요. 여기서 마실게요.', menu: 'warm_milk', temp: 'hot', togo: false, thanks: '…따뜻하네.' },
       ],
     }),
-    narr('사장님이 잔을 들고 한참 바라본다. 그리고 천천히 한 모금 마신다.'),
+    narr('사장님이 잔을 들어 한 모금 마신다. 벽시계 소리만 크게 들린다.'),
     say('owner', 'normal', '…느리네.'),
     face('jieun', 'sad'),
     think('역시 안 되는구나. 여기서도 느리다는 말을 듣는구나.'),

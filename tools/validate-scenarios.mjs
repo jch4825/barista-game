@@ -83,6 +83,12 @@ function checkCastValue(ep, v) {
   else checkFace(ep, id, face || 'normal');
 }
 
+// 되풀이하면 AI 가 쓴 티가 나는 말투(2026-12-24 사용자, 검수 13.127): 온 대본에서 센 뒤 맨 끝에서 한도를 넘으면 경고
+const TICS = [
+  { name: '"오래 · 한참 (바라)본다"', re: /(오래|한참)( 동안)?[^.!?]{0,14}?(바라|본다|봤|보았|보신|보셨)/, max: 3, found: new Map() },
+  { name: '"~한 날들 덕분일까 · 쌓여서일까"', re: /날들?이?[^.!?]{0,12}(덕분|쌓여)/, max: 1, found: new Map() },
+];
+
 function checkText(ep, text) {
   if (typeof text !== 'string') { err(ep, `대사 텍스트가 문자열이 아님: ${JSON.stringify(text)}`); return; }
   for (const m of text.matchAll(/\{\{([^}]+)\}\}/g)) {
@@ -91,6 +97,7 @@ function checkText(ep, text) {
   }
   const plain = text.replace(/\{\{([^}|]+)(\|[^}]+)?\}\}/g, '$1').replace(/\*\*/g, '');
   totals.chars += plain.length;
+  for (const t of TICS) if (t.re.test(plain)) t.found.set(plain, ep);
   if (plain.length > LONG) warn(ep, `긴 대사(${plain.length}자): ${plain.slice(0, 40)}…`);
   // 한 칸 두 문장 이내(원칙 9): 따옴표 안의 인용은 한 덩어리로 셈
   const bare = plain.replace(/"[^"]*"|“[^”]*”|'[^']*'/g, 'Q');
@@ -322,6 +329,13 @@ for (const ep of [...EPISODES, ENDING].filter(Boolean)) {
 // 단골·대응 기회(js/data/regulars.js, PRD.md 8장): 힌트 두 번(사다리) · 맞는 대응 하나 · 신뢰 합 10 이하
 {
   const SEASONS = ['spring', 'summer', 'autumn', 'winter'];
+  // 맞는 대응에만 되풀이되는 말 = 정답 표시(원칙 1, 검수 13.127): 이어진 두 낱말을 한 장면에 한 번씩 셈
+  const bestPairs = new Map();
+  const otherPairs = new Map();
+  const wordPairs = (text) => {
+    const w = text.replace(/[^가-힣0-9 ]/g, ' ').split(/ +/).filter(Boolean);
+    return new Set(w.slice(1).map((x, i) => `${w[i]} ${x}`));
+  };
   for (const [who, r] of Object.entries(REGULARS)) {
     const rid = `단골 ${who}`;
     if (!CHARS[who]) err(rid, `characters.js 에 인물이 없음: ${who}`);
@@ -342,6 +356,7 @@ for (const ep of [...EPISODES, ENDING].filter(Boolean)) {
       if (!t.why) err(where, '맞는 대응의 이유(why) 없음(선생님 보고서)');
       else checkText(where, t.why);
       if (t.q) checkText(where, t.q);
+      if (t.card) checkText(where, t.card);
       walk(where, t.scene, { nested: true });
       // 힌트 사다리: 1~2번째는 그 사람의 대사 한 번 + 행동 한 번, 3번째부터는 대사 없이(행동·시선 둘)
       const hints = t.hints || [];
@@ -364,15 +379,17 @@ for (const ep of [...EPISODES, ENDING].filter(Boolean)) {
         if (!hasIcon(c.icon)) err(where, `선택지 아이콘 없음: ${c.icon} (${c.id})`);
         checkText(where, c.label);
         if (!(c.after || []).length) warn(where, `반응 뒤 장면(after)이 없음: ${c.id}`);
-        // 반응 연출을 글로도(PRD 8.6, 원칙 11): 맞음 = '오래 바라봄', 어긋남 = "괜찮아요"
+        // 반응 연출을 글로도(PRD 8.6, 원칙 11): 맞음 = 그 사람만 할 행동 한 줄(narr), 어긋남 = "괜찮아요"
         const afterText = (c.after || []).map((x) => x.text || '').join(' ');
-        if (c.score === 2 && !/오래 바라/.test(afterText)) warn(where, `맞는 대응 뒤 장면에 '오래 바라봄'이 글로 없음: ${c.id}`);
+        if (c.score === 2 && !(c.after || []).some((x) => x.t === 'narr')) warn(where, `맞는 대응 뒤 장면에 그 사람의 행동이 글(narr)로 없음: ${c.id}`);
+        for (const p of wordPairs(afterText)) (c.score === 2 ? bestPairs : otherPairs).set(p, ((c.score === 2 ? bestPairs : otherPairs).get(p) || 0) + 1);
         if (c.score === 0 && !/괜찮아/.test(afterText)) warn(where, `어긋난 대응 뒤 장면에 "괜찮아요"(반말 "괜찮아")가 없음: ${c.id}`);
         walk(where, c.after, { nested: true });
       }
       if (!touchUsed.has(where)) warn(where, '대본 어디에서도 부르지 않는 대응 기회');
     }
   }
+  for (const [pair, n] of bestPairs) if (n >= 5 && !otherPairs.has(pair)) warn('단골 대응', `맞는 대응 ${n}곳에만 나오는 말 "${pair}": 정답 표시처럼 읽힘(그 사람만 할 행동으로)`);
 }
 
 // 비밀 장면(3단계): 단골마다 secret(who) 가 있는지(엔딩 앨범 액자)
@@ -419,6 +436,10 @@ console.log('\n에피소드별 요약');
   }
   Object.assign(totals, keep);
 }
+
+// 되풀이하는 말투(TICS): 엔딩 글(eyes.js)까지 모아 셈
+for (const v of Object.values(await imp('js/data/eyes.js'))) JSON.stringify(v, (k, x) => { if (typeof x === 'string') for (const t of TICS) if (t.re.test(x)) t.found.set(x, 'ending'); return x; });
+for (const t of TICS) if (t.found.size > t.max) warn('말투', `${t.name} ${t.found.size}줄(많아도 ${t.max}줄): ${[...t.found].map(([x, ep]) => `[${ep}] ${x.slice(0, 34)}`).join(' / ')}`);
 
 console.table(summary);
 console.log(`합계: 에피소드 ${EPISODES.length}편 + 엔딩 · 비트 ${totals.beats} · 대사 ${totals.lines}줄 · 글자 ${totals.chars} · 판단 ${totals.decides} · 대응 ${totals.responds} · 아차 ${totals.oops}`);

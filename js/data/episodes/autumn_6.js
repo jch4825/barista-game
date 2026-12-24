@@ -59,7 +59,7 @@ export default {
     ...onlyIf({ trust: { jian: '>=4' } },
       narr('지안이 들어와, 내가 묻기도 전에 먼저 말한다.'),
       say('jian', 'smile', '오늘은 갈색이요. 코코아를 따뜻하게 주세요.'),
-      think('지안 씨가 스스로 색을 골랐다. 색을 물어봐 드린 날들이 쌓여서일까.'),
+      think('오늘은 어떤 색이냐고 물으려던 참이었다. 이제는 지안 씨가 먼저 말해 준다.'),
     ),
     ...onlyIf({ trust: { jian: '<4' } },
       say('jian', 'normal', '음…'),

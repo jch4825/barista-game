@@ -486,7 +486,8 @@ async function chooseBeat(s, b, index, w) {
 }
 
 /* ---------------- 한 잔의 마음 (단골 대응, PRD.md 8장) ---------------- */
-// 반응 연출: 점수 0 = 작은 끄덕임 · 1 = 미소 · 2 = 오래 바라봄. 점수는 보여 주지 않고, 반응은 뒤 장면(after)의 글로도 전함
+// 반응 연출: 점수 0 = 작은 끄덕임 · 1 = 미소 · 2 = 환한 웃음 + 하트. 점수는 보여 주지 않고, 반응은 뒤 장면(after)의 글로도 전함
+// (맞는 대응의 글은 사람마다 다른 행동으로: 같은 말을 되풀이하면 그 말이 정답 표시가 됨, 검수 13.127)
 const REACT = {
   0: { motion: 'nod', ms: 500 },
   1: { face: 'smile', sfx: 'clink', ms: 700 },
@@ -534,7 +535,7 @@ async function respondBeat(s, b, index, w) {
       choice: c.id, kind: c.kind, score: c.score, chosen: plain(fill(c.label)), replays, ms: Math.round(performance.now() - t0),
     });
     const fx = REACT[c.score] || REACT[0];
-    // 힌트 CG 가 떠 있으면 잠깐 걷어 그 사람의 반응(끄덕임 · 미소 · 오래 바라봄)이 보이게 함. CG 아래 인물은 숨어 있어 반응이 보이지 않았음(검수 13.39 12번).
+    // 힌트 CG 가 떠 있으면 잠깐 걷어 그 사람의 반응(끄덕임 · 미소 · 환한 웃음)이 보이게 함. CG 아래 인물은 숨어 있어 반응이 보이지 않았음(검수 13.39 12번).
     // 반응 뒤에는 늘 CG 로 돌아감: 맞는 대응은 그 장면만의 CG(after 맨 앞), 나머지는 힌트 CG. 셋 다 같은 모양이라 CG 로 점수가 드러나지 않음(R-25)
     flushCgOff(s);
     const hintCg = stage.cgId();

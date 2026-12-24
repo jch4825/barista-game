@@ -1,6 +1,6 @@
 /**
  * 하루 끝: 오늘 만난 사람(단골의 반응을 글로 · 어긋났을 때 지은이 배운 점) · 오늘 만든 잔 · 오늘 배운 말 → 지은의 일기와 기분 고르기
- * 점수는 보이지 않습니다(원칙 1). 반응은 대응 직후의 연출과 같은 말(작은 끄덕임 · 미소 · 오래 바라봄)로만 남깁니다(docs/story.md 3장).
+ * 점수는 보이지 않습니다(원칙 1). 반응은 대응 직후의 연출과 같은 말(작은 끄덕임 · 미소 · 환한 웃음)로만 남깁니다(docs/story.md 3장).
  * 옛 게임의 도장이 있는 에피소드면 도장도 함께 보여 줍니다.
  */
 
@@ -21,8 +21,8 @@ import { openScreen } from './screen.js';
 import * as grow from '../core/grow.js';
 import { josa } from '../core/text.js';
 
-/** 대응 직후 연출과 같은 말(runner.js REACT): 0 작은 끄덕임 · 1 미소 · 2 오래 바라봄 */
-export const REACT_TEXT = { 2: '오래 바라봤어요', 1: '살짝 웃었어요', 0: '작게 고개를 끄덕였어요' };
+/** 대응 직후 연출과 같은 말(runner.js REACT): 0 작은 끄덕임 · 1 미소 · 2 환한 웃음(옛 '오래 바라봤어요', 검수 13.127) */
+export const REACT_TEXT = { 2: '환하게 웃었어요', 1: '살짝 웃었어요', 0: '작게 고개를 끄덕였어요' };
 export const metSpeech = (who, score) => `${REGULARS[who]?.name || ''}, ${REACT_TEXT[score] || REACT_TEXT[0]}.`;
 
 /** 이번 판의 기록(store.log): 대응(같은 기회는 마지막 것) · 커피 만들기에서 드린 잔(같은 작업대는 마지막 것: 되감아 다시 한 잔을 두 번 세지 않게). 자유 영업의 하루 잔 수(main.js)도 이것 */

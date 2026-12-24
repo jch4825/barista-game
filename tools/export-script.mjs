@@ -38,7 +38,7 @@ const t = (s) => plain(fill(s || ''));
 const skill = (k) => (k && SKILLS[k] ? ` · 스킬: ${SKILLS[k].name}` : '');
 const SEASON = { spring: '봄', summer: '여름', autumn: '가을', winter: '겨울' };
 // 대응 점수 → 반응 연출(runner.js REACT). 점수는 학생 화면에 나오지 않음
-const SCORE = { 2: '✅ 맞음(+2) → 오래 바라봄', 1: '🙂 무난(+1) → 미소', 0: '· 어긋남(0) → 작은 끄덕임' };
+const SCORE = { 2: '✅ 맞음(+2) → 환한 웃음', 1: '🙂 무난(+1) → 미소', 0: '· 어긋남(0) → 작은 끄덕임' };
 let curSched = [];
 
 function lines(list, depth = 0) {

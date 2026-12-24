@@ -44,7 +44,7 @@ export default {
       say('do', 'normal', '사실, 그만두는 게 무서웠어요. 내일부터 갈 데가 없을까 봐.'),
       say('do', 'smile', '그런데 내가 앉을 자리를 늘 비워 둔 데가 있더라고요. 여기요.'),
       secret('do'),
-      think('도 씨가 무서웠다고 말씀하셨다. 앉을 자리를 만들어 두고 기다린 날들 덕분일까.'),
+      think('늘 허허 웃으시던 도 씨도 무서웠다고 한다. 이 편지는 마감 뒤에, 나도 의자에 앉아서 읽어야겠다.'),
       cg(null),
       mini('brew', {
         id: 'winter_5_do', title: '도 씨의 늘 먹던 거', level: 'normal', book: WINTER_BOOK,
@@ -64,7 +64,7 @@ export default {
       say('han', 'smile', '그리고 이건 딸의 답장이에요. 오늘 아침에 받았어요.'),
       narr('두 번째 종이에 삐뚤빼뚤한 글씨가 있다. "아빠도 아침 먹어."'),
       secret('han'),
-      think('한 씨가 쪽지를 보여 주셨다. 10분을 아껴 드린 날들 덕분일까.'),
+      think('답장은 일곱 글자뿐이다. 그 일곱 글자를 보여 주려고, 쉬는 날인데도 오셨구나.'),
       cg(null),
       leave('han'),
     ),
