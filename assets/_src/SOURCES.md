@@ -332,3 +332,4 @@ Flow 파일 이름에 시각이 없어 받은 시각(파일 시각)을 비고에
 | `cg/cg_winter_wipe_cups.jpg` | `Woman_wiping_mug_behind_counter_a1eb9eff.png` (2026-12-24 02:04) |
 | `cg/cg_spring_bus_window.jpg` | `Woman_riding_bus_leaving_city_e90ed243.png` (2026-12-24 18:11 · 다시 만든 그림: 대사 "도시가 창밖으로 천천히 멀어진다"에 맞게 창밖을 멀어지는 도시와 오후 하늘로. 첫 그림은 `_src/cg_unused/cg_spring_bus_window_v1.jpg`) |
 | `cg/cg_jieun_spill.jpg` | `Woman_wearing_hair_tie_3a5ab900.png` (2026-12-24 18:16 · 고친 그림: 빠져 있던 지은의 손목 머리끈을 넣음. 첫 그림 `Woman_dropping_tray_in_cafe_f4ec11a1.png`에 손목 부분만 옮겨 넣음. 첫 그림은 `_src/cg_unused/cg_jieun_spill_v1.jpg`) |
+| `cg/cg_sumin_secret.jpg` | `Add_hair_tie_to_wrist_0a3049df.png` (2026-12-24 18:22 · 고친 그림: 빠져 있던 지은의 손목 머리끈을 넣음. 첫 그림 `Girl_reading_letter_in_cafe_ea007cf8_2K.jpg`에 머리끈 둘레만 옮겨 넣음. 첫 그림은 `_src/cg_unused/cg_sumin_secret_v1.jpg`) |

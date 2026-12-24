@@ -334,6 +334,9 @@ Object.assign(IMAGE_PROMPTS, {
 
 IMAGE_PROMPTS.cg_winter_chalk_name = { ...IMAGE_PROMPTS.cg_eye_5, title: '장면 · 마지막 컷 · 칠판의 빈칸', note: '사장의 눈 5(cg_eye_5)의 오른쪽 아래를 잘라 확대한 그림 · 글씨는 게임이 얹음' };
 
+/* 합격 통지서: 빠져 있던 지은의 손목 머리끈을 넣음(2026-12-24, 검수 13.126). 손목 둘레를 잘라 Flow 에서 고친 뒤 머리끈 둘레만 원래 그림에 옮겨 넣음 */
+IMAGE_PROMPTS.cg_sumin_secret.prompt += '\n\n[머리끈 고치기: 손목 둘레를 자른 조각 · jieun_sheet 를 참조로 고친 뒤 머리끈 둘레만 첫 그림에 옮겨 넣음]\nEdit the first reference picture. Keep everything in it exactly the same: the same crop, the same two arms, hands and fingers resting on the counter, the rolled-up cream sleeves, the green apron, the letter and envelope, the other hand, the floor, chairs, tiles, the same camera position, framing, line work, light and colours. Change ONLY one small thing: add the mustard yellow fabric hair tie (a small wrinkled scrunchie) that she wears on her wrist in the character sheet, the second reference picture. It goes around the wrist of the NEARER arm, the lower one in front, whose hand lies closer to us, just above that hand. It wraps snugly around the wrist, follows the slant of the arm, and is the same shape and mustard colour as in the character sheet, with bold clean outlines. It is only slightly wider than the wrist. The other wrist, farther back, stays bare. Nothing else is added, moved or removed. 16:9. Avoid: text, letters, numbers, signs, logos, watermark, distorted hands, extra fingers, a second hair tie.';
+
 /* 손녀 스탠딩(2026-11-08): 요청서의 글로는 Flow에서 막혀 사용자가 직접 만듦 */
 Object.assign(IMAGE_PROMPTS, {
   granddaughter_normal: { title: '손녀 · 보통', from: 'none', prompt: '', neg: '', note: '사용자가 Flow에서 직접 만든 그림 · 프롬프트 기록 없음' },
