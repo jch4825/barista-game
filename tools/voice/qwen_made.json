@@ -35593,18 +35593,6 @@
   "flag": "",
   "at": "2026-11-10 01:07"
  },
- "2e1565ec": {
-  "who": "jieun",
-  "sig": "eaa66dc38a7a",
-  "sim": 0.9929,
-  "rate": 5.71,
-  "fall": 60,
-  "try": 2,
-  "style": "plain",
-  "emo": false,
-  "flag": "",
-  "at": "2026-11-10 01:09"
- },
  "27e7dd69": {
   "who": "jieun",
   "sig": "6bb0068393b1",
@@ -51284,5 +51272,18 @@
   "emo": false,
   "flag": "",
   "at": "2026-12-01 01:45"
+ },
+ "74d655d7": {
+  "who": "jieun",
+  "sig": "584dd14066c7",
+  "sim": 0.9921,
+  "rate": 5.8,
+  "fall": 100,
+  "phon": true,
+  "try": 1,
+  "style": "plain",
+  "emo": false,
+  "flag": "",
+  "at": "2026-12-24 17:53"
  }
 }
