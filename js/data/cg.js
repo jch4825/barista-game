@@ -15,7 +15,7 @@ const P = (bg, v, cast = [], props = [], desc = '', extra = {}) => ({ bg, v, cas
 
 export const CGS = {
   /* ---------- 봄 ---------- */
-  spring_bus_window: { ep: 'spring_1', title: '봄 · 바닷가로 가는 버스', ph: P('bus_terminal', 'evening', ['jieun:nervous'], ['bus', 'bag'], '큰 가방을 안고 바라보는 창밖의 바다') },
+  spring_bus_window: { ep: 'spring_1', title: '봄 · 바닷가로 가는 버스', ph: P('bus_terminal', 'evening', ['jieun:nervous'], ['bus', 'bag'], '큰 가방을 안고 바라보는, 바다 건너로 멀어지는 도시') },
   spring_first_cup: { ep: 'spring_1', title: '봄 · 첫 컵', ph: P('hall', 'evening', ['owner', 'jieun:nervous'], ['milk'], '사장님이 건네는 따뜻한 우유') },
   spring_haesun_first: { ep: 'spring_2', title: '봄 · 곧장 창가로 가는 할머니', ph: P('hall', 'morning', ['haesun'], ['door'], '메뉴판은 보지도 않고 창가 자리로') },
   spring_kang_harbor: { ep: 'spring_3', title: '봄 · 항구로 내려가는 뒷모습', ph: P('harbor', 'dawn', ['kang'], ['light'], '배가 나가는 새벽, 말없이 내려가는 강 씨') },

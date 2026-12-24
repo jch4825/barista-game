@@ -330,3 +330,4 @@ Flow 파일 이름에 시각이 없어 받은 시각(파일 시각)을 비고에
 | `cg/cg_kang_peekaboo.jpg` | `Fisherman_playing_peekaboo_with_…_94d9ebfa.png` (2026-12-24 02:04) |
 | `cg/cg_winter_dawn_power.jpg` | `Woman_holding_kettle_in_cafe_2ae632f9.png` (2026-12-24 02:04) |
 | `cg/cg_winter_wipe_cups.jpg` | `Woman_wiping_mug_behind_counter_a1eb9eff.png` (2026-12-24 02:04) |
+| `cg/cg_spring_bus_window.jpg` | `Woman_riding_bus_leaving_city_e90ed243.png` (2026-12-24 18:11 · 다시 만든 그림: 대사 "도시가 창밖으로 천천히 멀어진다"에 맞게 창밖을 멀어지는 도시와 오후 하늘로. 첫 그림은 `_src/cg_unused/cg_spring_bus_window_v1.jpg`) |
