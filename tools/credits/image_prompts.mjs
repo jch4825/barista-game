@@ -395,5 +395,12 @@ for (const { id, refs, prompt } of JSON.parse(fs.readFileSync(new URL('./cg_prom
   IMAGE_PROMPTS[`cg_${id}`] ||= { title: `장면 · ${CGS[id].title}`, from: 'chat', prompt, neg: '', note: `참조 이미지: ${refs.join(' · ')} · 1376×768` };
 }
 
+// 가게 모습 · 소품이 어긋나 다시 만든 그림 14장(2026-12-25, 검수 13.132): 새 프롬프트로 바꾸고, 처음 그림은 assets/_src/cg_unused/
+for (const { id, refs, why, prompt } of JSON.parse(fs.readFileSync(new URL('./cg_prompts_fix.json', import.meta.url), 'utf8'))) {
+  const big = id === 'eye_11' ? '2K 2752×1536' : '1376×768';
+  IMAGE_PROMPTS[`cg_${id}`] = { title: IMAGE_PROMPTS[`cg_${id}`]?.title || `장면 · ${CGS[id].title}`, from: 'chat', prompt, neg: '', note: `다시 만든 그림: ${why} · 참조 이미지: ${refs.join(' · ')} · ${big}` };
+}
+IMAGE_PROMPTS.cg_winter_chalk_name = { ...IMAGE_PROMPTS.cg_eye_5, title: '장면 · 마지막 컷 · 칠판의 빈칸', note: '다시 만든 사장의 눈 5(cg_eye_5)의 칠판을 잘라 확대한 그림 · 글씨는 게임이 얹음' };
+
 /** 원래 파일 이름이 SOURCES.md 에 없는 그림 */
 export const NO_SOURCE_NOTE = '원래 파일 이름 기록 없음';

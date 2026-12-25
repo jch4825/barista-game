@@ -335,3 +335,19 @@ Flow 파일 이름에 시각이 없어 받은 시각(파일 시각)을 비고에
 | `cg/cg_spring_bus_window.jpg` | `Woman_riding_bus_leaving_city_e90ed243.png` (2026-12-24 18:11 · 다시 만든 그림: 대사 "도시가 창밖으로 천천히 멀어진다"에 맞게 창밖을 멀어지는 도시와 오후 하늘로. 첫 그림은 `_src/cg_unused/cg_spring_bus_window_v1.jpg`) |
 | `cg/cg_jieun_spill.jpg` | `Woman_wearing_hair_tie_3a5ab900.png` (2026-12-24 18:16 · 고친 그림: 빠져 있던 지은의 손목 머리끈을 넣음. 첫 그림 `Woman_dropping_tray_in_cafe_f4ec11a1.png`에 손목 부분만 옮겨 넣음. 첫 그림은 `_src/cg_unused/cg_jieun_spill_v1.jpg`) |
 | `cg/cg_sumin_secret.jpg` | `Add_hair_tie_to_wrist_0a3049df.png` (2026-12-24 18:22 · 고친 그림: 빠져 있던 지은의 손목 머리끈을 넣음. 첫 그림 `Girl_reading_letter_in_cafe_ea007cf8_2K.jpg`에 머리끈 둘레만 옮겨 넣음. 첫 그림은 `_src/cg_unused/cg_sumin_secret_v1.jpg`) |
+| `cg/cg_haesun_secret.jpg` | `Elderly_woman_sitting_in_cafe_19db52cb.png` (2026-12-25 09:31 · 다시 만든 그림: 가게 배치를 배경대로. 앞 그림은 `_src/cg_unused/cg_haesun_secret_v1.jpg`) |
+| `cg/cg_kang_secret.jpg` | `Fisherman_holding_mug_inside_cafe_35d695cc.png` (2026-12-25 09:31 · 다시 만든 그림: 가게 배치 · 눈 덮인 새벽. 앞 그림은 `_src/cg_unused/cg_kang_secret_v1.jpg`) |
+| `cg/cg_noh_secret.jpg` | `Two_men_behind_cafe_counter_3d33b02d.png` (2026-12-25 09:31 · 다시 만든 그림: 가게 배치를 배경대로. 앞 그림은 `_src/cg_unused/cg_noh_secret_v1.jpg`) |
+| `cg/cg_winter_owner_return.jpg` | `Cafe_owner_entering_winter_cafe_a299066b.png` (2026-12-25 09:31 · 다시 만든 그림: 문 하나 · 칠판 · 선반. 앞 그림은 `_src/cg_unused/cg_winter_owner_return_v1.jpg`) |
+| `cg/cg_eye_11.jpg` | `Editing_picture_lighting_for_bla…_fbf3d891.png` (2026-12-25 09:31 · 다시 만든 그림: 옆집이 아니라 카페 창에 불빛. 고친 부분만 첫 그림(2K)에 옮겨 넣음. 앞 그림은 `_src/cg_unused/cg_eye_11_v1.jpg`) |
+| `cg/cg_spring_gull_bread.jpg` | `Woman_and_seagull_at_cafe_f14f5488.png` (2026-12-25 09:31 · 다시 만든 그림: 차양 하나 · 간판. 앞 그림은 `_src/cg_unused/cg_spring_gull_bread_v1.jpg`) |
+| `cg/cg_eye_5.jpg` | `Editing_image_with_chalk_drawing_67e200fc.png` (2026-12-25 09:31 · 다시 만든 그림: 세로로 긴 칠판. `cg_winter_chalk_name.jpg`는 이 그림에서 잘라 냄. 앞 그림은 `_src/cg_unused/cg_eye_5_v1.jpg`) |
+| `cg/cg_jian_secret.jpg` | `Two_women_behind_cafe_counter_75e753a2.png` (2026-12-25 09:31 · 다시 만든 그림: 가게 카운터를 배경대로. 앞 그림은 `_src/cg_unused/cg_jian_secret_v1.jpg`) |
+| `cg/cg_summer_stroller_step.jpg` | `Mother_entering_cafe_with_stroller_13a1ec1d.png` (2026-12-25 09:38 · 다시 만든 그림: 벤치와 문 자리 · 문턱에 걸린 바퀴. 앞의 세운 칠판은 손으로 다듬음. 앞 그림은 `_src/cg_unused/cg_summer_stroller_step_v1.jpg`) |
+| `cg/cg_spring_bus_window.jpg` | `Young_woman_looking_out_bus_d827f061.png` (2026-12-25 09:31 · 다시 만든 그림: 버스 놀이와 같은 창틀 · 의자. 앞 그림은 `_src/cg_unused/cg_spring_bus_window_v2.jpg`) |
+| `cg/cg_eye_9.jpg` | `Editing_image_with_hand_and_8c1cbd03.png` (2026-12-25 09:48 · 다시 만든 그림: 같은 열쇠 · 사장님의 손을 높이 듦. 앞 그림은 `_src/cg_unused/cg_eye_9_v1.jpg`) |
+| `cg/cg_eye_7.jpg` | `Edit_apron_strings_color_891198f4.png` (2026-12-25 09:31 · 다시 만든 그림: 앞치마 끈. 앞 그림은 `_src/cg_unused/cg_eye_7_v1.jpg`) |
+| `cg/cg_pass_summer.jpg` | `Editing_kettle_in_reference_picture_9220f1e2.png` (2026-12-25 09:31 · 다시 만든 그림: 드립 주전자. 앞 그림은 `_src/cg_unused/cg_pass_summer_v1.jpg`) |
+| `cg/cg_autumn_first_drip.jpg` | `Editing_kettle_in_reference_picture_65d9049c.png` (2026-12-25 09:31 · 다시 만든 그림: 드립 주전자. 앞 그림은 `_src/cg_unused/cg_autumn_first_drip_v1.jpg`) |
+
+2026-12-25(검수 13.132): 배경 27장 · 장면 그림 60장에서 오른쪽 아래의 반짝이 표시를 지웠습니다. 지우기 전 원본은 이 컴퓨터의 `assets/_src/_check/marks_original_2026-12-25/`(git 에 넣지 않음).
