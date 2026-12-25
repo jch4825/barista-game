@@ -19,7 +19,7 @@ export const CGS = {
   spring_first_cup: { ep: 'spring_1', title: '봄 · 첫 컵', ph: P('hall', 'evening', ['owner', 'jieun:nervous'], ['milk'], '사장님이 건네는 따뜻한 우유') },
   spring_haesun_first: { ep: 'spring_2', title: '봄 · 곧장 창가로 가는 할머니', ph: P('hall', 'morning', ['haesun'], ['door'], '메뉴판은 보지도 않고 창가 자리로') },
   spring_kang_harbor: { ep: 'spring_3', title: '봄 · 항구로 내려가는 뒷모습', ph: P('harbor', 'dawn', ['kang'], ['light'], '배가 나가는 새벽, 말없이 내려가는 강 씨') },
-  do_candy: { ep: 'spring_4', title: '봄 · 도 씨의 사탕 주머니', ph: P('cafe_front', 'morning', ['do:smile'], ['hand'], '비 오는 날, 우비 입은 아이들에게 사탕을') },
+  do_candy: { ep: 'spring_4', title: '봄 · 박 씨의 사탕 주머니', ph: P('cafe_front', 'morning', ['do:smile'], ['hand'], '비 오는 날, 우비 입은 아이들에게 사탕을') },
   spring_crew: { ep: 'spring_5', title: '봄 · 벚꽃 주간의 촬영', ph: P('alley', 'morning', ['actor', 'agent'], ['camera'], '골목에 벚꽃, 촬영 팀') },
   spring_gull_bread: { ep: 'spring_6', title: '봄 · 빵과 그 갈매기', ph: P('cafe_front', 'morning', ['jieun:surprised'], ['bread'], '빵 바구니로 슬금슬금 다가오는 갈매기') },
   haesun_jar: { ep: 'spring_7', title: '봄 · 한 번에 열린 병뚜껑', ph: P('hall', 'spring', ['haesun:smile', 'jieun:surprised'], ['hand'], '꿈쩍 않던 딸기청 병뚜껑이 펑') },

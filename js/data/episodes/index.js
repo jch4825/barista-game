@@ -46,7 +46,7 @@ export const EPISODES = [
 
 /** 계절(막): 달력의 한 줄. sub 는 달력에 보이는 한 줄 소개 */
 export const ACTS = [
-  { n: 1, season: 'spring', title: '봄 · 첫 컵', sub: '바닷가 마을 카페에 온 지은. 해순 할머니 · 도 씨 · 강 씨를 만나요.', ids: ['spring_1', 'spring_2', 'spring_3', 'spring_4', 'spring_5', 'spring_6', 'spring_7'] },
+  { n: 1, season: 'spring', title: '봄 · 첫 컵', sub: '바닷가 마을 카페에 온 지은. 해순 할머니 · 박 씨 · 강 씨를 만나요.', ids: ['spring_1', 'spring_2', 'spring_3', 'spring_4', 'spring_5', 'spring_6', 'spring_7'] },
   { n: 2, season: 'summer', title: '여름 · 줄', sub: '사진 한 장으로 카페가 붐벼요. 지안 · 한 씨 · 은주 · 수민 · 노 씨를 만나요.', ids: ['summer_1', 'summer_2', 'summer_3', 'summer_4', 'summer_5', 'summer_6', 'summer_7'] },
   { n: 3, season: 'autumn', title: '가을 · 손', sub: '사장님의 손이 떨려요. 열쇠를 받고 혼자 가게를 열어요.', ids: ['autumn_1', 'autumn_2', 'autumn_3', 'autumn_4', 'autumn_5', 'autumn_6', 'autumn_7'] },
   { n: 4, season: 'winter', title: '겨울 · 불', sub: '폭설로 마을이 정전돼요. 불이 켜진 곳은 카페뿐이에요.', ids: ['winter_1', 'winter_2', 'winter_3', 'winter_4', 'winter_5', 'winter_6', 'winter_7'] },

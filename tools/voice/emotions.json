@@ -49,6 +49,12 @@
    "ko": "작고 조용하게",
    "en": "Small and quiet."
   },
+  "31285527": {
+   "who": "think",
+   "text": "봄이 되면 늘 앉던 그 구석 자리가 비겠구나.",
+   "ko": "조금 쓸쓸한 혼잣말",
+   "en": "A little wistful."
+  },
   "35296930": {
    "who": "noh",
    "text": "허, 지나가다 들렀다니까.",
@@ -163,12 +169,6 @@
    "ko": "미소 지으며 쑥스럽고 설레게",
    "en": "Smiling, shy and a little excited."
   },
-  "77670983": {
-   "who": "think",
-   "text": "도 씨가 처음 앉으셨다.",
-   "ko": "뭉클하고 기쁜 혼잣말",
-   "en": "Touched and happy."
-  },
   "78820310": {
    "who": "jieun",
    "text": "죄송해요, 얼음이 다 떨어졌어요.",
@@ -193,12 +193,6 @@
    "ko": "서두르지 않게 차분하게 궁리",
    "en": "Calmly planning, unhurried."
   },
-  "92172317": {
-   "who": "owner",
-   "text": "도 씨예요. 서른 해 동안 이 골목의 편지를 다 나른 우체부예요.",
-   "ko": "차분하게 소개, 살짝 정겹게",
-   "en": "Calmly introducing, with warmth."
-  },
   "92656625": {
    "who": "jieun",
    "text": "여섯 시 십 분이라서요.",
@@ -222,6 +216,18 @@
    "text": "괜찮아요. 잘 마실게요.",
    "ko": "작고 조용하게",
    "en": "Small and quiet."
+  },
+  "58d87703": {
+   "who": "think",
+   "text": "박 씨가 처음 앉으셨다.",
+   "ko": "뭉클하고 기쁜 혼잣말",
+   "en": "Touched and happy."
+  },
+  "5eb483ef": {
+   "who": "owner",
+   "text": "박 씨예요. 서른 해 동안 이 골목의 편지를 다 나른 우체부예요.",
+   "ko": "차분하게 소개, 살짝 정겹게",
+   "en": "Calmly introducing, with warmth."
   },
   "ccb28d2b": {
    "who": "granddaughter",
@@ -277,9 +283,9 @@
    "ko": "담담하고 차분하게 묻기",
    "en": "Calm, plain question."
   },
-  "46bb11cc": {
+  "bb08ac9a": {
    "who": "jieun",
-   "text": "도시의 큰 카페에서 석 달 일했어요. 그런데 저는 손이 느려서, 서두르면 자꾸 쏟았어요.",
+   "text": "번화가의 큰 카페에서 석 달 일했어요. 그런데 저는 손이 느려서, 서두르면 자꾸 쏟았어요.",
    "ko": "부끄러운 일을 털어놓듯 조용히, 끝으로 갈수록 작아짐",
    "en": "Quietly confessing something embarrassing; a little ashamed, voice growing softer toward the end."
   },
@@ -295,9 +301,9 @@
    "ko": "말을 돌리며 다정하게, 따뜻하게 챙김",
    "en": "Kindly changing the subject, warm and caring."
   },
-  "b63cb82c": {
+  "c62ae98f": {
    "who": "think",
-   "text": "따뜻하다. 도시에서는 무엇이든 한 번도 천천히 마셔 본 적이 없었다.",
+   "text": "따뜻하다. 전에 일하던 카페에서는 무엇이든 한 번도 천천히 마셔 본 적이 없었다.",
    "ko": "따뜻함에 마음이 풀리며 조용히 감동",
    "en": "Gently moved by the warmth, quiet and soft."
   },
@@ -1489,9 +1495,9 @@
    "ko": "허허 웃으며 밝게, 너스레를 떨듯",
    "en": "Laughing heartily, joking it off."
   },
-  "09555bfc": {
+  "74eb257c": {
    "who": "think",
-   "text": "도 씨는 웃으며 서 계시지만, 눈은 의자로 갔다. 어떻게 할까?",
+   "text": "박 씨는 웃으며 서 계시지만, 눈은 의자로 갔다. 어떻게 할까?",
    "ko": "조심스럽게 살피며 고민하는 혼잣말",
    "en": "Carefully observing, wondering what to do."
   },
@@ -1507,9 +1513,9 @@
    "ko": "웃으며 밝게, 조금 바쁘게",
    "en": "Cheerful and a little rushed."
   },
-  "788daba2": {
+  "2bde4022": {
    "who": "think",
-   "text": "도 씨는 의자를 보셨다. 앉을 자리를 준비해 둘 걸 그랬나.",
+   "text": "박 씨는 의자를 보셨다. 앉을 자리를 준비해 둘 걸 그랬나.",
    "ko": "조금 아쉬워하는 혼잣말",
    "en": "A little regretful, to herself."
   },
@@ -1519,15 +1525,15 @@
    "ko": "당황해서 손사래 치듯, 빠르게",
    "en": "Flustered, waving it off quickly."
   },
-  "da5551ab": {
+  "9a797c6f": {
    "who": "think",
-   "text": "앉으라고 하니 오히려 서두르셨다. 도 씨가 앉고 싶을 때까지 기다려야 하나 보다.",
+   "text": "앉으라고 하니 오히려 서두르셨다. 박 씨가 앉고 싶을 때까지 기다려야 하나 보다.",
    "ko": "조용히 반성하며 깨달음",
    "en": "Quietly reflecting and realizing."
   },
-  "b894f91f": {
+  "6d7b0287": {
    "who": "owner",
-   "text": "도 씨는 서른 해 동안 여기서 한 번도 안 앉았어요.",
+   "text": "박 씨는 서른 해 동안 여기서 한 번도 안 앉았어요.",
    "ko": "담담하게, 조금 무게 있게",
    "en": "Calm, with a little weight."
   },
@@ -1549,9 +1555,9 @@
    "ko": "하루를 되새기며 차분하게, 조금 감탄",
    "en": "Calmly reflecting on the day, a little moved."
   },
-  "cbf19ac0": {
+  "fed5662c": {
    "who": "jieun",
-   "text": "새벽 여섯 시. 불 꺼진 카페 앞에 강 씨가 서 있었다. 사장님이 손으로 커피를 내렸다. 도 씨는 서서 커피를 마신다.",
+   "text": "새벽 여섯 시. 불 꺼진 카페 앞에 강 씨가 서 있었다. 사장님이 손으로 커피를 내렸다. 박 씨는 서서 커피를 마신다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -1645,9 +1651,9 @@
    "ko": "비에 젖어 걱정스럽고 다급하게",
    "en": "Soaked and worried, anxious."
   },
-  "3ab30228": {
+  "713e38a8": {
    "who": "think",
-   "text": "도 씨는 자기보다 편지를 먼저 걱정하신다. 무엇을 해 드리면 좋을까?",
+   "text": "박 씨는 자기보다 편지를 먼저 걱정하신다. 무엇을 해 드리면 좋을까?",
    "ko": "걱정하며 무엇을 할지 궁리",
    "en": "Concerned, wondering how to help."
   },
@@ -1663,9 +1669,9 @@
    "ko": "웃으며 고마워함",
    "en": "Smiling, thankful."
   },
-  "9ac1af8f": {
+  "28c7b80f": {
    "who": "think",
-   "text": "도 씨에게는 커피보다 편지가 먼저였다. 닦을 것을 드릴 걸 그랬다.",
+   "text": "박 씨에게는 커피보다 편지가 먼저였다. 닦을 것을 드릴 걸 그랬다.",
    "ko": "아쉬워하며 조용히 배우듯",
    "en": "Quietly regretful, learning from it."
   },
@@ -1675,9 +1681,9 @@
    "ko": "당황해서 손사래 치듯",
    "en": "Flustered, politely refusing."
   },
-  "bfda0718": {
+  "9e645f98": {
    "who": "think",
-   "text": "남의 편지가 든 가방이다. 도 씨는 그 가방을 남의 손에 맡기지 않으신다.",
+   "text": "남의 편지가 든 가방이다. 박 씨는 그 가방을 남의 손에 맡기지 않으신다.",
    "ko": "깨달으며 조용히",
    "en": "Quietly understanding."
   },
@@ -1693,9 +1699,9 @@
    "ko": "웃으며 고집스럽게, 자랑하듯",
    "en": "Laughing, stubborn and a little proud."
   },
-  "5b86f92f": {
+  "37038c0b": {
    "who": "think",
-   "text": "비가 와도 아이스 아메리카노. 도 씨가 늘 드시는 것은 잊지 말고 기억해 두자.",
+   "text": "비가 와도 아이스 아메리카노. 박 씨가 늘 드시는 것은 잊지 말고 기억해 두자.",
    "ko": "다짐하며 기억해 두듯",
    "en": "Making a mental note."
   },
@@ -1729,9 +1735,9 @@
    "ko": "허허 웃으며 쑥스럽게 자랑",
    "en": "Chuckling, a little shy but proud."
   },
-  "32a41180": {
+  "7eccf268": {
    "who": "think",
-   "text": "늘 서서 급하게 마시는 도 씨의 가방에는, 편지 말고 아이들 몫도 들어 있었다.",
+   "text": "늘 서서 급하게 마시는 박 씨의 가방에는, 편지 말고 아이들 몫도 들어 있었다.",
    "ko": "감동해서 조용히 되새김",
    "en": "Quietly moved, reflecting."
   },
@@ -1753,9 +1759,9 @@
    "ko": "고마움과 다짐이 섞인 조용한 혼잣말",
    "en": "A quiet thought, grateful and hopeful."
   },
-  "1ff73956": {
+  "1a04832e": {
    "who": "jieun",
-   "text": "금 씨가 줄에서 재촉했다. 사장님이 \"맛은 시간이 만듭니다\"라고 했다. 비 오는 날, 도 씨는 편지부터 닦았다.",
+   "text": "금 씨가 줄에서 재촉했다. 사장님이 \"맛은 시간이 만듭니다\"라고 했다. 비 오는 날, 박 씨는 편지부터 닦았다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -2251,9 +2257,9 @@
    "ko": "밝고 반갑게",
    "en": "Bright and glad."
   },
-  "9a58b4ac": {
+  "c59ea93c": {
    "who": "think",
-   "text": "늘 먹던 것. 도 씨는 비가 와도 아이스 아메리카노, 유리컵에 담아 서서 드신다.",
+   "text": "늘 먹던 것. 박 씨는 비가 와도 아이스 아메리카노, 유리컵에 담아 서서 드신다.",
    "ko": "기억해 내며 자신 있게",
    "en": "Remembering, confident."
   },
@@ -2347,9 +2353,9 @@
    "ko": "가슴이 벅차 조용히 감동한 혼잣말",
    "en": "Deeply touched, a quiet moved inner voice."
   },
-  "0c070af5": {
+  "a89e284a": {
    "who": "think",
-   "text": "도시 카페에서는 늘 \"저기요\"라고만 불렸다. 내 이름을 아는 손님은 한 명도 없었다.",
+   "text": "전에 일하던 카페에서는 늘 \"저기요\"라고만 불렸다. 내 이름을 아는 손님은 한 명도 없었다.",
    "ko": "지난날을 떠올리며 조금 쓸쓸하게",
    "en": "Recalling the past, a little lonely."
   },
@@ -3457,9 +3463,9 @@
    "ko": "밝고 시원시원하게",
    "en": "Bright and brisk."
   },
-  "5c41573e": {
+  "e52d19be": {
    "who": "think",
-   "text": "도 씨는 늘 아이스 아메리카노다. 오늘처럼 더운 날에는 얼음을 넉넉히 넣어 드리자.",
+   "text": "박 씨는 늘 아이스 아메리카노다. 오늘처럼 더운 날에는 얼음을 넉넉히 넣어 드리자.",
    "ko": "배려하며 다정하게 준비하듯",
    "en": "Thoughtful, planning kindly."
   },
@@ -3469,9 +3475,9 @@
    "ko": "시원해서 살 것 같다는 듯 크게 안도",
    "en": "A big relieved sigh, refreshed."
   },
-  "cc9282e4": {
+  "ed96e464": {
    "who": "think",
-   "text": "도 씨는 무거운 가방을 내려놓을 곳이 없다. 어떻게 할까?",
+   "text": "박 씨는 무거운 가방을 내려놓을 곳이 없다. 어떻게 할까?",
    "ko": "걱정하며 궁리",
    "en": "Concerned, wondering what to do."
   },
@@ -3499,9 +3505,9 @@
    "ko": "허허 웃으며 체념하듯 너그럽게",
    "en": "Chuckling, resigned but easygoing."
   },
-  "4d4aa42d": {
+  "03930ead": {
    "who": "think",
-   "text": "도 씨의 일을 내가 바꿀 수는 없다. 대신 내가 할 수 있는 일을 찾아야겠다.",
+   "text": "박 씨의 일을 내가 바꿀 수는 없다. 대신 내가 할 수 있는 일을 찾아야겠다.",
    "ko": "조용히 다짐",
    "en": "Quietly resolving."
   },
@@ -3625,9 +3631,9 @@
    "ko": "담담하게, 살짝 웃음기 섞어 일러 둠",
    "en": "Calm, a hint of a smile, warning her."
   },
-  "9cd458ba": {
+  "fe74dc32": {
    "who": "jieun",
-   "text": "도 씨의 가방은 여름에 더 무겁다. 은주 씨는 요즘 아기하고만 이야기한다고 했다.",
+   "text": "박 씨의 가방은 여름에 더 무겁다. 은주 씨는 요즘 아기하고만 이야기한다고 했다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -3643,9 +3649,9 @@
    "ko": "차분하고 단단하게",
    "en": "Calm and steady."
   },
-  "cefdf0c6": {
+  "4e515783": {
    "who": "think",
-   "text": "도시 카페의 줄이 떠오른다. 그래도 여기서는 사장님이 옆에 계신다.",
+   "text": "전에 일하던 카페의 긴 줄이 떠오른다. 그래도 여기서는 사장님이 옆에 계신다.",
    "ko": "긴장되지만 마음을 다잡는 혼잣말",
    "en": "Tense but steadying herself."
   },
@@ -4867,9 +4873,9 @@
    "ko": "흐뭇하게 칭찬",
    "en": "Pleased, praising her."
   },
-  "6a60b16f": {
+  "fef180ef": {
    "who": "think",
-   "text": "도 씨는 퇴직 이야기를 피하고 싶어 보이지만, 의자는 오래 보신다. 어떻게 할까?",
+   "text": "박 씨는 퇴직 이야기를 피하고 싶어 보이지만, 의자는 오래 보신다. 어떻게 할까?",
    "ko": "살피며 조심스럽게 궁리",
    "en": "Observing, carefully wondering."
   },
@@ -4885,9 +4891,9 @@
    "ko": "조용하고 진심으로",
    "en": "Quiet and sincere."
   },
-  "f5db5874": {
+  "f34eacf4": {
    "who": "think",
-   "text": "도 씨는 의자를 한참 보셨다. 잔을 그 앞에 놓아 드릴 걸 그랬나.",
+   "text": "박 씨는 의자를 한참 보셨다. 잔을 그 앞에 놓아 드릴 걸 그랬나.",
    "ko": "아쉬워하며 조용히",
    "en": "Quietly regretful."
   },
@@ -4897,9 +4903,9 @@
    "ko": "머뭇거리다 짧게 넘기듯",
    "en": "A pause, then brushing it off."
   },
-  "9768c5c2": {
+  "9386cf42": {
    "who": "think",
-   "text": "도 씨도 아직 모르시는 일이었다. 묻지 말고 쉴 자리를 드릴 걸.",
+   "text": "박 씨도 아직 모르시는 일이었다. 묻지 말고 쉴 자리를 드릴 걸.",
    "ko": "반성하며 조용히",
    "en": "Quietly reflecting."
   },
@@ -4915,9 +4921,9 @@
    "ko": "미소 지으며 편안하고 신기하게",
    "en": "Smiling, relaxed and amazed."
   },
-  "90f78115": {
+  "40d7f695": {
    "who": "think",
-   "text": "도 씨가 처음 앉으셨다. 앉으라고 재촉하지 않고, 자리만 비워 둔 날들 덕분일까.",
+   "text": "박 씨가 처음 앉으셨다. 앉으라고 재촉하지 않고, 자리만 비워 둔 날들 덕분일까.",
    "ko": "뭉클하고 기쁜 혼잣말",
    "en": "Touched and happy."
   },
@@ -5839,9 +5845,9 @@
    "ko": "기뻐하며 조금 아쉬운 혼잣말",
    "en": "Happy, but a little wistful."
   },
-  "9969b589": {
+  "553affa5": {
    "who": "think",
-   "text": "가게는 이미 닫았고, 도 씨는 들어와도 될지 망설이신다. 어떻게 할까?",
+   "text": "가게는 이미 닫았고, 박 씨는 들어와도 될지 망설이신다. 어떻게 할까?",
    "ko": "배려하며 조심스럽게 궁리",
    "en": "Considerate, carefully wondering."
   },
@@ -5863,9 +5869,9 @@
    "ko": "미소 지으며 미안하고 고마워함",
    "en": "Smiling, apologetic and grateful."
   },
-  "ffa1f41e": {
+  "b880a3ae": {
    "who": "think",
-   "text": "들어오시라고 하니 반가워하셨다. 그래도 도 씨는 끝까지 서 계셨다.",
+   "text": "들어오시라고 하니 반가워하셨다. 그래도 박 씨는 끝까지 서 계셨다.",
    "ko": "조금 아쉬워하며 조용히",
    "en": "Quietly, a little regretful."
   },
@@ -5875,9 +5881,9 @@
    "ko": "허허 웃으며 쑥스럽게 손사래",
    "en": "Chuckling, shyly waving it off."
   },
-  "f0c9b60e": {
+  "11e1238e": {
    "who": "think",
-   "text": "도 씨에게는 축하보다, 조용히 하루를 끝낼 자리가 필요하셨나 보다.",
+   "text": "박 씨에게는 축하보다, 조용히 하루를 끝낼 자리가 필요하셨나 보다.",
    "ko": "알아차리며 조용히",
    "en": "Quietly realizing."
   },
@@ -5911,9 +5917,9 @@
    "ko": "따뜻하게 바라는 혼잣말",
    "en": "A warm, hopeful inner thought."
   },
-  "5bd17cfc": {
+  "d30b1da4": {
    "who": "jieun",
-   "text": "한 씨가 딸과 함께 왔다. 마감 무렵, 도 씨가 마지막 배달을 마치고 왔다. 빈 가방을 못에 걸었다.",
+   "text": "한 씨가 딸과 함께 왔다. 마감 무렵, 박 씨가 마지막 배달을 마치고 왔다. 빈 가방을 못에 걸었다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -6223,9 +6229,9 @@
    "ko": "미소 지으며 안도하고 고마워함, 울컥하듯",
    "en": "Smiling, relieved and grateful, a little choked up."
   },
-  "60988ed0": {
+  "6546ba50": {
    "who": "think",
-   "text": "도 씨가 무서웠다고 말씀하셨다. 앉을 자리를 만들어 두고 기다린 날들 덕분일까.",
+   "text": "박 씨가 무서웠다고 말씀하셨다. 앉을 자리를 만들어 두고 기다린 날들 덕분일까.",
    "ko": "뭉클하고 고마운 혼잣말",
    "en": "Moved and grateful."
   },
@@ -6511,9 +6517,9 @@
    "ko": "미소 지으며 따뜻하게, 조금 뭉클하게",
    "en": "Smiling, warm, a little moved."
   },
-  "072bd58f": {
+  "c504d4fd": {
    "who": "think",
-   "text": "은주 씨도 나처럼 도시 카페에서 일했었다. 그 이야기를 들어 줄 사람이 이제야 생긴 거구나.",
+   "text": "은주 씨도 예전에 나처럼 카페에서 일했었다. 그 이야기를 들어 줄 사람이 이제야 생긴 거구나.",
    "ko": "뭉클하고 공감하는 혼잣말",
    "en": "Moved, empathizing."
   },
@@ -7801,9 +7807,9 @@
    "ko": "처음 만난 사람 앞에서 긴장해 조금 머뭇거리며 공손하게",
    "en": "Nervous and a little timid, introducing herself politely; slightly hesitant."
   },
-  "bcc3b04e": {
+  "188a8e08": {
    "who": "jieun",
-   "text": "도시의 큰 카페에서 석 달 일했어요.",
+   "text": "번화가의 큰 카페에서 석 달 일했어요.",
    "ko": "부끄러운 일을 털어놓듯 조용히, 끝으로 갈수록 작아짐",
    "en": "Quietly confessing something embarrassing; a little ashamed, voice growing softer toward the end."
   },
@@ -7831,9 +7837,9 @@
    "ko": "따뜻함에 마음이 풀리며 조용히 감동",
    "en": "Gently moved by the warmth, quiet and soft."
   },
-  "ec44a09d": {
+  "accf6b84": {
    "who": "think",
-   "text": "도시에서는 무엇이든 한 번도 천천히 마셔 본 적이 없었다.",
+   "text": "전에 일하던 카페에서는 무엇이든 한 번도 천천히 마셔 본 적이 없었다.",
    "ko": "따뜻함에 마음이 풀리며 조용히 감동",
    "en": "Gently moved by the warmth, quiet and soft."
   },
@@ -8131,9 +8137,9 @@
    "ko": "놀라고 궁금해서 조용히",
    "en": "Surprised and curious, quietly."
   },
-  "8dc8fc56": {
+  "1cae40d6": {
    "who": "think",
-   "text": "도 씨는 웃으며 서 계시지만, 눈은 의자로 갔다.",
+   "text": "박 씨는 웃으며 서 계시지만, 눈은 의자로 갔다.",
    "ko": "조심스럽게 살피며 고민하는 혼잣말",
    "en": "Carefully observing, wondering what to do."
   },
@@ -8143,9 +8149,9 @@
    "ko": "조심스럽게 살피며 고민하는 혼잣말",
    "en": "Carefully observing, wondering what to do."
   },
-  "a60a7c2a": {
+  "4ebd63aa": {
    "who": "think",
-   "text": "도 씨는 의자를 보셨다.",
+   "text": "박 씨는 의자를 보셨다.",
    "ko": "조금 아쉬워하는 혼잣말",
    "en": "A little regretful, to herself."
   },
@@ -8185,9 +8191,9 @@
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
-  "11a06e5e": {
+  "339ca196": {
    "who": "jieun",
-   "text": "도 씨는 서서 커피를 마신다.",
+   "text": "박 씨는 서서 커피를 마신다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -8251,9 +8257,9 @@
    "ko": "고마움에 뭉클한 혼잣말",
    "en": "A grateful, moved inner thought."
   },
-  "9b487493": {
+  "93407a13": {
    "who": "think",
-   "text": "도 씨는 자기보다 편지를 먼저 걱정하신다.",
+   "text": "박 씨는 자기보다 편지를 먼저 걱정하신다.",
    "ko": "걱정하며 무엇을 할지 궁리",
    "en": "Concerned, wondering how to help."
   },
@@ -8263,9 +8269,9 @@
    "ko": "걱정하며 무엇을 할지 궁리",
    "en": "Concerned, wondering how to help."
   },
-  "6acd7b68": {
+  "7f91dde8": {
    "who": "think",
-   "text": "도 씨에게는 커피보다 편지가 먼저였다.",
+   "text": "박 씨에게는 커피보다 편지가 먼저였다.",
    "ko": "아쉬워하며 조용히 배우듯",
    "en": "Quietly regretful, learning from it."
   },
@@ -8281,9 +8287,9 @@
    "ko": "깨달으며 조용히",
    "en": "Quietly understanding."
   },
-  "e62cdb95": {
+  "dafa4f15": {
    "who": "think",
-   "text": "도 씨는 그 가방을 남의 손에 맡기지 않으신다.",
+   "text": "박 씨는 그 가방을 남의 손에 맡기지 않으신다.",
    "ko": "깨달으며 조용히",
    "en": "Quietly understanding."
   },
@@ -8305,9 +8311,9 @@
    "ko": "다짐하며 기억해 두듯",
    "en": "Making a mental note."
   },
-  "7ca50c35": {
+  "f540d6b5": {
    "who": "think",
-   "text": "도 씨가 늘 드시는 것은 잊지 말고 기억해 두자.",
+   "text": "박 씨가 늘 드시는 것은 잊지 말고 기억해 두자.",
    "ko": "다짐하며 기억해 두듯",
    "en": "Making a mental note."
   },
@@ -8347,9 +8353,9 @@
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
-  "f50ad50e": {
+  "263d0f96": {
    "who": "jieun",
-   "text": "비 오는 날, 도 씨는 편지부터 닦았다.",
+   "text": "비 오는 날, 박 씨는 편지부터 닦았다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -8587,9 +8593,9 @@
    "ko": "조금 뿌듯하고 편안하게",
    "en": "A little proud and at ease."
   },
-  "32a2e174": {
+  "35a53bf4": {
    "who": "think",
-   "text": "도 씨는 비가 와도 아이스 아메리카노, 유리컵에 담아 서서 드신다.",
+   "text": "박 씨는 비가 와도 아이스 아메리카노, 유리컵에 담아 서서 드신다.",
    "ko": "기억해 내며 자신 있게",
    "en": "Remembering, confident."
   },
@@ -8629,9 +8635,9 @@
    "ko": "가슴이 벅차 조용히 감동한 혼잣말",
    "en": "Deeply touched, a quiet moved inner voice."
   },
-  "49b1edea": {
+  "fc8005ef": {
    "who": "think",
-   "text": "도시 카페에서는 늘 \"저기요\"라고만 불렸다.",
+   "text": "전에 일하던 카페에서는 늘 \"저기요\"라고만 불렸다.",
    "ko": "지난날을 떠올리며 조금 쓸쓸하게",
    "en": "Recalling the past, a little lonely."
   },
@@ -9031,9 +9037,9 @@
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
-  "3f2ac896": {
+  "ad5bad16": {
    "who": "think",
-   "text": "도 씨는 늘 아이스 아메리카노다.",
+   "text": "박 씨는 늘 아이스 아메리카노다.",
    "ko": "배려하며 다정하게 준비하듯",
    "en": "Thoughtful, planning kindly."
   },
@@ -9055,9 +9061,9 @@
    "ko": "아쉬워하며 조용히",
    "en": "Quietly regretful."
   },
-  "920d4877": {
+  "af5698f7": {
    "who": "think",
-   "text": "도 씨의 일을 내가 바꿀 수는 없다.",
+   "text": "박 씨의 일을 내가 바꿀 수는 없다.",
    "ko": "조용히 다짐",
    "en": "Quietly resolving."
   },
@@ -9073,9 +9079,9 @@
    "ko": "살피며 조심스럽게 궁리",
    "en": "Observing, carefully wondering."
   },
-  "f25dd325": {
+  "164be2dd": {
    "who": "jieun",
-   "text": "도 씨의 가방은 여름에 더 무겁다.",
+   "text": "박 씨의 가방은 여름에 더 무겁다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -9097,9 +9103,9 @@
    "ko": "어이없어 웃음이 나는 혼잣말",
    "en": "Amused disbelief, to herself."
   },
-  "6a46fcbb": {
+  "bd6081ea": {
    "who": "think",
-   "text": "도시 카페의 줄이 떠오른다.",
+   "text": "전에 일하던 카페의 긴 줄이 떠오른다.",
    "ko": "긴장되지만 마음을 다잡는 혼잣말",
    "en": "Tense but steadying herself."
   },
@@ -9919,9 +9925,9 @@
    "ko": "차분하게 떠올리며",
    "en": "Calmly remembering."
   },
-  "df1ccf19": {
+  "21d66f99": {
    "who": "think",
-   "text": "도 씨는 퇴직 이야기를 피하고 싶어 보이지만, 의자는 오래 보신다.",
+   "text": "박 씨는 퇴직 이야기를 피하고 싶어 보이지만, 의자는 오래 보신다.",
    "ko": "살피며 조심스럽게 궁리",
    "en": "Observing, carefully wondering."
   },
@@ -9937,9 +9943,9 @@
    "ko": "조용하고 진심으로",
    "en": "Quiet and sincere."
   },
-  "58171dca": {
+  "2788b44a": {
    "who": "think",
-   "text": "도 씨는 의자를 한참 보셨다.",
+   "text": "박 씨는 의자를 한참 보셨다.",
    "ko": "아쉬워하며 조용히",
    "en": "Quietly regretful."
   },
@@ -9949,9 +9955,9 @@
    "ko": "아쉬워하며 조용히",
    "en": "Quietly regretful."
   },
-  "2214c93e": {
+  "277285be": {
    "who": "think",
-   "text": "도 씨도 아직 모르시는 일이었다.",
+   "text": "박 씨도 아직 모르시는 일이었다.",
    "ko": "반성하며 조용히",
    "en": "Quietly reflecting."
   },
@@ -10561,9 +10567,9 @@
    "ko": "기뻐하며 조금 아쉬운 혼잣말",
    "en": "Happy, but a little wistful."
   },
-  "2b9f6dc3": {
+  "477b3247": {
    "who": "think",
-   "text": "가게는 이미 닫았고, 도 씨는 들어와도 될지 망설이신다.",
+   "text": "가게는 이미 닫았고, 박 씨는 들어와도 될지 망설이신다.",
    "ko": "배려하며 조심스럽게 궁리",
    "en": "Considerate, carefully wondering."
   },
@@ -10573,9 +10579,9 @@
    "ko": "조금 아쉬워하며 조용히",
    "en": "Quietly, a little regretful."
   },
-  "e1912703": {
+  "37c14b7f": {
    "who": "think",
-   "text": "그래도 도 씨는 끝까지 서 계셨다.",
+   "text": "그래도 박 씨는 끝까지 서 계셨다.",
    "ko": "조금 아쉬워하며 조용히",
    "en": "Quietly, a little regretful."
   },
@@ -10597,9 +10603,9 @@
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
-  "41f6d2a8": {
+  "314de868": {
    "who": "jieun",
-   "text": "마감 무렵, 도 씨가 마지막 배달을 마치고 왔다.",
+   "text": "마감 무렵, 박 씨가 마지막 배달을 마치고 왔다.",
    "ko": "하루를 돌아보며 차분하게 일기를 읽듯",
    "en": "Calm, like reading her diary aloud at the end of the day."
   },
@@ -10741,9 +10747,9 @@
    "ko": "차분하고 평온한 혼잣말",
    "en": "Calm and peaceful."
   },
-  "9cf3dbe9": {
+  "acfe3969": {
    "who": "think",
-   "text": "도 씨가 무서웠다고 말씀하셨다.",
+   "text": "박 씨가 무서웠다고 말씀하셨다.",
    "ko": "뭉클하고 고마운 혼잣말",
    "en": "Moved and grateful."
   },
@@ -10825,9 +10831,9 @@
    "ko": "반성하며 조용히",
    "en": "Quietly reflecting."
   },
-  "00c83563": {
+  "8e7f35bd": {
    "who": "think",
-   "text": "은주 씨도 나처럼 도시 카페에서 일했었다.",
+   "text": "은주 씨도 예전에 나처럼 카페에서 일했었다.",
    "ko": "뭉클하고 공감하는 혼잣말",
    "en": "Moved, empathizing."
   },
@@ -11083,21 +11089,21 @@
    "ko": "다정하게 확인하듯, 아이를 배려해",
    "en": "Kindly double-checking, caring for the child."
   },
-  "94d64f86": {
+  "affea906": {
    "who": "think",
-   "text": "도 씨는 퇴직 이야기를 피하고 싶어 보이지만, 의자에서는 눈을 떼지 않으신다.",
+   "text": "박 씨는 퇴직 이야기를 피하고 싶어 보이지만, 의자에서는 눈을 떼지 않으신다.",
    "ko": "살피며 조심스럽게 궁리",
    "en": "Observing, carefully wondering."
   },
-  "00f7b721": {
+  "e628a4a1": {
    "who": "think",
-   "text": "도 씨는 소식지보다 의자를 더 보셨다.",
+   "text": "박 씨는 소식지보다 의자를 더 보셨다.",
    "ko": "아쉬워하며 조용히",
    "en": "Quietly regretful."
   },
-  "f137a6ba": {
+  "2136628a": {
    "who": "think",
-   "text": "봄부터 비워 둔 의자에 도 씨가 앉으셨다.",
+   "text": "봄부터 비워 둔 의자에 박 씨가 앉으셨다.",
    "ko": "반가움을 누르는 조용한 혼잣말",
    "en": "Quietly delighted, holding it back."
   },
@@ -11173,15 +11179,9 @@
    "ko": "뭉클한 조용한 혼잣말",
    "en": "Moved, quietly to herself."
   },
-  "31285527": {
+  "7aa3beaa": {
    "who": "think",
-   "text": "봄이 되면 늘 앉던 그 구석 자리가 비겠구나.",
-   "ko": "조금 쓸쓸한 혼잣말",
-   "en": "A little wistful."
-  },
-  "e6ff1daa": {
-   "who": "think",
-   "text": "늘 허허 웃으시던 도 씨도 무서웠다고 한다.",
+   "text": "늘 허허 웃으시던 박 씨도 무서웠다고 한다.",
    "ko": "뭉클한 조용한 혼잣말",
    "en": "Moved, quietly to herself."
   },
@@ -11239,9 +11239,9 @@
    "ko": "돌아보며 조금 쓸쓸하게",
    "en": "Looking back, a little wistful."
   },
-  "407d44f3": {
+  "be1d7073": {
    "who": "think",
-   "text": "도 씨는 못 앉는다고 하셨지만, 몸은 의자 쪽으로 기울었다.",
+   "text": "박 씨는 못 앉는다고 하셨지만, 몸은 의자 쪽으로 기울었다.",
    "ko": "조심스럽게 살피며 고민하는 혼잣말",
    "en": "Carefully observing, wondering what to do."
   },
@@ -11251,15 +11251,15 @@
    "ko": "반성하며 조용히",
    "en": "Quietly reflecting."
   },
-  "bb0d19e8": {
+  "5dc83e68": {
    "who": "think",
-   "text": "도 씨는 퇴직 이야기를 피하고 싶어 보이고, 의자 앞에서는 망설이신다.",
+   "text": "박 씨는 퇴직 이야기를 피하고 싶어 보이고, 의자 앞에서는 망설이신다.",
    "ko": "살피며 조심스럽게 궁리",
    "en": "Observing, carefully wondering."
   },
-  "cfa9affc": {
+  "50d7f07c": {
    "who": "think",
-   "text": "도 씨는 의자를 빼려다가 그만두셨다.",
+   "text": "박 씨는 의자를 빼려다가 그만두셨다.",
    "ko": "아쉬워하며 조용히",
    "en": "Quietly regretful."
   },

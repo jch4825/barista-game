@@ -54,7 +54,7 @@ export const CHARS = {
 
   /* ---------- 단골 여섯 명 + 금 씨 + 조연(2026-10-31 풀 버전). 그림이 오기 전에는 임시 초상(svg, 대체 요망: docs/requests_full.md) ---------- */
   do: {
-    name: '도 씨', role: '우체부', color: '#B0413E', voice: 'do', // 우체국 빨강(경고 빨강 --red 와 다른 짙은 벽돌색)
+    name: '박 씨', role: '우체부', color: '#B0413E', voice: 'do', // 우체국 빨강(경고 빨강 --red 와 다른 짙은 벽돌색)
     standScale: 0.85,
     svg: { skin: '#E6BE98', hair: '#6E6A66', style: 'cap', outfit: '#2F5D8A', acc: ['wrinkles', 'mailbag'], bg: '#E4ECF4' },
   },

@@ -154,7 +154,7 @@ export const IMAGE_PROMPTS = {
 
   /* ===== 새 인물 11명 스탠딩 (2026-11-01 ~ 04, Flow 768×1376, 요청서 1장: 보통은 설정화를, 표정은 보통을 참조) ===== */
   ...Object.fromEntries(Object.entries({
-    do: ['도 씨', 'normal', 'smile', 'surprised', 'worried'], kang: ['강 씨', 'normal', 'smile', 'angry', 'sad'],
+    do: ['박 씨', 'normal', 'smile', 'surprised', 'worried'], kang: ['강 씨', 'normal', 'smile', 'angry', 'sad'],
     han: ['한 씨', 'normal', 'smile', 'surprised', 'worried'], eunju: ['은주', 'normal', 'sad', 'smile', 'surprised', 'worried'],
     sumin: ['수민', 'normal', 'surprised', 'nervous', 'smile'], noh: ['노 씨', 'normal', 'smile', 'surprised', 'nervous'],
     geum: ['금 씨', 'normal', 'angry', 'surprised', 'smile'], actor: ['배우', 'normal', 'smile', 'surprised'], agent: ['매니저', 'normal', 'angry'],

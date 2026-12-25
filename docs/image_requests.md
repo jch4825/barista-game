@@ -315,7 +315,7 @@ P0 = 시안을 정식으로 하면 바로 필요 · P1 = 계절 이야기(M2·M3
 | P2 | `hall_busy_summer` | 카페 홀 · 여름 줄 | 여름 폭발 사건 | `counter_peak` | `hall_summer` |
 | P2 | `bus_terminal_evening` | 버스 종점 · 저녁 | 버스 기사 한 씨 | `bus_stop_evening` · `bus_stop_morning` | — |
 | P2 | `hardware_front` | 철물점 앞 | 철물점 노 씨 | — | `alley_morning` |
-| P2 | `post_office_front` | 우체국 앞 | 우체부 도 씨 | — | `alley_morning` |
+| P2 | `post_office_front` | 우체국 앞 | 우체부 박 씨 | — | `alley_morning` |
 | P2 | `backroom` | 카페 뒷방(직원 공간) | 앞치마 · 열쇠 장면 | `staff` · `kitchen` | `hall_morning` |
 | P2 | `jieun_room_night` | 지은의 방 · 밤 | 하루 끝 일기 | `home_night` · `home_morning` | — |
 | P2 | `festival_alley_autumn` | 가을 축제의 골목 | 가을 폭발 사건 | — | `alley_morning` |

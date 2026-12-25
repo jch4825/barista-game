@@ -15,7 +15,8 @@ export const GLOSSARY = [
   { id: 'decaf', word: '디카페인', icon: 'coffee', easy: '잠을 깨우는 성분(카페인)을 뺀 커피예요.', ex: '"아기 때문에 디카페인으로 마셔요."' },
   { id: 'closing', word: '마감', icon: 'light_off', easy: '하루 일을 끝내고 가게를 닫는 것이에요.', ex: '"마감 뒤에 컵을 닦아요."' },
   { id: 'blackout', word: '정전', icon: 'light_off', easy: '전기가 끊겨서 불이 들어오지 않는 것이에요.', ex: '"눈이 많이 와서 정전이 됐어요."' },
-  { id: 'retire', word: '퇴직', icon: 'bag', easy: '오래 다니던 일을 그만두는 것이에요.', ex: '"도 씨는 겨울에 퇴직해요."' },
+  { id: 'retire', word: '퇴직', icon: 'bag', easy: '오래 다니던 일을 그만두는 것이에요.', ex: '"박 씨는 겨울에 퇴직해요."' },
+  { id: 'downtown', word: '번화가', icon: 'team', easy: '가게가 많고, 사람도 많이 다니는 큰 거리예요.', ex: '"번화가의 큰 카페는 늘 손님이 많아요."' },
   { id: 'exam', word: '수능', icon: 'pen', easy: '대학교에 가려고 보는 큰 시험이에요. 늦가을에 봐요.', ex: '"내일이 수능이에요."' },
 ];
 

@@ -1,5 +1,5 @@
 /**
- * 여름 5일 · 가방 걸이: 소포가 많은 계절, 터질 듯한 도 씨의 가방(대응 D3: 도 씨가 가신 뒤 문 옆에 가방 걸이 못, 도 씨는 여름 7일에 발견)
+ * 여름 5일 · 가방 걸이: 소포가 많은 계절, 터질 듯한 박 씨의 가방(대응 D3: 박 씨가 가신 뒤 문 옆에 가방 걸이 못, 박 씨는 여름 7일에 발견)
  * → 두꺼운 컵의 은주, "요즘은 아기랑만 이야기해요"(대응 E2)
  */
 
@@ -17,31 +17,31 @@ export default {
   schedule: [],
   skills: [],
   standards: ['[12진로04-05]', '[12진로05-04]'],
-  diary: '도 씨의 가방은 여름에 더 무겁다. 은주 씨는 요즘 아기하고만 이야기한다고 했다.',
+  diary: '박 씨의 가방은 여름에 더 무겁다. 은주 씨는 요즘 아기하고만 이야기한다고 했다.',
   script: [
     big('여름 · 5일', '가방 걸이'),
     bg('hall', 'summer'),
     amb('cafe'),
     bgm('cafe'),
     place('여름 오전 09:00', '바닷가 마을 카페'),
-    info('오늘의 칠판', '소포가 많은 계절이에요. 우체부 도 씨의 가방이 무거워요.', 'menu'), // 재미 개편 Q-43: 오늘 하나 달라지는 것(미리 알고 시작)
+    info('오늘의 칠판', '소포가 많은 계절이에요. 우체부 박 씨의 가방이 무거워요.', 'menu'), // 재미 개편 Q-43: 오늘 하나 달라지는 것(미리 알고 시작)
     show({ left: 'jieun:normal', right: 'do:smile' }),
     sfx('bell'),
     say('do', 'smile', '우편이요! 아이고 더워라, 오늘은 소포가 산더미예요.'),
     say('do', 'smile', '늘 먹던 거 줘요.'),
-    think('도 씨는 늘 아이스 아메리카노다. 오늘처럼 더운 날에는 얼음을 넉넉히 넣어 드리자.'),
+    think('박 씨는 늘 아이스 아메리카노다. 오늘처럼 더운 날에는 얼음을 넉넉히 넣어 드리자.'),
     mini('brew', {
-      id: 'summer_5_do', title: '도 씨의 늘 먹던 거', level: 'normal', book: SUMMER_BOOK,
+      id: 'summer_5_do', title: '박 씨의 늘 먹던 거', level: 'normal', book: SUMMER_BOOK,
       orders: [{ who: 'do', say: '늘 먹던 거요.', menu: 'americano', temp: 'iced', togo: false, usual: true, thanks: '캬, 살겠다.' }],
     }),
     respond('do', 'summer_hook'),
     leave('do'),
-    // 가방 걸이 못(대응 D3 'hook'): 도 씨가 가신 뒤 그날 박음. 도 씨는 다음에 들어올 때(여름 7일) 발견함(검수 13.93)
+    // 가방 걸이 못(대응 D3 'hook'): 박 씨가 가신 뒤 그날 박음. 박 씨는 다음에 들어올 때(여름 7일) 발견함(검수 13.93)
     ...onlyIf({ pick: 'do.summer_hook=hook' },
       show({ left: 'jieun:normal', right: 'owner:normal' }),
-      narr('도 씨가 가신 뒤, 사장님께 여쭙고 문 옆 벽에 튼튼한 못을 하나 박았다.'),
+      narr('박 씨가 가신 뒤, 사장님께 여쭙고 문 옆 벽에 튼튼한 못을 하나 박았다.'),
       sfx('knock'),
-      say('owner', 'smile', '도 씨 가방 걸이군요. 다음에 오시면 좋아하겠어요.'),
+      say('owner', 'smile', '박 씨 가방 걸이군요. 다음에 오시면 좋아하겠어요.'),
       narr('사장님이 문 옆의 못을 한 번 보고, 작게 웃는다.'),
     ),
 

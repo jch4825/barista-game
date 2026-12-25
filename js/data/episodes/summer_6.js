@@ -40,7 +40,7 @@ export default {
     bg('hall', 'busy_summer'),
     show({ left: 'jieun:nervous', right: 'owner:normal' }),
     say('owner', 'normal', '열어요. 많아도 한 잔씩, 순서대로.'),
-    think('도시 카페의 줄이 떠오른다. 그래도 여기서는 사장님이 옆에 계신다.'),
+    think('전에 일하던 카페의 긴 줄이 떠오른다. 그래도 여기서는 사장님이 옆에 계신다.'),
     // 몰림 시간(재미 개편 Q-44): 문을 열자마자 주문이 한꺼번에. 오래 둔 주문은 사장님이 받아 줌
     mini('rush', { id: 'summer_6_tickets', theme: 'cafe', title: '문 열자마자 몰림 시간' }),
     say('owner', 'normal', '좋아요. 이제 한 잔씩 만들어요.'),
@@ -127,7 +127,7 @@ export default {
           then: [
             narr('나는 줄 선 손님의 잔을 순서대로 만든다. 줄을 지키는 것도 손님과의 약속이다.'),
             narr('해순 할머니는 한참 기다리다가, 창 너머로 나를 보고 고개를 끄덕이고는 돌아간다.'),
-            narr('그날 강 씨도, 한 씨도, 도 씨도 끝내 가게에 들어오지 못했다.'),
+            narr('그날 강 씨도, 한 씨도, 박 씨도 끝내 가게에 들어오지 못했다.'),
           ],
         }),
         opt('cup', '단골의 늘 먹던 잔을 따로 만들어, 뒷문에서 건넨다.', 'regulars', {

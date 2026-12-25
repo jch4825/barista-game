@@ -1,6 +1,6 @@
 /**
  * 겨울 3일 · 마지막 배달: 방학이라 딸과 함께 온 한 씨(대응 Han5) → (수민 3단계) 지은 앞에서 합격 통지서를 엶
- * → 마감 무렵, 빈 가방의 도 씨(대응 D5) → 겨울에도 아이스
+ * → 마감 무렵, 빈 가방의 박 씨(대응 D5) → 겨울에도 아이스
  */
 
 import { bg, bgm, amb, sfx, big, place, show, enter, leave, say, narr, think, cg, mini, respond, onlyIf, secret, motion, face, end, info } from '../../core/dsl.js';
@@ -17,7 +17,7 @@ export default {
   schedule: [],
   skills: [],
   standards: ['[12진로04-05]', '[12진로05-04]'],
-  diary: '한 씨가 딸과 함께 왔다. 마감 무렵, 도 씨가 마지막 배달을 마치고 왔다. 빈 가방을 못에 걸었다.',
+  diary: '한 씨가 딸과 함께 왔다. 마감 무렵, 박 씨가 마지막 배달을 마치고 왔다. 빈 가방을 못에 걸었다.',
   script: [
     big('겨울 · 3일', '마지막 배달'),
     bg('hall', 'winter'),
@@ -72,7 +72,7 @@ export default {
       leave('haesun'),
     ),
 
-    // 마감: 도 씨의 마지막 배달
+    // 마감: 박 씨의 마지막 배달
     bg('hall', 'evening'),
     amb('cafe'),
     bgm('warm'),
@@ -80,15 +80,15 @@ export default {
     show({ left: 'jieun:normal', right: 'do:normal' }),
     narr('문에 "오늘 영업 끝" 팻말을 걸었다. 오늘은 눈이 와서 손님이 일찍 끊겼다.'),
     respond('do', 'winter_last'),
-    narr('도 씨가 카페 앞으로 온 마지막 우편 한 통을 직접 건넨다. 서른 해 동안 매일 하던 일이다.'),
+    narr('박 씨가 카페 앞으로 온 마지막 우편 한 통을 직접 건넨다. 서른 해 동안 매일 하던 일이다.'),
     say('do', 'smile', '늘 먹던 거 줄래요? 겨울에도 아이스로.'),
     mini('brew', {
       id: 'winter_3_do', title: '마지막 날의 아이스 아메리카노', level: 'normal', book: WINTER_BOOK,
       orders: [{ who: 'do', say: '늘 먹던 거요. 겨울에도 아이스.', menu: 'americano', temp: 'iced', togo: false, usual: true, thanks: '이거지. 서른 해 동안 이걸로 버텼어요.' }],
     }),
-    narr('도 씨가 납작해진 빈 가방을 내려다본다.'),
+    narr('박 씨가 납작해진 빈 가방을 내려다본다.'),
     say('do', 'normal', '내일부터는 갈 데가 없네. 허허.'),
-    narr('도 씨가 웃는다. 그런데 눈은 웃지 않는다.'),
+    narr('박 씨가 웃는다. 그런데 눈은 웃지 않는다.'),
     leave('do'),
     sfx('door'),
     show({ center: 'jieun:normal' }),

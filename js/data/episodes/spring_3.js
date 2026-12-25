@@ -1,6 +1,6 @@
 /**
  * 봄 3일 · 새벽 블랙: 새벽 여섯 시, 불 꺼진 카페 앞의 강 씨(대응 K1) → 사장님의 핸드드립(쉬움: 보기로 배움)
- * → 여는 때 둘러보기(숨은 장면 2: 컵이 지은의 손 높이로 내려와 있음) → 우체부 도 씨, 서서 마시는 사람(대응 D1)
+ * → 여는 때 둘러보기(숨은 장면 2: 컵이 지은의 손 높이로 내려와 있음) → 우체부 박 씨, 서서 마시는 사람(대응 D1)
  */
 
 import { bg, bgm, amb, sfx, big, place, show, leave, say, narr, think, fx, cg, mini, respond, motion, end, info } from '../../core/dsl.js';
@@ -15,7 +15,7 @@ export default {
   schedule: [],
   skills: [],
   standards: ['[12진로04-05]', '[12진로03-02]'],
-  diary: '새벽 여섯 시. 불 꺼진 카페 앞에 강 씨가 서 있었다. 사장님이 손으로 커피를 내렸다. 도 씨는 서서 커피를 마신다.',
+  diary: '새벽 여섯 시. 불 꺼진 카페 앞에 강 씨가 서 있었다. 사장님이 손으로 커피를 내렸다. 박 씨는 서서 커피를 마신다.',
   script: [
     big('봄 · 3일', '새벽 블랙'),
     bg('harbor', 'dawn'),
@@ -72,16 +72,16 @@ export default {
       ],
     }),
 
-    // 우체부 도 씨
+    // 우체부 박 씨
     sfx('bell'),
     narr('아침 여덟 시 반, 종이 딸랑 울린다.'),
     show({ left: 'jieun:normal', right: 'do:smile' }),
     narr('커다란 우편 가방을 멘 아저씨가 들어온다. 가방이 무거워서 어깨가 한쪽으로 기울어 있다.'),
     say('do', 'smile', '우편이요! 아, 새 사람이 왔네요, 반가워요.'),
-    say('owner', 'normal', '도 씨예요. 서른 해 동안 이 골목의 편지를 다 나른 우체부예요.'),
+    say('owner', 'normal', '박 씨예요. 서른 해 동안 이 골목의 편지를 다 나른 우체부예요.'),
     say('do', 'smile', '아이스 아메리카노 하나 줘요. 오늘도 갈 데가 많아요.'),
     mini('brew', {
-      id: 'spring_3_do', title: '도 씨의 아이스 아메리카노', level: 'normal',
+      id: 'spring_3_do', title: '박 씨의 아이스 아메리카노', level: 'normal',
       orders: [
         { who: 'do', say: '아이스 아메리카노 하나요.', menu: 'americano', temp: 'iced', togo: false, ask: ['togo'], reply: { togo: '여기서요. 서서 금방 마시고 갈게요.' }, thanks: '캬, 시원하다. 고마워요.' },
       ],
@@ -91,7 +91,7 @@ export default {
     leave('do'),
     sfx('door'),
     show({ left: 'jieun:normal', right: 'owner:normal' }),
-    say('owner', 'normal', '도 씨는 서른 해 동안 여기서 한 번도 안 앉았어요.'),
+    say('owner', 'normal', '박 씨는 서른 해 동안 여기서 한 번도 안 앉았어요.'),
     say('jieun', 'surprised', '서른 해 동안 서서요? 무거운 가방을 메고, 다리가 아프지 않으실까요.'),
     say('owner', 'normal', '사람마다 앉는 때가 있어요. 그때까지는, 앉을 자리만 비워 두면 돼요.'),
     motion('owner', 'nod'),
