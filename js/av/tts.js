@@ -159,6 +159,13 @@ export const tts = {
     seqId += 1;
     halt();
   },
+
+  /** 지금 읽는 말이 얼마나 지났는지(0~1, 문장마다 나눠 읽을 때는 말 전체에서). 파일로 읽고 있지 않으면 null (엔딩 크레디트가 말에 맞춰 떠오름) */
+  progress() {
+    const d = fileAudio?.duration;
+    const p = d > 0 && Number.isFinite(d) ? fileAudio.currentTime / d : null;
+    return partSpan ? partSpan[0] + (p || 0) * partSpan[1] : p;
+  },
 };
 
 function play(text, who, { force = false } = {}) {
@@ -181,14 +188,21 @@ function play(text, who, { force = false } = {}) {
 /** 문장마다 차례로: 파일이 있으면 파일, 없으면 브라우저 음성. 다른 말 · 멈춤이 오면(seqId · halt) 그만 */
 async function playParts(parts, who, s) {
   const my = seqId;
+  const total = parts.reduce((n, p) => n + p.length, 0);
+  let at = 0;
   for (const p of parts) {
     if (my !== seqId) return;
+    partSpan = [at / total, p.length / total];
+    at += p.length;
     const path = voiceManifest[voiceKey(who, p)];
     await (path ? speakFile(path, s) : speakSynth(p, who, s));
   }
 }
 
+let partSpan = null; // playParts 가 읽는 문장의 자리 [시작, 길이] (말 전체 = 1)
+
 function halt() {
+  partSpan = null;
   if (fileAudio) {
     fileAudio.onended = null;
     fileAudio.onerror = null;

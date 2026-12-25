@@ -15,13 +15,11 @@ import { portraitHTML, faceHTML, CHARS, hasStand, standURL, cardSpeech } from '.
 import { SKILLS } from '../data/skills.js';
 import { img } from '../core/assets.js';
 import { vfx, centerOf } from './vfx.js';
-import { PHOTOS, PHOTO_ORDER, photoHTML } from '../data/photos.js';
+import { PHOTOS, photoHTML } from '../data/photos.js';
 import { input } from '../core/input.js';
 import { bus } from '../core/bus.js';
 import { artHTML, itemOf } from '../data/items.js';
-import { album as endingAlbum, eyes as endingEyes } from './ending.js';
-import { CREDIT_ROLL, CREDIT_THANKS, creditSpeech } from '../data/eyes.js';
-import { CONFIG } from '../config.js';
+import { album as endingAlbum, eyes as endingEyes, credits as endingCredits } from './ending.js';
 
 const layer = () => $('#layer-overlay');
 /** 확인 창·글자 입력 창은 전체 화면 창(#layer-screen)보다 위에 띄움 */
@@ -432,66 +430,10 @@ export const ov = {
     await sleep(dur(150));
   },
 
-  /* ---------- 엔딩: 얼굴(또는 사진) 벽 + 크레디트 ----------
-   * 모은 '오늘의 한 장'이 있으면 한 장씩 붙으며 제목을 읽어 줌. 없으면 한 해를 함께한 사람들의 얼굴이 하나씩 걸림 →
-   * 벽이 흐려지고 크레디트(js/data/eyes.js CREDIT_ROLL)가 차례로 떠오름. 시간 제한 없음: [계속]을 누를 때까지 */
-  async credits() {
-    const got = new Set(store.photos());
-    const ids = PHOTO_ORDER.filter((id) => got.has(id));
-    const CAST = ['jieun', 'owner', 'haesun', 'jian', 'do', 'kang', 'han', 'eunju', 'sumin', 'noh'];
-    const pols = ids.length
-      ? ids.map((id, i) => h('figure', { class: 'cr-pol', style: { '--r': `${((i * 37) % 11) - 5}deg` } },
-        h('div', { class: 'ph-in', html: photoHTML(id) }), h('figcaption', { text: PHOTOS[id].title })))
-      : CAST.filter((id) => CHARS[id]).map((id) => h('figure', { class: 'cr-face', style: { '--accent': CHARS[id].color || '#C9A45C' } },
-        h('span', { class: 'cr-face-in', html: faceHTML(id, 'smile') }), h('figcaption', { text: CHARS[id].name })));
-    const wall = h('div', { class: `cr-wall ${ids.length > 12 ? 'many' : ''} ${ids.length ? '' : 'faces'}` }, ...pols);
-    const you = `${fill('{player}')} 님`;
-    const roll = h('div', { class: 'cr-roll' },
-      h('h2', { text: CONFIG.TITLE }),
-      ...CREDIT_ROLL.map(([head, names]) => h('div', { class: 'cr-sec' }, h('h3', { text: head }), h('p', { text: names }))),
-      h('div', { class: 'cr-sec cr-you' }, h('h3', { text: '그리고 함께 일한 바리스타' }), h('p', { text: you })),
-      h('p', { class: 'cr-thanks', text: CREDIT_THANKS }));
-    [...roll.children].forEach((c, i) => { c.style.transitionDelay = `${0.3 + i * 0.45}s`; });
-    const go = h('button', { class: 'btn btn-small ov-next' }, '계속 ▶');
-    const el = h('section', { class: 'ov ov-credits', role: 'dialog', 'aria-label': '크레디트' }, wall, roll, go);
-    const close = mount(el);
-    go.focus({ preventScroll: true });
-    let stopped = false;
-    // 되감기 · 나가기로 창이 지워졌으면(ov.clearAll) 그만: 지운 뒤에도 처음 화면 위로 크레디트를 읽어 주었음
-    const gone = () => stopped || !el.isConnected;
-    // 크레디트 노래(가사 있음)는 읽어 주는 동안만 낮춤(2026-11-01)
-    const reading = store.settings().voice === 'auto';
-    if (reading) audio.duck(true);
-    (async () => {
-      await sleep(dur(600));
-      for (const [i, fig] of pols.entries()) {
-        if (gone()) break;
-        fig.classList.add('on');
-        if (ids.length) {
-          const title = PHOTOS[ids[i]].title;
-          announce(title);
-          await Promise.all([sleep(dur(1000)), tts.speak(title, 'sys')]);
-        } else await sleep(dur(420));
-      }
-      if (!gone()) await sleep(dur(700));
-      if (!gone()) {
-        el.classList.add('roll-on');
-        announce(`${creditSpeech()} 그리고 함께 일한 바리스타, ${you}.`);
-        await tts.speak(creditSpeech(), 'sys');
-      }
-      if (!stopped) audio.duck(false);
-    })();
-    await waitButton(go);
-    stopped = true;
-    tts.stop();
-    if (reading) audio.duck(false);
-    close();
-    await sleep(dur(300));
-  },
-
-  /* ---------- 엔딩 앨범 · 사장의 눈 (js/ui/ending.js) ---------- */
+  /* ---------- 엔딩 앨범 · 사장의 눈 · 크레디트 (js/ui/ending.js) ---------- */
   album: endingAlbum,
   eyes: endingEyes,
+  credits: endingCredits,
 
   /* ---------- 연우의 마지막 메모 (엔딩) ----------
    * 노란 메모에 받는 사람 → 줄 → 추신 → 이름이 차례로 써짐. 받는 사람({player} 님에게)은 화면에만 쓰고,

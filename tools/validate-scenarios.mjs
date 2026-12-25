@@ -34,7 +34,7 @@ const NOT_IN_ENDING = new Set(['decide', 'choose', 'mini', 'respond', 'schedule'
 const SVG_FACES = ['normal', 'smile', 'happy', 'proud', 'worried', 'nervous', 'scared', 'angry', 'surprised', 'sad', 'think'];
 const MOTIONS = ['bow', 'nod', 'shake', 'jump', 'breathe'];
 // js/core/dsl.js 의 비트 종류
-const KNOWN = new Set(['bg', 'bgm', 'amb', 'sfx', 'show', 'enter', 'leave', 'face', 'motion', 'camera', 'fx', 'earplugs', 'say', 'narr', 'think', 'sys', 'phone',
+const KNOWN = new Set(['bg', 'bgm', 'amb', 'sfx', 'show', 'enter', 'leave', 'face', 'motion', 'camera', 'cue', 'fx', 'earplugs', 'say', 'narr', 'think', 'sys', 'phone',
   'time', 'place', 'big', 'schedule', 'memo', 'memoHi', 'info', 'act', 'breathe', 'decide', 'choose', 'branch',
   'mini', 'snap', 'photo', 'stamp', 'term', 'finish', 'credits', 'letter', 'label', 'jump', 'set', 'checkpoint', 'wait', 'end',
   'check', 'meet', 'cg', 'emote', 'guide', 'got', 'respond', 'chalk', 'seen', 'album', 'eyes', 'secret', 'today']);
@@ -190,6 +190,7 @@ function walk(ep, list, { nested = false, labels = new Set(), jumps = [] } = {})
         break;
       case 'meet': if (!CHARS[b.who]?.card) err(ep, `크루 카드가 없는 인물: meet('${b.who}')`); break;
       case 'cg': if (b.id !== null && !CG_IDS.includes(b.id)) err(ep, `이벤트 CG 없음: ${b.id} (js/data/cg.js)`); break;
+      case 'cue': if (!Number.isInteger(b.n) || b.n < 0) err(ep, `cue 번호는 0 이상의 정수: cue(${b.n})`); break;
       case 'chalk': if (b.text !== null && typeof b.text !== 'string') err(ep, 'chalk 글씨는 문자열 또는 null'); break;
       case 'today': for (const e of todayProblems(b.mods)) err(ep, `today: ${e}`); break;
       case 'seen': if (!Number.isInteger(b.n) || b.n < 1 || b.n > 11) err(ep, `숨은 장면 번호는 1~11: seen(${b.n})`); else seenUsed.push([ep, b.n]); break;

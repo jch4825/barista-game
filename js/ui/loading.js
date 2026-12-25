@@ -86,6 +86,7 @@ export function episodeImages(ep) {
   for (const k of bgs) urls.push(img.url('bg', k));
   for (const id of photos) urls.push(img.url('photos', PHOTOS[id]?.file || id));
   for (const id of cgs) urls.push(img.url('cg', `cg_${id}`));
+  if (ep.id === 'ending') for (const id of cgs) urls.push(img.url('depth', `cg_${id}`)); // 엔딩의 움직이는 그림(js/ui/motion.js)
   // 소품·효과·되감기 방은 어느 날이든 쓰고 작으므로 모두
   for (const kind of ['items', 'vfx']) for (const k of Object.keys(img.list(kind))) urls.push(img.url(kind, k));
   urls.push(img.url('bg', 'rewind_room'));
@@ -105,7 +106,7 @@ export function warmAll(first = null) {
   add(img.url('bg', 'rewind_room'));
   for (const kind of ['bg', 'stand']) for (const k of Object.keys(img.list(kind))) add(img.url(kind, k));
   for (const [id, c] of Object.entries(CHARS)) if (!img.has('stand', `${c.stand || id}_normal`)) for (const f of c.faces || []) add(`./assets/portraits/${id}_${f}.jpg`);
-  for (const kind of ['photos', 'cg', 'shots']) for (const k of Object.keys(img.list(kind))) add(img.url(kind, k)); // shots(약 3,700장 · 110MB)는 맨 뒤: 배경 · 인물 · CG 를 먼저
+  for (const kind of ['photos', 'cg', 'depth', 'shots']) for (const k of Object.keys(img.list(kind))) add(img.url(kind, k)); // shots(약 3,700장 · 110MB)는 맨 뒤: 배경 · 인물 · CG 를 먼저
   const list = [...urls];
   let i = 0;
   warm.total = list.length;

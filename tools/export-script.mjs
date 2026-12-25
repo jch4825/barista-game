@@ -74,7 +74,7 @@ function lines(list, depth = 0) {
       case 'earplugs': out.push(`${pad}🎧 *(귀마개 ${b.on ? '끼기: 장면 속 소리가 먹먹해짐' : '빼기'})*`); break;
       case 'fx': if (b.name === 'overload') out.push(`${pad}*(${b.on ? '소리 과부하 효과 시작' : '과부하 효과 끝'})*`); break;
       case 'finish': out.push(`${pad}🏁 **${b.title}** — ${b.sub}`); break;
-      case 'credits': out.push(`${pad}🎞 *(한 해를 함께한 사람들의 얼굴이 하나씩 걸린 뒤 크레디트)*`); break;
+      case 'credits': out.push(`${pad}🎞 *(크레디트: 한 해의 장면이 흐르는 동안 함께한 사람들의 얼굴과 이름이 하나씩)*`); break;
       case 'chalk': out.push(`${pad}✏️ *(칠판 글씨${b.shaky ? ', 삐뚤게' : ''}: ${t(b.text).replace(/\n/g, ' / ')})*`); break;
       case 'seen': out.push(`${pad}🔎 *(사장님의 숨은 장면 ${b.n}: 학생에게 알리지 않고 기록만, 엔딩 '사장의 눈'에서 다시 봄)*`); break;
       case 'secret': out.push(`${pad}📔 *(엔딩 앨범에 ${REGULARS[b.who]?.name || b.who}의 액자가 열림: ${REGULARS[b.who]?.album?.title || ''})*`); break;

@@ -18,6 +18,7 @@ export const enter = (slot, who) => ({ t: 'enter', slot, who });
 export const leave = (who) => ({ t: 'leave', who });
 export const face = (who, f) => ({ t: 'face', who, face: f });
 export const motion = (who, type) => ({ t: 'motion', who, type }); // bow | nod | shake | jump | breathe
+export const cue = (n) => ({ t: 'cue', n }); // 움직이는 그림(js/data/motion.js)의 n 번째 줄: 카메라 · 불빛이 그 말에 맞춰 움직임(엔딩의 마지막 한 잔)
 export const camera = (mode) => ({ t: 'camera', mode }); // left | right | center | normal
 export const fx = (name, on = true) => ({ t: 'fx', name, on }); // overload | flash | shake | dark | sepia
 export const earplugs = (on = true) => ({ t: 'earplugs', on });

@@ -77,6 +77,7 @@ export const IMAGES_EXTRA = (d) => [
   ['h', '그 밖의 그림'],
   ['table', ['그림', '만든 방법'], [
     [`표정 초상 ${d?.derived?.portraits ?? '-'}장 (assets/portraits)`, '위 설정화 3장에서 잘라 냄(tools/crop-portraits.py). 새로 만들지 않음'],
+    ['엔딩의 움직이는 그림(모션 그래픽)', 'Claude가 코드(WebGL)로 만듦. 장면 그림에서 공개 모델 Depth Anything Large(Apache License 2.0)로 원근 지도(assets/depth)를 뽑아 카메라를 움직임. js/ui/motion.js · js/data/motion.js'],
     ['버튼 그림 문자·임시 배경·이모트·효과(SVG)', 'Claude가 코드(SVG)로 그림. js/data/icons.js · backgrounds.js 등'],
   ]],
 ];

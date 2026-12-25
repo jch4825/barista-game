@@ -46,7 +46,7 @@ const count = (k) => Object.keys(manifest[k]).length;
 console.log(`오디오 목록: BGM ${count('bgm')} · 효과음 ${count('sfx')} · 환경음 ${count('amb')} → assets/audio/manifest.json · assets/music/manifest.json`);
 
 // 그림: 같은 ID가 여러 형식으로 있으면 png > webp > jpg 순서로 고름
-const IMG_KINDS = ['stand', 'bg', 'cg', 'photos', 'sd', 'items', 'emotes', 'vfx', 'ui', 'objects', 'shots']; // shots: 손 기술의 한 컷(블렌더 장면 + 단계 프레임)
+const IMG_KINDS = ['stand', 'bg', 'cg', 'photos', 'sd', 'items', 'emotes', 'vfx', 'ui', 'objects', 'shots', 'depth']; // depth: CG 의 원근 지도(엔딩의 움직이는 그림, tools/motion/make-depth.py) · shots: 손 기술의 한 컷(블렌더 장면 + 단계 프레임)
 const IMG_EXT = { '.png': 0, '.webp': 1, '.jpg': 2, '.jpeg': 3 };
 const images = {};
 for (const kind of IMG_KINDS) {

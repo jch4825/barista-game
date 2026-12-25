@@ -10,6 +10,7 @@ import { img } from '../core/assets.js';
 import { renderBg } from '../data/backgrounds.js';
 import { CHARS, portraitHTML, resolveFace, hasStand, standURL, standFace } from '../data/characters.js';
 import { popEmote, FACE_EMOTE } from './emote.js';
+import { moPlayer, moMoves } from './motion.js';
 import { cgPlaceholder } from './cg-placeholder.js';
 import { CGS } from '../data/cg.js';
 import { bus } from '../core/bus.js';
@@ -100,6 +101,14 @@ function decodeShown() {
   return Promise.all(imgs.map((i) => (i.decode ? i.decode().catch(() => {}) : null)));
 }
 
+const MOVING_CGS = new Set(['ending_last_cup']); // 대본의 cg() 로 나오는 움직이는 그림(나머지 엔딩 그림은 js/ui/ending.js)
+let moving = null; // { pic, mo }
+/** CG 한 장을 지움: 움직이는 그림이면 그리기도 멈춤 */
+function dropPic(el) {
+  if (moving?.pic === el) { moving.mo.destroy(); moving = null; }
+  el.remove();
+}
+
 export const stage = {
   init() {
     const layer = $('#layer-bg');
@@ -151,20 +160,24 @@ export const stage = {
     const old = [...cgLayer.querySelectorAll('.cg-pic')];
     if (id) {
       // 새 그림은 앞 그림 위에서 들어오고, 앞 그림은 새 그림이 다 들어온 뒤에 지움(CG 에서 CG 로 바꿀 때 빈 배경이 비치지 않게, 검수 13.39 13번)
-      const pic = h('div', { class: 'cg-pic' }, u ? h('img', { src: u, alt: '' }) : ph);
+      const mo = u && MOVING_CGS.has(id) && moMoves() ? moPlayer({ shade: 0.3 }) : null; // 엔딩의 마지막 한 잔: 움직이는 그림(검수 13.133)
+      const pic = h('div', { class: 'cg-pic' }, mo ? mo.el : u ? h('img', { src: u, alt: '' }) : ph);
+      if (mo) { mo.home = pic; mo.show(id); moving = { pic, mo }; }
       cgLayer.insertBefore(pic, chalkEl);
       void pic.offsetWidth; // 투명한 모습을 한 번 계산해 둬야 is-on 이 0.6초에 걸쳐 들어옴(새 요소는 바로 붙이면 곧바로 보임)
       pic.classList.add('is-on');
-      setTimeout(() => { if (cgTok === tok) old.forEach((el) => el.remove()); }, dur(CG_MS) + 80);
+      setTimeout(() => { if (cgTok === tok) old.forEach(dropPic); }, dur(CG_MS) + 80);
     } else {
       old.forEach((el) => el.classList.remove('is-on'));
-      setTimeout(() => { if (cgTok === tok) old.forEach((el) => el.remove()); }, dur(CG_MS) + 80);
+      setTimeout(() => { if (cgTok === tok) old.forEach(dropPic); }, dur(CG_MS) + 80);
     }
     // 들어오는 중인 인물은 등장 움직임을 끝난 모습으로: 움직임이 돌고 있으면 CG 가 다 덮기 전에 곧바로 숨어 빈 배경이 비침
     if (id) stageEl.querySelectorAll('.m-in').forEach((el) => el.classList.remove('m-in'));
     stageEl.classList.toggle('cg-on', Boolean(id));
     return Boolean(id);
   },
+  /** 움직이는 그림의 n 번째 줄(cue 비트). 움직이지 않는 그림이면 아무것도 하지 않음 */
+  cgCue(n) { if (moving?.pic.isConnected) moving.mo.line(n); },
   /** 지금 CG id (없으면 null) */
   cgId() { return state.cg; },
   /** CG 가 다 들어오거나 나갈 때까지(장면을 그 아래에서 바꾸기 전에 기다림) */
@@ -384,6 +397,7 @@ export const stage = {
       stage.setBg(st.bg, st.variant);
     }
     stage.setCg(st.cg || null);
+    stage.cgCue(9); // 이어 하기: 불빛 등은 다 켜진 모습으로
     if (st.chalk) stage.chalk(st.chalk.text, { shaky: st.chalk.shaky, instant: true });
     stage.setCast(Object.fromEntries(SLOTS.map((s) => [s, st.cast?.[s] ? `${st.cast[s].id}:${st.cast[s].face}` : null])));
     stage.camera(st.camera || 'normal');

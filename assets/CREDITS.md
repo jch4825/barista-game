@@ -9,6 +9,7 @@
 | 조연·손님 스탠딩 23장 (2026-10-12) | `assets/stand/{grandma,hiker,daeri,…,customer-*}_*.webp` | 사용자가 Google Flow(생성형 AI)로 제작(전신, 흰 배경) → 같은 도구로 배경 지우기·자르기 | 원본·원래 이름은 `assets/_src/stand/`, `assets/_src/SOURCES.md` |
 | 크루·가족 스탠딩 3장(소라·민재·엄마) | `assets/stand/{sora,minjae,mom}_normal.webp` | 사용자가 Google Flow(생성형 AI)로 제작(전신, 흰 배경) → 배경 지우기·자르기 | 원래 파일 이름 기록 없음 |
 | 루나 2장 (2026-10-15) | `assets/stand/luna_*.webp` | Claude가 드린 프롬프트로 사용자가 Google Flow에서 제작 | 원래 이름은 `assets/_src/SOURCES.md` |
+| 원근 지도 60장 (2026-12-25) | `assets/depth/*.webp` | 장면 그림(CG)에서 공개 모델 Depth Anything Large(LiheYoung/depth-anything-large-hf, Apache License 2.0)로 뽑음: `tools/motion/make-depth.py` | 엔딩의 움직이는 그림이 가까운 것과 먼 것을 나누는 자료. 모델 파일은 게임에 넣지 않음 |
 | VFX 텍스처 16장 | `assets/vfx/*.png` | 사용자가 Google Flow(생성형 AI)로 제작(초록 배경) → 같은 도구로 크로마키·자르기 | 원본은 `assets/_src/vfx/` |
 | 표정 초상 13장 | `assets/portraits/*.jpg` | 설정화 시트(`assets/*_sheet.jpg`)를 `tools/crop-portraits.py`로 자름 | 문자·수첩에 사용 |
 

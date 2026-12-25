@@ -275,6 +275,7 @@ async function exec(s, b, index) {
     case 'face': stage.setFace(b.who, b.face); return undefined;
     case 'motion': stage.motion(b.who, b.type); return undefined;
     case 'camera': stage.camera(b.mode); return undefined;
+    case 'cue': stage.cgCue(b.n); return undefined;
     case 'fx': stage.effect(b.name, b.on); return undefined;
     case 'earplugs':
       s.earplugs = b.on;

@@ -473,24 +473,7 @@ body.theme-calm .act-btn { animation: none; }
 .br-dots i.on { background: #BDF2EA; }
 .br-btns { position: absolute; bottom: 60px; right: 80px; display: flex; gap: 16px; }
 
-/* 엔딩 사진 벽 + 크레디트: 사진이 한 장씩 붙고(.on, 제목을 읽어 줌) → 다 붙으면 벽이 흐려지고 크레디트가 차례로(.roll-on) */
-.ov-credits { background: radial-gradient(circle at 50% 30%, #3A2A1E, #120D0A); overflow: hidden; }
-.cr-wall { position: absolute; left: 80px; right: 80px; top: 50%; translate: 0 -50%; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 30px 34px; transition: opacity .9s, filter .9s, scale .9s; }
-.cr-pol { width: 250px; margin: 0; padding: 12px 12px 0; background: #fff; box-shadow: 0 14px 30px rgba(0, 0, 0, .6); transform: rotate(var(--r)); opacity: 0; }
-.cr-pol.on { opacity: 1; animation: cr-in .7s cubic-bezier(.2, .9, .3, 1.15) both; }
-.cr-wall.many .cr-pol { width: 200px; }
-.cr-pol figcaption { height: 56px; display: grid; place-items: center; font-size: 20px; font-weight: 900; text-align: center; line-height: 1.2; }
-@keyframes cr-in { from { opacity: 0; transform: rotate(calc(var(--r) * 3)) translateY(-70px) scale(1.15); } }
-.ov-credits.roll-on .cr-wall { opacity: .14; filter: blur(3px); scale: .94; }
-.cr-roll { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #fff; pointer-events: none; text-shadow: 0 2px 8px rgba(0, 0, 0, .85); }
-.cr-roll > * { opacity: 0; translate: 0 18px; transition: opacity .8s, translate .8s; }
-.ov-credits.roll-on .cr-roll > * { opacity: 1; translate: 0 0; }
-.cr-roll h2 { margin: 0 0 22px; font-family: var(--font-display); font-size: 88px; font-weight: 400; color: var(--yellow); text-shadow: 5px 5px 0 #000; }
-.cr-sec { margin: 10px 0; }
-.cr-sec h3 { margin: 0 0 6px; font-size: 26px; font-weight: 900; letter-spacing: 2px; color: var(--yellow); }
-.cr-sec p { margin: 0; font-size: 34px; font-weight: 700; color: #F3E9D6; }
-.cr-you p { font-size: 46px; font-weight: 900; color: #fff; }
-.cr-roll .cr-thanks { margin: 26px 0 0; font-size: 34px; font-weight: 900; color: #fff; }
+/* 엔딩 크레디트(.ov-credits · .cr-*)는 skin-sea.css 의 '엔딩' 묶음에 */
 
 /* 엔딩: 연우의 마지막 메모 (노란 메모가 내려앉고 줄이 차례로 써짐) */
 .ov-letter { background: rgba(18, 13, 10, .74); }
