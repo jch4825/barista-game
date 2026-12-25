@@ -62,6 +62,7 @@ export default {
     narr('사장님이 떨리는 손을 얼른 앞치마 뒤로 숨긴다.'),
     cg(null),
     show({ left: 'jieun:normal', right: 'owner:think' }),
+    cg('autumn_broom'), // 2026-12-25 그림 더하기(검수 13.134): 머신이 꺼지는 그림(machine_stop)까지 이어짐
     narr('나는 빗자루를 들고 사장님께 간다.'),
     say('jieun', 'normal', '사장님. 컵은… 깨지라고 있대요.'),
     narr('사장님이 나를 본다. 그리고 아주 작게 웃는다.'),

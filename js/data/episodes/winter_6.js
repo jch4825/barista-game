@@ -58,9 +58,11 @@ export default {
 
     // 모두에게: 빈 의자는 돌아가신 할아버지의 자리(2026-11-01 사용자 '두 잔의 까닭이 서야 한다' → 검수 13.25)
     show({ left: 'jieun:normal', center: 'haesun:smile', right: 'granddaughter:smile' }),
+    cg('winter_granddaughter_cup'), // 2026-12-25 그림 더하기(검수 13.134): 잔의 수는 대응마다 달라 빈 의자 앞의 한 잔만 그림
     narr('손녀가 빈 의자 앞의 잔을 보다가, 나에게 작게 말한다.'),
     say('granddaughter', 'normal', '할아버지는 제가 아기 때 돌아가셨대요. 그래도 할머니는 여기 오면 할아버지 우유를 꼭 시킨대요.'),
     think('빈 의자는 돌아가신 할아버지의 자리였다. 할머니는 날마다 우유 한 잔으로 할아버지를 기억하고 계셨구나.'),
+    cg(null),
 
     // 해순 3단계: 남편의 마지막 주문(왜 우유 두 잔인지)
     ...onlyIf({ trust: { haesun: '>=7' } },

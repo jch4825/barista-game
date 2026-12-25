@@ -86,8 +86,10 @@ export default {
       id: 'winter_3_do', title: '마지막 날의 아이스 아메리카노', level: 'normal', book: WINTER_BOOK,
       orders: [{ who: 'do', say: '늘 먹던 거요. 겨울에도 아이스.', menu: 'americano', temp: 'iced', togo: false, usual: true, thanks: '이거지. 서른 해 동안 이걸로 버텼어요.' }],
     }),
+    cg('winter_do_bag'), // 2026-12-25 그림 더하기(검수 13.134)
     narr('박 씨가 납작해진 빈 가방을 내려다본다.'),
     say('do', 'normal', '내일부터는 갈 데가 없네. 허허.'),
+    cg(null),
     narr('박 씨가 웃는다. 그런데 눈은 웃지 않는다.'),
     leave('do'),
     sfx('door'),

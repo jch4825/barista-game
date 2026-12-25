@@ -85,7 +85,9 @@ export default {
     ...onlyIf({ warmth: '<16' },
       narr('창밖에서 마을 사람들이 눈을 치운다. 카페 앞도 누군가 깨끗이 쓸어 두었다.'),
     ),
+    cg('winter_owner_seat'), // 2026-12-25 그림 더하기(검수 13.134)
     narr('사장님은 카운터 뒤에 서지 않는다. 손님 자리에 앉아, 내가 만드는 것을 조용히 본다.'),
+    cg(null),
     mini('brew', {
       id: 'winter_7_day', title: '사장님이 보는 앞에서', level: 'normal', book: WINTER_BOOK,
       orders: [

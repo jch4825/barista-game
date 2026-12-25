@@ -343,11 +343,17 @@ export async function eyes() {
 
 const YEAR_FIRST = ['spring_bus_window', 'spring_first_cup', 'spring_haesun_first', 'spring_gull_bread', 'summer_machine_puff', 'summer_line', 'summer_village_time', 'autumn_first_drip', 'festival_rush', 'autumn_key', 'winter_storm', 'winter_gathering', 'winter_owner_return'];
 
+/** 노래(3분 18초) 동안 보여 줄 수 있는 장면 수(한 장에 7.5초쯤) */
+const FILM_MAX = 26;
+
 /** 크레디트에 흐르는 장면: 학생이 본 CG(비밀 장면 · 사장의 눈은 앞에서 봤으니 뺌). 적으면 정해 둔 열세 장 */
 function yearCgs() {
   const got = new Set(store.photos());
   const ids = Object.keys(CGS).filter((id) => CGS[id].ep !== 'ending' && !/_secret$/.test(id) && id !== 'winter_chalk_name' && got.has(`cg_${id}`) && img.url('cg', `cg_${id}`));
-  return ids.length >= 8 ? ids : YEAR_FIRST;
+  if (ids.length < 8) return YEAR_FIRST;
+  // 다 본 학생은 마흔 장이 넘어 노래가 끝날 때까지 가을까지만 나왔음(검수 13.134): 봄 → 겨울에서 고르게 골라 노래 안에 겨울까지
+  if (ids.length <= FILM_MAX) return ids;
+  return Array.from({ length: FILM_MAX }, (_, i) => ids[Math.round((i * (ids.length - 1)) / (FILM_MAX - 1))]);
 }
 
 export async function credits() {
@@ -383,7 +389,7 @@ export async function credits() {
     for (const [i, id] of list.entries()) {
       if (gone()) return;
       const next = list[i + 1] || 'ending_last_cup';
-      await pl.show(id, { lid: i === 0, spec: MOTION.drift[i % MOTION.drift.length] });
+      await pl.show(id, { lid: i === 0, spec: MOTION.film[id] || MOTION.drift[i % MOTION.drift.length] });
       moWarm(next);
       for (let t = 0; t < 7200 && !gone(); t += 200) await sleep(200);
     }

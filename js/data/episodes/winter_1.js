@@ -54,9 +54,11 @@ export default {
     // 금 씨의 아아(웃음 줄기 3/3: 겨울 — 눈사람)
     sfx('door'),
     show({ left: 'jieun:surprised', right: 'geum:normal' }),
+    cg('winter_geum_snowman'), // 2026-12-25 그림 더하기(검수 13.134)
     narr('문이 열리고, 커다란 눈사람 하나가 들어온다.'),
     say('geum', 'normal', '아…아… 하나요.'),
     think('눈사람이 아니라 금 씨였다. 눈썹까지 하얗다.'),
+    cg(null),
     mini('brew', {
       id: 'winter_1_geum', title: '눈사람의 아아', level: 'normal', book: WINTER_BOOK,
       orders: [{ who: 'geum', say: '아…아… 하나요.', menu: 'americano', temp: 'iced', togo: true, thanks: '으으… 역시 이거죠.' }],

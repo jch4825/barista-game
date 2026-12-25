@@ -351,3 +351,18 @@ Flow 파일 이름에 시각이 없어 받은 시각(파일 시각)을 비고에
 | `cg/cg_autumn_first_drip.jpg` | `Editing_kettle_in_reference_picture_65d9049c.png` (2026-12-25 09:31 · 다시 만든 그림: 드립 주전자. 앞 그림은 `_src/cg_unused/cg_autumn_first_drip_v1.jpg`) |
 
 2026-12-25(검수 13.132): 배경 27장 · 장면 그림 60장에서 오른쪽 아래의 반짝이 표시를 지웠습니다. 지우기 전 원본은 이 컴퓨터의 `assets/_src/_check/marks_original_2026-12-25/`(git 에 넣지 않음).
+
+## 2026-12-25 이벤트 장면 그림 8장 더(Google Flow, 검수 13.134)
+
+사용자의 Flow 계정에서 Claude가 배경 · 스탠딩을 참조로 붙여 만듦(Nano Banana 2.1, 프롬프트는 `tools/credits/cg_prompts_events2.json`). 1376×768 PNG로 받아 반짝이 표시를 지우고 JPG(품질 92)로 넣음. 고르지 않은 20장도 이 컴퓨터의 `assets/flow/n8_2026-12-25/`에 있음(git 에 넣지 않음).
+
+| 게임 파일 | Flow 원래 이름 (받은 시각) |
+| :--- | :--- |
+| `cg/cg_spring_badge.jpg` | `Man_pinning_badge_to_woman_0e26af2d.png` (2026-12-25 12:59) |
+| `cg/cg_autumn_broom.jpg` | `Barista_and_owner_in_cafe_2eecf952.png` (2026-12-25 12:59 · 손질: 지은의 머리 뒤에 걸린 벽등 조각을 지움) |
+| `cg/cg_winter_geum_snowman.jpg` | `Snowman_office_worker_in_cafe_1181965c.png` (2026-12-25 12:59) |
+| `cg/cg_winter_noh_plant.jpg` | `Man_carrying_potted_plant_in_11075055.png` (2026-12-25 12:59 · 손질: 이마 옆으로 튀어나온 연필 끝을 지움) |
+| `cg/cg_winter_do_bag.jpg` | `Mail_carrier_holding_empty_bag_fca9806e.png` (2026-12-25 12:59) |
+| `cg/cg_winter_strollers.jpg` | `Mothers_laughing_together_in_cafe_43886c21.png` (2026-12-25 12:59) |
+| `cg/cg_winter_granddaughter_cup.jpg` | `Old_woman_and_girl_with_16328338.png` (2026-12-25 12:59) |
+| `cg/cg_winter_owner_seat.jpg` | `Barista_pouring_milk_for_man_a90b6555.png` (2026-12-25 12:59) |

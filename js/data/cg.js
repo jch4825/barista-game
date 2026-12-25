@@ -23,6 +23,7 @@ export const CGS = {
   spring_crew: { ep: 'spring_5', title: '봄 · 벚꽃 주간의 촬영', ph: P('alley', 'morning', ['actor', 'agent'], ['camera'], '골목에 벚꽃, 촬영 팀') },
   spring_gull_bread: { ep: 'spring_6', title: '봄 · 빵과 그 갈매기', ph: P('cafe_front', 'morning', ['jieun:surprised'], ['bread'], '빵 바구니로 슬금슬금 다가오는 갈매기') },
   haesun_jar: { ep: 'spring_7', title: '봄 · 한 번에 열린 병뚜껑', ph: P('hall', 'spring', ['haesun:smile', 'jieun:surprised'], ['hand'], '꿈쩍 않던 딸기청 병뚜껑이 펑') },
+  spring_badge: { ep: 'spring_7', title: '봄 · 앞치마에 단 첫 배지', ph: P('hall', 'evening', ['owner:smile', 'jieun:smile'], ['badge', 'apron'], '이제 견습은 아니에요', { night: true }) },
 
   /* ---------- 여름 ---------- */
   summer_rumor: { ep: 'summer_1', title: '여름 · 사진 속의 그 카페', ph: P('cafe_front', 'morning', ['customer:smile'], ['phone'], '휴대전화의 사진과 카페를 맞춰 보는 사람들') },
@@ -40,6 +41,7 @@ export const CGS = {
   autumn_kang_suit_back: { ep: 'autumn_2', title: '가을 · 양복 입은 강 씨', ph: P('bus_terminal', 'evening', ['kang'], ['bus'], '항구가 아니라 버스 정류장 쪽으로') },
   autumn_alone_hall: { ep: 'autumn_3', title: '가을 · 혼자 보는 가게', ph: P('hall', 'autumn', ['jieun:determined'], ['book'], '조금 넓어 보이는 가게') },
   festival_rush: { ep: 'autumn_4', title: '가을 · 바다 축제', ph: P('festival_alley', 'autumn', [], ['team'], '깃발과 천막, 카페 앞의 긴 줄') },
+  autumn_broom: { ep: 'autumn_4', title: '가을 · 컵은 깨지라고 있대요', ph: P('hall', 'autumn', ['jieun', 'owner:think'], ['mop', 'cup'], '깨진 컵 앞, 빗자루를 들고 사장님께') },
   machine_stop: { ep: 'autumn_4', title: '가을 · 툭 꺼진 머신', ph: P('hall', 'autumn', ['jieun:nervous'], ['light_off'], '골목의 차단기가 내려갔다') },
   autumn_key: { ep: 'autumn_4', title: '가을 · 가게 열쇠', ph: P('hall', 'evening', ['owner', 'jieun'], ['door'], '내일은 네가 연다', { night: true }) },
   haesun_alley_greet: { ep: 'autumn_5', title: '가을 · 먼저 흔드는 손', ph: P('alley', 'morning', ['haesun:smile', 'jieun'], ['hand'], '오늘은 내가 첫 손님 할게요') },
@@ -51,8 +53,11 @@ export const CGS = {
 
   /* ---------- 겨울 ---------- */
   pass_autumn: { ep: 'winter_1', title: '계절 사이 · 혼자 켜는 불', ph: P('hall', 'evening', ['jieun:determined'], ['light'], '새벽 다섯 시 오십 분', { night: true }) },
+  winter_geum_snowman: { ep: 'winter_1', title: '겨울 · 눈사람의 아아', ph: P('hall', 'winter', ['jieun:surprised', 'geum'], ['door', 'icecup'], '문을 열고 들어온 커다란 눈사람') },
   kang_secret: { ep: 'winter_2', title: '배를 판 날', ph: P('harbor', 'dawn', ['kang:think'], ['window'], '그날 바다가 참 잔잔했어') },
+  winter_noh_plant: { ep: 'winter_2', title: '겨울 · 노 씨와 시든 화분', ph: P('hall', 'winter', ['noh:smile'], ['hand'], '춥지? 여기 있으면 금방 따뜻해진다') },
   sumin_secret: { ep: 'winter_3', title: '합격 통지서', ph: P('hall', 'winter', ['sumin:smile', 'jieun:smile'], ['note'], '여기서 열고 싶었어요') },
+  winter_do_bag: { ep: 'winter_3', title: '겨울 · 박 씨의 빈 가방', ph: P('hall', 'evening', ['do:worried'], ['bag'], '서른 해를 멘 가방이 납작해진 저녁', { night: true }) },
   winter_storm: { ep: 'winter_4', title: '겨울 · 폭설의 골목', ph: P('alley', 'morning', [], ['light_off'], '하나씩 꺼지는 마을의 불', { night: true }) },
   blackout_cafe_lit: { ep: 'winter_4', title: '겨울 · 불 켜진 카페', ph: P('hall', 'blackout', [], ['light'], '마을에서 불이 켜진 곳은 카페뿐', { night: true }) },
   kang_peekaboo: { ep: 'winter_4', title: '겨울 · 강 씨의 까꿍', ph: P('hall', 'blackout', ['kang:smile', 'eunju:smile'], ['light'], '울다 말고 깔깔 웃는 아기', { night: true }) },
@@ -60,12 +65,15 @@ export const CGS = {
   winter_dawn_power: { ep: 'winter_4', title: '겨울 · 불이 들어온 새벽', ph: P('hall', 'winter', ['jieun:smile'], ['light'], '담요를 덮은 사람들의 박수') },
   do_secret: { ep: 'winter_5', title: '마지막 우편', ph: P('hall', 'winter', ['do:smile', 'jieun'], ['note'], '지은 씨 앞으로 온 편지') },
   han_secret: { ep: 'winter_5', title: '컵 속의 쪽지', ph: P('hall', 'winter', ['han:smile'], ['note'], '아빠가 먼저 갈게') },
+  winter_strollers: { ep: 'winter_5', title: '겨울 · 나란히 세운 유모차', ph: P('hall', 'winter', ['eunju:smile', 'mom2:smile'], ['coffee', 'coffee'], '마주 보고 웃는 두 엄마') },
+  winter_granddaughter_cup: { ep: 'winter_6', title: '겨울 · 빈 의자 앞의 잔', ph: P('hall', 'winter', ['haesun:smile', 'granddaughter'], ['milk'], '할아버지의 자리를 보는 손녀') },
   haesun_secret: { ep: 'winter_6', title: '남편의 마지막 주문', ph: P('hall', 'winter', ['haesun:smile'], ['milk', 'milk'], '우유 두 잔') },
   noh_secret: { ep: 'winter_6', title: '처음 떨린 날', ph: P('hall', 'winter', ['noh:think'], ['light'], '가게 불 꺼지면 네가 켜라') },
   eunju_secret: { ep: 'winter_6', title: '일주일의 말', ph: P('hall', 'winter', ['eunju:smile'], ['speech'], '여기서 처음 말했어요') },
   jian_secret: { ep: 'winter_6', title: '지은의 손', ph: P('hall', 'winter', ['jian:smile', 'jieun:surprised'], ['book', 'hand'], '커피 내리는 손') },
   winter_wipe_cups: { ep: 'winter_7', title: '겨울 · 눈 그친 아침', ph: P('hall', 'winter', ['jieun'], ['cloth', 'cup'], '안쪽부터 천천히 닦는 컵') },
   winter_owner_return: { ep: 'winter_7', title: '겨울 · 컵 닦았냐', ph: P('hall', 'winter', ['owner:smile', 'jieun:surprised'], ['door'], '눈이 그친 아침') },
+  winter_owner_seat: { ep: 'winter_7', title: '겨울 · 손님 자리의 사장님', ph: P('hall', 'winter', ['jieun', 'owner:smile'], ['milk'], '내가 만드는 것을 조용히 보는 사장님') },
   winter_milk_handover: { ep: 'winter_7', title: '겨울 · 두 손에 쥐여 준 우유', ph: P('hall', 'evening', ['jieun:smile', 'owner:smile'], ['milk'], '받던 사람이 받치는 사람이 된다', { night: true }) },
   winter_chalk_name: { ep: 'winter_7', title: '마지막 컷 · 칠판의 빈칸', ph: P('hall', 'morning', ['owner:smile'], ['memo'], '오른쪽 아래 빈칸', { board: true }), chalk: { x: 38.6, y: 61.5, w: 9, rot: -4 } },
   ending_last_cup: { ep: 'ending', title: '엔딩 · 따뜻한 우유 두 잔', ph: P('hall', 'morning', ['jieun:smile', 'owner:smile'], ['milk', 'milk'], '나란히 앉아 마시는 따뜻한 우유') },

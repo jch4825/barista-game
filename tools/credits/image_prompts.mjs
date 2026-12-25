@@ -395,6 +395,11 @@ for (const { id, refs, prompt } of JSON.parse(fs.readFileSync(new URL('./cg_prom
   IMAGE_PROMPTS[`cg_${id}`] ||= { title: `장면 · ${CGS[id].title}`, from: 'chat', prompt, neg: '', note: `참조 이미지: ${refs.join(' · ')} · 1376×768` };
 }
 
+// 더 만든 이벤트 장면 그림 8장(2026-12-25, 검수 13.134): 고른 그림을 만든 프롬프트
+for (const { id, refs, note, prompt } of JSON.parse(fs.readFileSync(new URL('./cg_prompts_events2.json', import.meta.url), 'utf8'))) {
+  IMAGE_PROMPTS[`cg_${id}`] ||= { title: `장면 · ${CGS[id].title}`, from: 'chat', prompt, neg: '', note: `참조 이미지: ${refs.join(' · ')} · 1376×768${note ? ` · 손질: ${note}` : ''}` };
+}
+
 // 가게 모습 · 소품이 어긋나 다시 만든 그림 14장(2026-12-25, 검수 13.132): 새 프롬프트로 바꾸고, 처음 그림은 assets/_src/cg_unused/
 for (const { id, refs, why, prompt } of JSON.parse(fs.readFileSync(new URL('./cg_prompts_fix.json', import.meta.url), 'utf8'))) {
   const big = id === 'eye_11' ? '2K 2752×1536' : '1376×768';
